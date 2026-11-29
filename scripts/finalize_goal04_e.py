@@ -12,6 +12,8 @@ from src.benchmarking.goal04_development import (_atomic_json,
     holdout_schedule, holdout_segments, verify_development_counts)
 from src.evaluation.refresh_results import (aggregate_split,
     bootstrap_holdout, paired_comparisons)
+from src.graph.model_replay import load_projection_snapshot
+from src.models.refresh_cache import load_verified
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -39,6 +41,12 @@ def finalize(accepted: dict, destination: Path) -> dict:
     if (acceptance['status'] != 'OWNER_ACCEPTED_D5_FOR_PHASE_E' or
             acceptance['development_lock_sha256'] != LOCK_SHA):
         raise ValueError('D5 acceptance changed')
+    p0_manifest_path = (ROOT / 'data/processed/goal04_d4_v5_review/'
+                        'goal04_d4/p0/manifest.json')
+    if file_sha256(p0_manifest_path) != lock['frozen_input_sha256']['p0_manifest']:
+        raise ValueError('Original P0 manifest changed')
+    parameter_sha = json.loads(p0_manifest_path.read_text(
+        encoding='utf-8'))['parameter_before']
     with (ROOT / 'results/goal04_protocol/monthly.csv').open(
             newline='', encoding='utf-8') as stream:
         counts = {row['window']: row for row in csv.DictReader(stream)
@@ -103,6 +111,45 @@ def finalize(accepted: dict, destination: Path) -> dict:
                         record['status'] not in ('OK', 'NOT_APPLICABLE')
                         for record in row['serving'].values())):
                 raise ValueError(f'Phase E fairness or forward slot invalid: {job}/{i}')
+            snapshot = root / f'snapshot-{i}'
+            cache = root / f's1-{i}'
+            if (file_sha256(snapshot / 'manifest.json') !=
+                    slot['snapshot_manifest_sha256'] or
+                    file_sha256(cache / 'manifest.json') !=
+                    slot['cache_manifest_sha256']):
+                raise ValueError(f'Phase E manifest changed: {job}/{i}')
+            graph, _, _ = load_projection_snapshot(snapshot,
+                expected_mapping=lock['terminal_by_repetition'][
+                    str(plan['repetition'])]['terminal_replay']['mapping_sha256'],
+                expected_version=i, expected_boundary=b,
+                expected_source=lock['frozen_input_sha256']['canonical'],
+                materialize=False)
+            identity = json.loads((cache / 'manifest.json').read_text(
+                encoding='utf-8'))['identity']
+            _, cache_manifest = load_verified(cache, identity,
+                expected_manifest_sha256=slot['cache_manifest_sha256'])
+            if (identity['strategy'] != 'S1' or
+                    identity['checkpoint_sha256'] != lock['frozen_input_sha256']['c0'] or
+                    identity['snapshot_sha256'] != slot['snapshot_manifest_sha256'] or
+                    identity['projection_version'] != i or
+                    identity['boundary'] != b or
+                    identity['repetition'] != plan['repetition'] or
+                    identity['mapping_sha256'] != graph['mapping_sha256'] or
+                    identity['source_sha256'] != graph['source_sha256'] or
+                    identity['edges_sha256'] != graph['edges_sha256'] or
+                    identity['degrees_sha256'] != graph['degrees_sha256'] or
+                    identity['coo_sha256'] != graph['coo_sha256'] or
+                    identity['node_count'] != graph['shape'][0] or
+                    identity['dim'] != 64 or identity['layers'] != 3 or
+                    identity['dtype'] != 'torch.float32' or
+                    identity['device'] != 'cuda:0' or
+                    cache_manifest['parameter_before'] != parameter_sha or
+                    graph['edge_count'] != row['graph_edges'] or
+                    graph['edges_sha256'] != row['edges_sha256'] or
+                    graph['degrees_sha256'] != row['degrees_sha256'] or
+                    graph['coo_sha256'] != row['coo_sha256'] or
+                    graph['canonical_watermark_event_id'] != row['watermark']):
+                raise ValueError(f'Phase E S1 provenance differs: {job}/{i}')
             rows[plan['repetition'], b] = row
             if plan['repetition'] == 1:
                 quality_path = root / f'quality-{i}.json'

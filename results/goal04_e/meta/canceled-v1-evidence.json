@@ -1,0 +1,32 @@
+{
+  "schema": "goal04_e_canceled_attempts_v1",
+  "status": "FORWARD_ATTEMPTS_UNCERTAIN",
+  "reason": "Owner canceled each first version and saved a new version",
+  "versions": [
+    {
+      "kernel": "khoakp/moviegraph-v2-phase-e-repetition-1/1",
+      "kaggle_status": "CANCEL_ACKNOWLEDGED",
+      "last_observed_before_cancel": "RUNNING",
+      "downloaded_output_files": 0,
+      "observed_forward_attempts": null,
+      "possible_forward_attempts": [0, 9]
+    },
+    {
+      "kernel": "khoakp/moviegraph-v2-e-r2-j1/1",
+      "kaggle_status": "CANCEL_ACKNOWLEDGED",
+      "last_observed_before_cancel": "RUNNING",
+      "downloaded_output_files": 0,
+      "observed_forward_attempts": null,
+      "possible_forward_attempts": [0, 9]
+    },
+    {
+      "kernel": "khoakp/moviegraph-v2-e-r3-j1/1",
+      "kaggle_status": "CANCEL_ACKNOWLEDGED",
+      "last_observed_before_cancel": "QUEUED",
+      "downloaded_output_files": 0,
+      "observed_forward_attempts": null,
+      "possible_forward_attempts": [0, 9]
+    }
+  ],
+  "accounting_rule": "No output does not prove that the runner never attempted a forward. These versions produce no accepted scientific result."
+}

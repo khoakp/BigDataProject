@@ -4,7 +4,7 @@
 
 ## 1. Giới thiệu và câu hỏi nghiên cứu
 
-Hệ gợi ý dựa trên graph tương tác cần cập nhật khi ratings mới đến. RQ1 hỏi khi nào Incremental Graph Maintenance giữ đúng trạng thái của Full Rebuild mà giảm chi phí. RQ2 hỏi chi phí và chất lượng thay đổi thế nào nếu giữ model cũ (S0), chỉ tính lại propagation (S1), hoặc dùng popularity từ lịch sử quan sát (S2). Phase C mới tạo và chọn checkpoint nền C0; phép so S0/S1/S2 chưa diễn ra.
+Hệ gợi ý dựa trên graph tương tác cần cập nhật khi ratings mới đến. RQ1 hỏi khi nào Incremental Graph Maintenance giữ đúng trạng thái của Full Rebuild mà giảm chi phí. RQ2 hỏi chi phí và chất lượng thay đổi thế nào nếu giữ model cũ (S0), chỉ tính lại propagation (S1), hoặc dùng popularity từ lịch sử quan sát (S2). Phase C chọn checkpoint C0; D5 development và Phase E final holdout đã so ba chiến lược trên cohort cố định, [final lock](../../results/goal04_e/meta/final-lock.json) đã được [Owner nghiệm thu](../../results/goal04_e/meta/owner-acceptance.json).
 
 ## 2. Cơ sở lý thuyết
 
@@ -12,11 +12,11 @@ MovieLens 32M được canonicalize theo `(event_ts,user_raw_id,movie_raw_id,sou
 
 ## 3. Phương pháp và kiến trúc
 
-Luồng: raw CSV → canonical Parquet → fixed-cohort projection/versioned normalized G0 → một LightGCN training trajectory → C4 checkpoints → C5 monthly validation → C6 C0 selection. Base cutoff là 01/01/2020 UTC; 2020 là validation, 2021–2022 development và Jan–Sep 2023 final holdout chưa mở. Model cohort cố định **49.587 users, 40.666 movies, 4.999.981 base positive edges, 90.253 nodes**. G0 chỉ có events `< cutoff`; mọi strategy sau này phải dùng cùng candidate catalog, observed-positive mask và evaluation users. [Architecture](../current/architecture.md), [C3](../research/goal04-phase-c3.md), [Phase C](../research/goal04-phase-c.md).
+Luồng: raw CSV → canonical Parquet → fixed-cohort projection/versioned normalized G0 → một LightGCN training trajectory → C4 checkpoints → C5 monthly validation → C6 C0 selection → D5 development → Phase E final holdout. Base cutoff là 01/01/2020 UTC; 2020 là validation, 2021–2022 development và Jan–Sep 2023 là final holdout đã khóa. Model cohort cố định **49.587 users, 40.666 movies, 4.999.981 base positive edges, 90.253 nodes**. G0 chỉ có events `< cutoff`; cả ba strategy dùng cùng candidate catalog, observed-positive mask và evaluation users. [Architecture](../current/architecture.md), [C3](../research/goal04-phase-c3.md), [Phase C](../research/goal04-phase-c.md), [E](../research/goal04-phase-e.md).
 
 ## 4. Thiết kế thực nghiệm
 
-RQ1 dùng exact graph/degree equivalence trước khi so chi phí Full/Incremental; paired runs và snapshot cadence được mô tả trong [D12](../research/d12-exp01-results.md) và [D13](../research/d13-exp02-results.md). RQ2 dùng một seed 7, LightGCN dim64/layers3, BPR batch1024, Adam LR0,001, tối đa 5.000 steps; checkpoints 0/500/1500/3000/5000. C5 chấm full catalog và rolling mask trên 12 monthly windows 2020, chọn bằng macro NDCG@20, tie Recall@20 rồi step nhỏ nhất. Offline quality khác serving-like ranking cost; protocol ấn định ba repetitions cho Phase D, chưa được chạy.
+RQ1 dùng exact graph/degree equivalence trước khi so chi phí Full/Incremental; paired runs và snapshot cadence được mô tả trong [D12](../research/d12-exp01-results.md) và [D13](../research/d13-exp02-results.md). RQ2 dùng một seed 7, LightGCN dim64/layers3, BPR batch1024, Adam LR0,001, tối đa 5.000 steps; checkpoints 0/500/1500/3000/5000. C5 chấm full catalog và rolling mask trên 12 monthly windows 2020, chọn bằng macro NDCG@20, tie Recall@20 rồi step nhỏ nhất. D5/E giữ C0 bất biến: S0 dùng P0/G0, S1 tính lại propagation trên history `< b`, S2 popularity theo history; cùng 40.666 phim, mask, users, Top-20. Repetition 1 chấm quality và serving-like; repetitions 2–3 chỉ đo serving-like. Primary macro mean qua 24 development hoặc 9 holdout windows riêng; paired bootstrap 2.000 replicate theo raw user ID, seed 7. [Protocol](../current/experiment-protocol.md), [D5](../research/goal04-phase-d5.md), [E](../research/goal04-phase-e.md).
 
 ## 5. Kết quả và thảo luận
 
@@ -34,12 +34,20 @@ RQ1 dùng exact graph/degree equivalence trước khi so chi phí Full/Increment
 
 C6 chọn **C0 step 1500**, SHA `2bf073f3…e66`; NDCG hơn step 500 khoảng 0,000113748. Step 3000 có loss thấp hơn nhưng không thắng validation NDCG. C5 runner mất 147,304 s, peak CPU process-tree RSS 5.762.551.808 bytes. [C0 selection](../../results/goal04_training/selection.json), [C5 matrix](../../results/goal04_c5/run_02/download/goal04_c5/validation-matrix.json).
 
-**[CHƯA CÓ DỮ LIỆU]** Bảng paired S1−S0, S2 reference, coverage/CI theo 2021–2022 và cost repetitions. Cần Phase D implementation, toy gates, real preflight và Owner phê duyệt GPU budget; không suy kết quả từ Phase C. **[CHƯA CÓ DỮ LIỆU]** Final holdout Jan–Sep 2023; chỉ chấm sau khi khóa policy và được phép.
+**RQ2 D5/E:** [Development summary](../../results/goal04_d5/summary/summary.json) có đủ 24 tháng; [holdout summary](../../results/goal04_e/summary/summary.json) có đủ 9 tháng, 27 quality và 81 serving strategy-window, 18.207 per-user-strategy rows. Holdout macro:
+
+| Strategy | Recall@20 | NDCG@20 |
+| --- | ---: | ---: |
+| S0 stale P0 | 0,04194321 | 0,02524771 |
+| S1 propagation-only | 0,04238501 | 0,02538687 |
+| S2 popularity | 0,04251499 | 0,02568903 |
+
+S1−S0 ΔRecall `+0,00044180` (CI 95% `[0,00002554; 0,00099658]`) và ΔNDCG `+0,00013917` (`[0,00002926; 0,00027758]`); S2−S0 ΔNDCG `+0,00044132` (`[0,00003974; 0,00087534]`) nhưng Recall CI cắt 0; S1−S2 CI cắt 0 ở cả hai metric. Đây là chênh lệch nhỏ trên fixed warm cohort, conditional một C0/seed và không điều chỉnh nhiều so sánh. 9 tháng có 593–806 eligible users/tháng, warm-pair coverage 5,59–8,93%; không ngoại suy quality toàn MovieLens. [Monthly/CI/cost chi tiết](../research/goal04-phase-e.md). Serving-like batch ranking median S0/S1/S2 63,00/62,45/72,22 giây cho tối đa 1.000 user; S1 propagation median 0,203 giây nhưng fully charged boundary cost 405,09 giây, so S0 321,13 giây. Không gọi batch timing là single-request latency hoặc cộng timer shared ba lần. Ba runner v2 thành công cộng 30.573,64 giây execution; canceled versions có physical forward attempts chưa rõ. [Final lock](../../results/goal04_e/meta/final-lock.json) đã được [Owner nghiệm thu](../../results/goal04_e/meta/owner-acceptance.json).
 
 ## 6. Kết luận và hạn chế
 
-Đã khóa protocol, xác minh G0 và có một C0 reproducible cho nghiên cứu freshness. C0 selection dựa stale-G0 validation nên có thể ưu ái S0 khi so S1. Một seed, fixed warm cohort và chênh NDCG nhỏ không cho phép tuyên bố significance hay khái quát toàn MovieLens 32M. C3 single-boundary timing không chứng minh Phase D đáp ứng ngân sách. RQ2 cost–quality chưa có kết luận.
+Đã khóa protocol, xác minh G0/C0/P0, hoàn tất development và final holdout với 100 accepted scheduled forwards, 0 optimizer update trong D/E. Trên warm cohort, S1 cải thiện nhỏ so S0 theo macro Recall/NDCG và paired CI conditional; S2 có NDCG macro cao nhất, S1−S2 chưa tách rõ. Vì thế không tuyên bố S1 luôn tốt hơn hoặc incremental graph update gây ra chất lượng cao hơn. C0 selection dựa stale-G0 validation có thể ưu ái S0; một seed, fixed warm cohort, support đã được xem và CI không điều chỉnh multiplicity hạn chế suy rộng. RQ1 conclusions vẫn theo phạm vi D12/D13, không suy 32M từ prefix. Owner đã nghiệm thu final lock bằng [bản ghi riêng](../../results/goal04_e/meta/owner-acceptance.json).
 
 ## 7. Tài liệu tham khảo và phụ lục
 
-**[CẦN HOÀN THIỆN]** Danh mục paper gốc về LightGCN, BPR, recommender evaluation và MovieLens theo chuẩn trích dẫn của trường; không tự chế DOI/trang. Phụ lục cần protocol, hashes, raw comparison, run versions và lệnh verification từ [artifact recovery](../current/artifact-recovery.md). Các biểu đồ hiện có: [RQ1 crossover](../report-assets/exp01_crossover.svg), [snapshot tradeoff](../report-assets/exp02_cost_staleness.svg). Chưa tạo figure RQ2 S0/S1.
+**[CẦN HOÀN THIỆN]** Danh mục paper gốc về LightGCN, BPR, recommender evaluation và MovieLens theo chuẩn trích dẫn của trường; không tự chế DOI/trang. Phụ lục có thể lấy protocol, hashes, bảng monthly, run versions và lệnh verification từ [artifact recovery](../current/artifact-recovery.md) cùng [Phase E lock](../../results/goal04_e/meta/final-lock.json). Các biểu đồ hiện có: [RQ1 crossover](../report-assets/exp01_crossover.svg), [snapshot tradeoff](../report-assets/exp02_cost_staleness.svg). Figure RQ2 chưa tạo; bảng đã kiểm chứng là nguồn cho hình nếu làm sau.

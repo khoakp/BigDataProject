@@ -1,0 +1,19 @@
+{
+  "schema": "goal04_e_owner_acceptance_v1",
+  "status": "GOAL04_COMPLETE",
+  "recorded_at_utc": "2026-11-29T15:13:00Z",
+  "owner_decision": "Accept Phase E final holdout results and Final Research Lock; close GOAL 04 and research experimentation",
+  "final_lock_sha256": "22facf2ecf2fe7872367a8303e103b7695903ac9f54b2a2e3d3104df8bc00553",
+  "summary_sha256": "dc90d81025fa7be389c5cdff4bf64695d6dba48159ec6335bb773712edf6ad1d",
+  "forward_ledger_sha256": "2b0a562c53fb32d774359908f640c4b50684ea2bd98a0d54f2599a9587b02c19",
+  "accepted_scheduled_forwards": 100,
+  "optimizer_updates": 0,
+  "limitations_accepted": [
+    "Fixed warm cohort and catalog coverage; no claim for all MovieLens users or movies",
+    "One frozen C0 checkpoint and training seed",
+    "User-cluster bootstrap conditional on that C0 and seed, with unadjusted multiple comparisons",
+    "Canceled D5 and Phase E versions have uncertain physical forward attempts",
+    "Incomplete cost telemetry, including unverified post-run Kaggle quota and uninstrumented bootstrap time"
+  ],
+  "historical_lock_unchanged": true
+}

@@ -1,0 +1,66 @@
+{
+  "distinct_users": 2436,
+  "empty_resamples": 0,
+  "intervals": {
+    "S1-S0": {
+      "ndcg_20": {
+        "ci_95": [
+          2.9256291138209677e-05,
+          0.00027758379039849993
+        ],
+        "estimate": 0.00013916588893181023
+      },
+      "recall_20": {
+        "ci_95": [
+          2.5537570724144207e-05,
+          0.0009965778386269487
+        ],
+        "estimate": 0.00044180297327339686
+      }
+    },
+    "S1-S2": {
+      "ndcg_20": {
+        "ci_95": [
+          -0.0007059271391666672,
+          8.987269935103922e-05
+        ],
+        "estimate": -0.00030215370992661824
+      },
+      "recall_20": {
+        "ci_95": [
+          -0.0011196540344688933,
+          0.000938321536114363
+        ],
+        "estimate": -0.0001299830666650043
+      }
+    },
+    "S2-S0": {
+      "ndcg_20": {
+        "ci_95": [
+          3.973961150254711e-05,
+          0.0008753420957690945
+        ],
+        "estimate": 0.0004413195988584285
+      },
+      "recall_20": {
+        "ci_95": [
+          -0.0006001304630592486,
+          0.0016587514174941835
+        ],
+        "estimate": 0.0005717860399384011
+      }
+    }
+  },
+  "invalid_replicates": 0,
+  "limitations": [
+    "Fixed C0 checkpoint and training seed",
+    "No correction for multiple comparisons",
+    "Low-support months may make intervals unstable"
+  ],
+  "original_empty_windows": 0,
+  "replicates": 2000,
+  "seed": 7,
+  "user_windows": 6069,
+  "valid_replicates": 2000,
+  "window_count": 9
+}

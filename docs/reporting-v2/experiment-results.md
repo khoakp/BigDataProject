@@ -1,8 +1,8 @@
 # Kết quả thực nghiệm có truy xuất nguồn v2
 
-**Cập nhật D5 ngày 29/11/2026:** Các bảng D5 bên dưới là ảnh chụp tiến độ ngày 28/11, không phải trạng thái mới nhất. Development đã hoàn tất 12/12 job, 24 tháng quality, 72 quality strategy-window và 216 serving strategy-window; bootstrap user-cluster 2.000 replicate đã kiểm chứng. Số liệu và giới hạn diễn giải hiện hành nằm trong [báo cáo D5](../research/goal04-phase-d5.md), [summary](../../results/goal04_d5/summary/summary.json), [claim map](claim-evidence-map.md) và [development lock](../../results/goal04_d5/meta/development-lock.json). Phase E holdout chưa chạy; các dòng PARTIAL bên dưới chỉ mô tả snapshot cũ.
+**Cập nhật Phase E ngày 29/11/2026:** Development đã khóa và final holdout Jan–Sep 2023 đã qua verifier độc lập; [Phase E summary](../../results/goal04_e/summary/summary.json), [final lock](../../results/goal04_e/meta/final-lock.json) và [báo cáo](../research/goal04-phase-e.md) là bằng chứng đã được [Owner nghiệm thu](../../results/goal04_e/meta/owner-acceptance.json). Mục 7–11 bên dưới giữ ảnh chụp D5 ngày 28/11; kết quả Phase E hiện hành ở mục 12.
 
-**Last updated:** 28/11/2026, 20:30 ICT (UTC+07). **Source branch:** `develop/v2`. **Source commit:** HEAD `f01a05285c052157af51838d252cb6cc1244b789`; run lịch sử có commit riêng bên dưới, working-tree D5/protocol/source đang dirty và không thuộc HEAD. **Evidence snapshot:** [research index](../research/README.md), [D5](../research/goal04-phase-d5.md) mục 23, [wave ledger](../../results/goal04_d5/meta/forward-ledger-wave.json) ghi 11:30 UTC, [Job 4 v2 observation](../../results/goal04_d5/meta/job4-v2-observation.json) 11:31 UTC. **Document status:** tổng hợp có căn cứ, chờ Owner nghiệm thu; D5 chỉ partial development. **Outstanding verification:** trạng thái live sau snapshot, Job 4/7/10 và các job sau, 24 tháng/cluster bootstrap, Phase E holdout, provenance commit cho uncommitted D5.
+**Historical snapshot:** 28/11/2026, 20:30 ICT (UTC+07), HEAD `f01a05285c052157af51838d252cb6cc1244b789`; không là provenance của mọi run. Phase E source commit `f1eda2a5ec94728f918b36e1f6b44059d77ea2b8`, source ZIP SHA `80cb33ea…644f96dd`, per-job receipts ở [final lock](../../results/goal04_e/meta/final-lock.json). Owner acceptance được ghi riêng tại [bản ghi nghiệm thu](../../results/goal04_e/meta/owner-acceptance.json); không suy từ verifier.
 
 `VERIFIED` dưới đây nghĩa verifier/manifest hiện có hỗ trợ phạm vi nói rõ, **không** đồng nghĩa Owner đã nghiệm thu. `RECORDED_PASS` là pass lịch sử chưa chạy lại trong audit tài liệu này. `[PENDING]`, `[MISSING]`, `[UNVERIFIED]`, `[INVALID]` là các trạng thái dữ liệu, không thay bằng 0. Audit này chỉ đọc báo cáo, raw nhỏ và manifests; không tái chạy experiments/verifier nặng. Xem [Context](project-context.md) cho phương pháp và [Claim Map](claim-evidence-map.md) cho luận điểm.
 
@@ -18,7 +18,7 @@
 | REC-01/S04 | Historical 1M training/test | Khác v2 | RECORDED_PASS: [S04](../research/s04-rec01-results.md), [evidence matrix E-023](../research/evidence-matrix.md) |
 | C3/C4/C5/C6 | G0, một training trajectory, validation và chọn C0 | GOAL 04 Phase C | VERIFIED theo [C3](../../results/goal04_c3/run_03/verification.json), [C4](../../results/goal04_c4/run_04/verification.json), [C5](../../results/goal04_c5/run_02/verification.json), [C6](../../results/goal04_training/verification.json) |
 | D4/D5 Phase D | P0/S1 refresh, development quality rep 1, serving cost reps 1–3 | Monthly 2021–2022 | PARTIAL VERIFIED theo [D4](../research/goal04-phase-d4.md), [D5](../research/goal04-phase-d5.md), [wave completion](../../results/goal04_d5/meta/job3-job6-job9-completion.json); Job 4/7 active tại snapshot |
-| Phase E | 2023 Jan–Sep independent quality holdout và serving | Locked monthly protocol | [PENDING], không có verified result |
+| Phase E | 2023 Jan–Sep independent quality holdout và serving | Locked monthly protocol | VERIFIED: [9-month summary](../../results/goal04_e/summary/summary.json), [final lock](../../results/goal04_e/meta/final-lock.json), [report](../research/goal04-phase-e.md); [Owner accepted](../../results/goal04_e/meta/owner-acceptance.json) |
 | Metadata/D09/S10/S11 | Enrichment, dashboard, feedback integration | Historical 100k/1M | RECORDED_PASS correctness/smoke [E-018/027–029](../research/evidence-matrix.md), không là v2 quality |
 | Reproducibility/S12 | Frozen historical report/artifact checks | Historical | RECORDED_PASS [S12](../s12-reproducibility.md); v2 D5 chưa commit/push |
 
@@ -89,7 +89,7 @@ C4 v4 một seed 7, một trajectory 5.000 steps trên T4 `cuda:0`, optimizer el
 
 C0 tham chiếu bytes C4 step 1500, 23.107.674 bytes, SHA trong mục 1; không train lại. Step 3000 có loss thấp hơn step 1500 nhưng validation NDCG thấp hơn: loss không là luật chọn. Chỉ một seed, chọn trên stale G0 có thể bias S0; 2020 không là independent holdout. REC-01 lịch sử trên 1M/403 warm users có LightGCN test Recall/NDCG@20 0,128000/0,085161, Popularity 0,128099/0,086897; baseline nhỉnh hơn, không trộn với C0 v2 ([S04](../research/s04-rec01-results.md)).
 
-## 7. Refresh development và repetition management
+## 7. Refresh development và repetition management — snapshot 28/11
 
 S0=C0+P0/G0 stale, S1=C0+updated graph propagation mỗi boundary, S2=Popularity; cùng catalog/mask/labels K=20. Offline quality chỉ rep 1; serving-like ranking tối đa 1.000 users dựa **90 ngày lịch sử trước boundary** ở cả 3 reps, scoring chạy riêng. D5 không có retraining/optimizer. Quality theo user rồi macro full windows; mỗi tháng là một window, không là independent training run. D4 tạo P0 một lần và S1 rep 1/b1; [D4 report](../research/goal04-phase-d4.md) ghi 2 forward, 0 optimizer, runner 995,389 s; serving S0/S1/S2 57,9/57,6/67,4 s cho b1. D5 Job 1 giữ b1 và có quality Jan–Jun 2021, Job 2 Jul–Dec 2021, Job 3 Jan–Jun 2022: **18/24 development quality windows verified**. Monthly raw/coverage/strategy metrics nằm tại [D5](../research/goal04-phase-d5.md) và từng job verification; không báo macro 24 tháng sớm.
 
@@ -125,7 +125,7 @@ EXP-01 n=5 paired repeats/case, dùng median paired ratio và min–max trong ra
 | T-C0 | C5/C6, checkpoint selection | [matrix](../../results/goal04_c5/run_02/download/goal04_c5/validation-matrix.json) → `scripts/finalize_goal04_c0.py` → bảng mục 6 | Recall/NDCG fractions, macro 12 validation months; C6 VERIFIED |
 | T-D5-window / F-D5-cost | D5 partial development | [job verifiers](../../results/goal04_d5/meta/job3-job6-job9-completion.json), per-window raw tại `results/goal04_d5/raw/` → [D5](../research/goal04-phase-d5.md); **chưa có hình chính thức** | Chỉ các job verified, % quality và s serving tách riêng; phải giữ caption “partial development, one quality repetition”; không sinh/ghi đè asset lúc session chạy |
 
-## 10. Phần chưa thể đưa vào kết luận chính
+## 10. Phần chưa thể đưa vào kết luận chính — snapshot 28/11
 
 [PENDING] Job 4 v2/Job 7 phiên mới và Job 10; các jobs D5 còn lại; macro 24 development months, paired cluster CI và sensitivity; Phase E 9-month independent holdout. [UNVERIFIED] live statuses sau thời điểm audit, physical forward attempts cancelled, full per-user recomputation từ canonical nguồn trong audit tài liệu; Owner approval cho kết quả D5. [INVALID] C preflight run_01 launcher RSS và C5 v1 validation; D13 diagnostic runs không dùng làm hiệu năng. Chúng vẫn được bảo toàn trong hồ sơ. Các phần Report về RQ2 final quality/uncertainty và Paper kết luận chiến lược tối ưu cần chờ; phương pháp, RQ1, profiling, feasibility, C0 validation và D5 descriptive partial có thể viết với nhãn đúng.
 
@@ -139,7 +139,34 @@ EXP-01 n=5 paired repeats/case, dùng median paired ratio và min–max trong ra
 | RQ1 EXP-01 và cadence | READY cho historical measured grid | Bảng §4–5, negative cases, staleness/availability; hình có raw/script | R1-01–03; không suy 32M/crossover chính xác |
 | Feasibility, training và C0 | READY cho feasibility/validation | 5M T4, C4 trajectory, C0 step 1500; ghi rõ validation 2020 | F-01/R2-01–04; không gọi C0 validation là test |
 | RQ2 development | PARTIAL | D4/D5 18/24 quality windows và 36/72 serving boundaries chỉ mô tả; chờ Job 4/7/10, rest D5, macro/CI | R2-06–08/P-01; một quality repetition, Owner result approval pending |
-| RQ2 final holdout, statistical conclusion | PENDING | Phương pháp đã viết được; kết quả/khẳng định strategy thắng phải chờ 9 full months Phase E và verification | R2-05; October partial không vào primary |
+| RQ2 final holdout, statistical conclusion | VERIFIED, Owner accepted | 9 full months, 27 quality/81 serving strategy-window; chỉ claim theo [Phase E §4–6](../research/goal04-phase-e.md), không tuyên bố strategy luôn thắng | [summary](../../results/goal04_e/summary/summary.json), [lock](../../results/goal04_e/meta/final-lock.json); October partial không vào primary |
 | Reproducibility/limitations | PARTIAL | Historical manifests và per-run hashes có; D5 local/private chưa thành GitHub snapshot ổn định | X-01, [ledger](../../results/goal04_d5/meta/forward-ledger-wave.json); cần commit/push sau Owner approval nếu muốn BigData-report dùng GitHub |
 
 Kiểm tra chéo ba tài liệu tại snapshot: tên Việt/RQ1–RQ2, cutoff `1577836800`, positive `>=4.0`, canonical vs fixed G0, 64d/3 layers/seed 7, C0 step 1500, S2 Popularity, train/validation/development/holdout boundaries, 1 quality +2 cost repetitions, 37 scheduled forwards, 18/24 và 36/72 đều cùng nghĩa. Claim Map không gọi partial D5 là final RQ2; Context không lấy số EXP-01/02 thay Results. Mâu thuẫn tài liệu nguồn còn thấy: [scope](../current/scope-and-decisions.md) vẫn nhắc fine-tuning/retraining của ý tưởng ban đầu, trong khi [protocol GOAL 04](../current/experiment-protocol.md) không cấp ngân sách và dùng S2 Popularity; [architecture](../current/architecture.md) và [research index](../research/README.md) chứa đoạn trạng thái D1–D5 cũ, phải đọc theo milestone/date, không coi câu “chưa có P0/D5” ở các đoạn lịch sử là trạng thái hiện hành. Không sửa các nguồn này trong nhiệm vụ documentation reporting vì chúng đang do session thực nghiệm sử dụng.
+
+## 12. Phase E final holdout — trạng thái hiện hành 29/11
+
+[Verifier job R1](../../results/goal04_e/meta/e-r1-j1-verification.json), [R2](../../results/goal04_e/meta/e-r2-j1-verification.json), [R3](../../results/goal04_e/meta/e-r3-j1-verification.json) và [tính lại nhãn/metric R1](../../results/goal04_e/meta/e-r1-j1-quality-verification.json) PASS. [Final summary](../../results/goal04_e/summary/summary.json) có 9 full windows, 27 quality strategy-window, 81 serving strategy-window, 18.207 per-user-strategy rows, 6.069 user-window, 2.436 distinct users. Tháng 10 partial chỉ có terminal replay, không có S1 refresh/quality. [Monthly quality](../../results/goal04_e/summary/monthly-quality.csv) và [coverage](../../results/goal04_e/summary/monthly-coverage.csv) giữ từng tháng; eligible users 593–806, labels 2.346–4.286/tháng, warm-pair coverage 5,59–8,93%.
+
+| Split/strategy | Macro Recall@20 | Macro NDCG@20 |
+| --- | ---: | ---: |
+| Development S0 | 0,03973709 | 0,02570660 |
+| Development S1 | 0,03987017 | 0,02575300 |
+| Development S2 | 0,03999890 | 0,02585328 |
+| Holdout S0 | 0,04194321 | 0,02524771 |
+| Holdout S1 | 0,04238501 | 0,02538687 |
+| Holdout S2 | 0,04251499 | 0,02568903 |
+
+Hai split tính macro riêng; không pooled 24+9 tháng. Paired holdout [bootstrap](../../results/goal04_e/summary/bootstrap-confidence-intervals.json) theo raw user, 2.000/2.000 replicate hợp lệ, seed 7:
+
+| Contrast | Δ Recall@20 [95% CI] | Δ NDCG@20 [95% CI] |
+| --- | --- | --- |
+| S1−S0 | +0,00044180 [0,00002554; 0,00099658] | +0,00013917 [0,00002926; 0,00027758] |
+| S2−S0 | +0,00057179 [−0,00060013; 0,00165875] | +0,00044132 [0,00003974; 0,00087534] |
+| S1−S2 | −0,00012998 [−0,00111965; 0,00093832] | −0,00030215 [−0,00070593; 0,00008987] |
+
+S1−S0 dương nhỏ trong phân tích có điều kiện trên C0/seed cố định; S1−S2 và S2−S0 Recall CI cắt 0. Không điều chỉnh multiple comparisons và không đo temporal shock/training-seed variability. [Resource costs](../../results/goal04_e/summary/resource-costs.csv) ghi median serving-like ranking batch tối đa 1.000 user S0/S1/S2 = 63,00/62,45/72,22 giây; fully charged boundary-if-alone = 321,13/405,09/393,66 giây, S1 GPU propagation median 0,203 giây. Không gọi batch cost là single-request latency hoặc cộng timer shared ba lần. Ba runner v2 thành công cộng 30.573,64 giây execution, không phải calendar elapsed. [Forward ledger](../../results/goal04_e/meta/forward-ledger-final.json) có 73 D5 +27 Phase E accepted scheduled forwards, 0 optimizer; 3 Phase E v1 hủy vẫn có physical attempts chưa xác định. [Final lock](../../results/goal04_e/meta/final-lock.json) giữ nguyên trạng thái lịch sử; [Owner acceptance](../../results/goal04_e/meta/owner-acceptance.json) ghi nghiệm thu riêng. Xem [Phase E report](../research/goal04-phase-e.md) cho cả chín tháng, coverage, timer và giới hạn.
+
+## 13. Trạng thái sau Owner acceptance
+
+`GOAL04_COMPLETE`: development 24 tháng và holdout 9 tháng đã được chốt theo [Owner acceptance](../../results/goal04_e/meta/owner-acceptance.json), [final lock](../../results/goal04_e/meta/final-lock.json) và [D5 development lock](../../results/goal04_d5/meta/development-lock.json). Mục 7–11 là snapshot lịch sử ngày 28/11, không là trạng thái hiện hành. Bảng kết quả hiện hành ở mục 12; per-run source, receipts và [recovery guide](../current/artifact-recovery.md) dùng cho tái lập. Research experimentation hoàn tất; report, paper, slides và Streamlit v2 là công việc tiếp theo, chưa thực hiện trong GOAL 04.

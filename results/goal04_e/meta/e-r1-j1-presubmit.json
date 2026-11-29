@@ -1,0 +1,43 @@
+{
+  "approval_remote_download_sha256": "0ff26f920bb312d5294d98dced9fc3f906ecbf721c36802a8a06f85ea10449fe",
+  "approval_remote_private": true,
+  "approval_remote_version": 1,
+  "approval_sha256": "0ff26f920bb312d5294d98dced9fc3f906ecbf721c36802a8a06f85ea10449fe",
+  "baseline_git": "f1eda2a5ec94728f918b36e1f6b44059d77ea2b8",
+  "checked_utc": "2026-11-29T06:04:39.753205+00:00",
+  "d5_acceptance_sha256": "ed428bf191970a2473affc3f0f4cd1712b8c1d93718c3950d1cf7ff35cb72181",
+  "d5_lock_sha256": "281c519701b88eb09ba60119c46e20803f937e20b43e3328ce84a295a1d39c92",
+  "execution_plan_canonical_sha256": "baf9b064afccd6843fca44a7c0d12c2313c735b371d1d7915e72416cb066d094",
+  "execution_plan_raw_sha256": "02845ecb6471827f02ac5961955079aa88973eaac7f179d64b5280850e1c937d",
+  "existing_exact_kernel_matches": 0,
+  "inputs": {
+    "c3_kernel": 3,
+    "c4_kernel": 4,
+    "canonical_dataset": 1,
+    "d4_kernel": 5,
+    "d5_r1_j4_kernel": 2,
+    "feasibility_dataset": 2
+  },
+  "job_id": "e-r1-j1",
+  "new_s1_forwards": 9,
+  "optimizer_updates": 0,
+  "platform_session_limit_seconds": 43200,
+  "quota_evidence": {
+    "checked_local": "2026-11-29 12:47 Asia/Saigon",
+    "phase_e_estimate_seconds": 31795,
+    "planned_job_seconds": 18000,
+    "remaining_seconds": 59520,
+    "safety_margin_seconds": 3600,
+    "source": "Owner Kaggle Account Settings"
+  },
+  "schema": "goal04_e_presubmit_v1",
+  "source_bundle_sha256": "80cb33ea12405cd722a65c929b3ccf03edb8e8ab27c72c107603e893644f96dd",
+  "staging_metadata_sha256": "2d7f2fd686776f6364763fc4af168e1ea77472b04c06600ccd5f1552eab5cefb",
+  "status": "PASS",
+  "tests": {
+    "approval_gate": "PASS",
+    "full_regression": 147,
+    "isolated_cpu_smoke": "PASS",
+    "isolated_import_modules": 24
+  }
+}
