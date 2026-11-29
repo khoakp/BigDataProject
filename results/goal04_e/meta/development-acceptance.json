@@ -1,0 +1,21 @@
+{
+  "accepted_scheduled_forwards": 73,
+  "accepted_utc": "2026-11-29T05:20:14.068643+00:00",
+  "development_lock_sha256": "281c519701b88eb09ba60119c46e20803f937e20b43e3328ce84a295a1d39c92",
+  "development_plan_canonical_sha256": "01d7fe59053d5b19dbf0c56b96db8061667832885e3387644bfe4956e5edce4a",
+  "development_verification_sha256": "1c51e5a9c004ca028a365466b592a8360d966bb39991713334460176fff13434",
+  "holdout_quality_accessed_at_acceptance": false,
+  "optimizer_updates": 0,
+  "owner_decision": "Phase E goal authorization after D5 lock review",
+  "phase_e_scheduled_forwards": 27,
+  "protocol_sha256": "0dbe29cfb3b84f171ada7a2a77c301f7580a76485f9204d9328d0678842b7bb0",
+  "reviewed_baseline_git": "e83d11def7e5bc5df4f0335022c0224a6c72f02e",
+  "schema": "goal04_e_d5_owner_acceptance_v1",
+  "status": "OWNER_ACCEPTED_D5_FOR_PHASE_E",
+  "summary_sha256": "3edfabc63149d3dd091142c3d87da9f4a02752f73113a50a0a583c29744304e2",
+  "terminal_receipts_sha256": {
+    "1": "55edd5aefa31a2295c52f411371d1a36824f93880fc2027c2c37e141766b5d62",
+    "2": "c7a415490cb4db02de0d1c713bea25c4c32430bb999994bb707a8210bd2cfe55",
+    "3": "ad8b1d06d32e0b779c1ce0dc519a5e97107da2b08f427b4978736803dd3ae339"
+  }
+}

@@ -25,6 +25,7 @@ from src.models.refresh_cache import load_verified
 
 FIRST = 1609459200
 END = 1672531200
+HOLDOUT_END = 1696118400
 SOFT_THRESHOLDS_S = dict(propagation=60, graph_setup=300,
                          offline_quality=900, serving_ranking=300)
 
@@ -52,6 +53,25 @@ def segments() -> tuple[dict, ...]:
                                                           (2, 3), (3, 2), (3, 3)) else
                                   6300 if rep == 1 else 5400))
                  for rep in (1, 2, 3) for part in range(4))
+
+
+def holdout_schedule() -> tuple[tuple[int, int], ...]:
+    months = []
+    b = END
+    while b < HOLDOUT_END:
+        e = _next_month(b)
+        months.append((b, e))
+        b = e
+    if len(months) != 9 or months[-1][1] != HOLDOUT_END:
+        raise AssertionError('Final holdout calendar changed')
+    return tuple(months)
+
+
+def holdout_segments() -> tuple[dict, ...]:
+    months = holdout_schedule()
+    return tuple(dict(job_id=f'e-r{rep}-j1', repetition=rep,
+                      phase='E', windows=months, max_new_forwards=9)
+                 for rep in (1, 2, 3))
 
 
 def _atomic_json(path: Path, payload: dict) -> None:
@@ -184,13 +204,15 @@ def run_segment(plan: dict, *, cohort: Path, events: Path, checkpoint: VerifiedC
                 recovery_receipt_sha256: str | None = None,
                 recovery_source_bundle_sha256: str | None = None) -> dict:
     """Never retries a forward. A fresh invocation needs a fresh output directory."""
-    canonical = {s['job_id']: s for s in segments()}
+    holdout = plan.get('phase') == 'E'
+    canonical = {s['job_id']: s for s in (holdout_segments() if holdout else segments())}
     if plan.get('job_id') not in canonical or {
             **plan, 'windows': tuple(tuple(w) for w in plan.get('windows', ()))
             } != canonical[plan['job_id']]:
-        raise ValueError('Unapproved D5 segment')
+        raise ValueError('Unapproved experiment segment')
     rep, windows = plan['repetition'], tuple(tuple(w) for w in plan['windows'])
-    first_index = schedule().index(windows[0])
+    all_windows = schedule() + holdout_schedule() if holdout else schedule()
+    first_index = all_windows.index(windows[0])
     recovery = None
     recovery_verify_s = 0.0
     if recovery_root is not None:
@@ -250,8 +272,10 @@ def run_segment(plan: dict, *, cohort: Path, events: Path, checkpoint: VerifiedC
             identity = json.loads(manifest_path.read_text(encoding='utf-8'))['identity']
             load_verified(cache, identity,
                           expected_manifest_sha256=slot['cache_manifest_sha256'])
+        expected_prior = (f'd5-r{rep}-j4' if holdout else
+                          f'd5-r{rep}-j{int(plan["job_id"][-1])-1}')
         if (previous.get('status') != 'COMPLETE' or
-                previous.get('job_id') != f'd5-r{rep}-j{int(plan["job_id"][-1])-1}' or
+                previous.get('job_id') != expected_prior or
                 previous.get('last_end') != windows[0][0] or
                 previous.get('checkpoint_sha256') != checkpoint.sha256 or
                 previous.get('source_bundle_sha256') != (
@@ -302,7 +326,7 @@ def run_segment(plan: dict, *, cohort: Path, events: Path, checkpoint: VerifiedC
             journal['replay_initialization_s'] = perf_counter() - replay_tick
             resume_index = 4 if recovery is not None else first_index
             reconstruct_tick = perf_counter()
-            for b, _ in schedule()[:resume_index]:
+            for b, _ in all_windows[:resume_index]:
                 replay.advance(b)
             if recovery is not None:
                 journal['recovery_replay_s'] = perf_counter() - reconstruct_tick
@@ -468,7 +492,8 @@ def run_segment(plan: dict, *, cohort: Path, events: Path, checkpoint: VerifiedC
                     row['duckdb_memory_unavailable_reason'] = str(exc)
                 if rep == 1:
                     tick = perf_counter()
-                    bundle = make_quality_bundle(replay, history, e, split='development')
+                    bundle = make_quality_bundle(replay, history, e,
+                                                 split='holdout' if holdout else 'development')
                     row['quality_bundle_s'] = perf_counter() - tick
                     ranks = {}
                     for strategy in ORDERS[rep]:

@@ -164,27 +164,43 @@ def paired_comparisons(per_user_rows: list[dict]) -> dict:
 def bootstrap_development(per_user_rows: list[dict], window_rows: list[dict],
                           *, replicates: int = 2000, seed: int = 7) -> dict:
     """Paired raw-user cluster bootstrap of the complete 24-window macro estimand."""
+    return _bootstrap_split(per_user_rows, window_rows, split='development',
+                            first_year=2021, month_count=24,
+                            replicates=replicates, seed=seed)
+
+
+def bootstrap_holdout(per_user_rows: list[dict], window_rows: list[dict],
+                      *, replicates: int = 2000, seed: int = 7) -> dict:
+    """Same frozen cluster bootstrap on the nine independent holdout windows."""
+    return _bootstrap_split(per_user_rows, window_rows, split='holdout',
+                            first_year=2023, month_count=9,
+                            replicates=replicates, seed=seed)
+
+
+def _bootstrap_split(per_user_rows: list[dict], window_rows: list[dict], *,
+                     split: str, first_year: int, month_count: int,
+                     replicates: int, seed: int) -> dict:
     if type(replicates) is not int or replicates < 1 or type(seed) is not int:
         raise ValueError('Invalid bootstrap configuration')
     months = [(row['b'], row['e']) for row in window_rows if row['strategy'] == 'S0']
     expected_months = []
-    for i in range(24):
-        year, month = 2021 + i // 12, i % 12 + 1
+    for i in range(month_count):
+        year, month = first_year + i // 12, i % 12 + 1
         following = datetime(year + (month == 12), month % 12 + 1, 1,
                              tzinfo=timezone.utc)
         expected_months.append((int(datetime(year, month, 1,
             tzinfo=timezone.utc).timestamp()), int(following.timestamp())))
     if months != expected_months:
-        raise ValueError('Bootstrap requires all 24 complete development months')
-    summary = aggregate_split(window_rows, split='development')
-    if any(v['full_windows'] != 24 for v in summary['strategies'].values()):
-        raise ValueError('Incomplete development quality windows')
+        raise ValueError(f'Bootstrap requires all {month_count} complete {split} months')
+    summary = aggregate_split(window_rows, split=split)
+    if any(v['full_windows'] != month_count for v in summary['strategies'].values()):
+        raise ValueError(f'Incomplete {split} quality windows')
     windows = {(row['b'], row['e']): row for row in window_rows if row['strategy'] == 'S0'}
     grouped = defaultdict(dict)
     for row in per_user_rows:
-        if (row['split'] != 'development' or not row['full_window'] or
+        if (row['split'] != split or not row['full_window'] or
                 (row['b'], row['e']) not in windows):
-            raise ValueError('Bootstrap row outside complete development split')
+            raise ValueError(f'Bootstrap row outside complete {split} split')
         key = (row['b'], row['e'], row['raw_user_id'])
         if row['strategy'] in grouped[key]:
             raise ValueError('Duplicate strategy/user/window row')
@@ -256,7 +272,7 @@ def bootstrap_development(per_user_rows: list[dict], window_rows: list[dict],
                 valid_replicates=replicates - invalid, invalid_replicates=invalid,
                 empty_resamples=empty_resamples,
                 original_empty_windows=sum(not by_month[m] for m in months),
-                distinct_users=len(users), user_windows=len(grouped), window_count=24,
+                distinct_users=len(users), user_windows=len(grouped), window_count=month_count,
                 intervals=intervals,
                 limitations=['Fixed C0 checkpoint and training seed',
                              'No correction for multiple comparisons',
