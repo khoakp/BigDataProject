@@ -11,3 +11,5 @@
 - **Frozen submission evidence:** [final report](../final-report.md), [report assets](../report-assets/README.md), [defense notes](../s13-defense-qa.md) và `docs/s12-freeze-manifest.json`.
 
 Các milestone khác ở [archive](../archive/README.md). Compatibility notes tại root `docs/` chỉ giữ những path mà frozen report hoặc report scripts đang tham chiếu.
+
+- **D4/D5 hiện hành:** [D4 v5 preflight và hai forward đã tính](goal04-phase-d4.md); [D5-A implementation, continuation, thống kê và gói chờ phê duyệt](goal04-phase-d5.md). D5-B chưa chạy, không có development/holdout quality mới. Các mô tả D1–D3 ở trên là trạng thái lịch sử của từng mốc.

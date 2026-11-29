@@ -1,0 +1,25 @@
+{
+  "schema": "goal04_d5_final_wave_running_observation_v1",
+  "observed_utc": "2026-11-28T16:10:37.586633+00:00",
+  "job8": {
+    "kernel": "khoakp/moviegraph-v2-d5-r2-j4",
+    "version": 1,
+    "status": "RUNNING"
+  },
+  "job11": {
+    "kernel": "khoakp/moviegraph-v2-d5-r3-j3",
+    "version": 2,
+    "status": "RUNNING",
+    "source_bundle_sha256": "6f5a5826f7c3da46480f0ce9af50c524bbba2fb1ff80b149d917a8b990337e1b",
+    "remote_metadata_sha256": "f3430c4c8305193d014d34be4858d873018074ab93c7ee5904d24028f3b75909"
+  },
+  "cancelled_job11_v1": {
+    "status": "CANCEL_ACKNOWLEDGED",
+    "owner_attested_manual_save_version": true,
+    "output_files": 0,
+    "physical_forward_attempts": "UNVERIFIED_0_TO_6",
+    "remote_metadata_sha256": "54ea32ac62d5fbf8f4c7a346d27b54fdefb849b75c1e25a3b1eeb90f6ad3bd21"
+  },
+  "accepted_new_forwards": 0,
+  "job12_submitted": false
+}

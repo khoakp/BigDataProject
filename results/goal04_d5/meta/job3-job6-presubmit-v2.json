@@ -1,0 +1,99 @@
+{
+  "schema": "goal04_d5_job3_job6_presubmit_owner_time_waiver_v1",
+  "status": "READY_TO_SUBMIT_WITH_OWNER_TIME_WAIVER",
+  "recorded_utc": "2026-11-28T03:54:15.566470+00:00",
+  "owner_decision": "Owner 2026-11-28: bỏ qua vấn đề cân nhắc về thời gian cứ việc chạy job",
+  "owner_time_gate_waiver": true,
+  "quota_current_s": null,
+  "quota_reason": "Owner waived time feasibility gate; Kaggle platform controls available quota; no quota invented",
+  "historical_budget_projection_s": 109586.55574389201,
+  "former_30h_cap_s": 108000,
+  "forward_budget": {
+    "consumed": 19,
+    "job3": 6,
+    "job6": 6,
+    "d5_remaining_after_success": 42,
+    "phase_e_reserved": 27
+  },
+  "source_bundle_sha256": "af53cd2d9d1b7f2e3e4c68d9b453481e47b3d1b22e54c349c922749b1cb90094",
+  "source_files": 26,
+  "git_head": "f01a05285c052157af51838d252cb6cc1244b789",
+  "plan_canonical_sha256": "ba00c325cd28f5acb088892b3f16c888a861382b46fb467c4fa33f87daecb421",
+  "plan_raw_sha256": "6009cbc15df121001663dc8f8964129789f3c42b28cfe956c86aeeb7414d8851",
+  "input_sha256": {
+    "c0": "2bf073f328551561bf21941ee9fa7f3d239080139922de348f86426862a25e66",
+    "g0_manifest": "0feaa2c521b0adb364fa78468a86f8a39fac979d630053fe0cb8aff39910ebdb",
+    "canonical": "494a1e70e67a2d750297872020b3919da9e557dd68cb631f53d2c5cb9570f73e",
+    "cohort_manifest": "10411c083ec8076bf831e4cbf5c8180518fcd557feaa43898142547ced77929e",
+    "d4_report": "04a47dc3c8c4fe1c5aec211dec2c37a59bac0acc2c39059cfecaaa774945185d",
+    "p0_manifest": "57696036dd11d1b2e9a5f1d8871967e9e787e9002b6e74377519129d870547c9",
+    "p0_tensor": "f928023efb425a40f272935063358d9663c60957a65c3f9a1db5b04dda04abea",
+    "s1_manifest": "4e5d4dc6890126a5596fa8a9362241a7dfa30aadc887b739f3e984a759d29321",
+    "s1_tensor": "8e80835779b28d908cebfcd0d1e30b8795d7ce58462097bce862fc1e075df93c",
+    "snapshot_manifest": "7014a3ededc73820d434db96a793a75d21b8eb7fc018ff38f19eaf447a76d13d"
+  },
+  "jobs": {
+    "d5-r1-j3": {
+      "runner_sha256": "0cdb438d64a51113f15e355529baa43b6a45162bdcb31497fb0bbc183d63abc6",
+      "metadata_sha256": "b6a41d32d1f9e6dcd039fe295e145499bbfb262e29b055277954cf328e9b20db",
+      "approval_sha256": "383bf6e8f4efd15a8b069d49c883db9ff2c00010bbbc4ea4f25dd3c12cb3b288",
+      "approval_dataset": "khoakp/moviegraph-d5-j3-approval",
+      "approval_dataset_version": 1,
+      "approval_private": true,
+      "prior_receipt_sha256": "5302a5f1b89490251e3c5950dde57f6890626cd72ff98d7014e435a5901ed7fc",
+      "prior_kernel_version": 1,
+      "planned_new_forwards": 6
+    },
+    "d5-r2-j2": {
+      "runner_sha256": "ce176f5f7802524c3d1464ab449005e7738de5acfbbff78c3adc5e222e6a6bed",
+      "metadata_sha256": "751aff22575f206e9848c8b6ef26e2f02316202454fc58a4016ec2c882bf4f72",
+      "approval_sha256": "2a7de0334b419816ce76c209034d57eae338a6eeddc165475daadd9ffe65e05b",
+      "approval_dataset": "khoakp/moviegraph-d5-j6-approval",
+      "approval_dataset_version": 1,
+      "approval_private": true,
+      "prior_receipt_sha256": "ba1274a14b308ebb7a33227e474ffd60fa47f1ce602a74535d21f5fffc6aefb9",
+      "prior_kernel_version": 1,
+      "planned_new_forwards": 6
+    }
+  },
+  "remote_verified": {
+    "base_datasets": {
+      "feasibility": {
+        "private": true,
+        "version": 2
+      },
+      "canonical": {
+        "private": true,
+        "version": 1
+      }
+    },
+    "prior_job2_source_byte_equal": true,
+    "prior_job5_source_byte_equal": true,
+    "prior_kernel_statuses": "C3/C4/D4/Job2/Job5 COMPLETE",
+    "approval_datasets_byte_equal": true,
+    "target_kernel_exact_matches": 0
+  },
+  "local_verified": {
+    "c0_g0_d4": true,
+    "job2_job5_receipts_and_replay": true,
+    "static_package": "PASS 12 jobs 26 files",
+    "targeted_tests": "12 PASS",
+    "full_regression": "141 PASS",
+    "isolated": "PASS 23 project modules, two-segment CPU smoke, 2 waiver approvals, missing approval blocked",
+    "git_diff_check": "PASS"
+  },
+  "execution_constraints": {
+    "job3_windows": "2022-01..2022-06",
+    "job6_windows": "2021-07..2021-12",
+    "job3_order": "S0->S1->S2",
+    "job6_order": "S1->S2->S0",
+    "device": "cuda:0",
+    "gpu": "Tesla T4",
+    "platform_session_cap_s": 43200,
+    "min_host_available_bytes": 6442450944,
+    "min_disk_free_bytes": 10737418240,
+    "min_gpu_free_fraction": 0.3,
+    "optimizer_updates": 0
+  },
+  "submission": "NOT_YET_SUBMITTED"
+}

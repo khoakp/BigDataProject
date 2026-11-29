@@ -1,0 +1,60 @@
+{
+  "accepted_scheduled_forwards_before_wave": 37,
+  "budget_policy": "32-hour D/E estimate is planning only; Kaggle quota and 43200-second platform session limit enforced",
+  "git_branch": "develop/v2",
+  "git_head": "f01a05285c052157af51838d252cb6cc1244b789",
+  "job10_transfer": {
+    "dataset": "khoakp/moviegraph-v2-d5-job9-continuation",
+    "omitted_replay_db": "reconstructed_and_compared_to_parent_terminal_state",
+    "private": true,
+    "remote_payload_sha256_verified": "51_OF_51_PLUS_MANIFEST",
+    "transfer_manifest_sha256": "e081adac8145d7714b2a1dad07e987d6cd164480731f531605cbb6020b3bf742",
+    "version": 1
+  },
+  "jobs": {
+    "d5-r1-j4": {
+      "approval_sha256": "02b80321a0c1b1c40534cb047163a9d10d6c856d325db6cf1b01d9df0c939b35",
+      "approved_prior_receipt_sha256": "1b57fd80b6fb1f4869ed03186f904a03c0cf844aa5a979afab936e5b495872b8",
+      "metadata_sha256": "53cd26fb37ddcdeaa8cd87ac4e6f63c00d8f930ea05392db9ec2cc6116a8f4d1",
+      "runner_sha256": "c0ab8c2e510f0f19bf1877a8cea4d012814b19ad81a3d4cfffae0921600ac3b6"
+    },
+    "d5-r2-j3": {
+      "approval_sha256": "7bcc6fbfaa6ff9ab203f15e4251dc6b22f54c2889fea64718faf3ecc443785c1",
+      "approved_prior_receipt_sha256": "1491bc210d284ff6668672a4f550c85c1f2603e73460f827c7134c2022a3fa62",
+      "metadata_sha256": "ab72f051304a08eed2bf7b7ddb66da8aac885a30abfd1e64d59bbd1381827c0e",
+      "runner_sha256": "74891002070c6d8789f80097b7580e5df3d156b73ff8219131f91dd8e9e3ec1c"
+    },
+    "d5-r3-j2": {
+      "approval_sha256": "17a0dee8cb42257e3ffb0fcbc3a992f2478ae27640b7890a0a4eb2b1e14530cc",
+      "approved_prior_receipt_sha256": "641ed6cd69b177cfaf33751332ce181b47886a5b7e9a79efafa20cdd422fadbc",
+      "metadata_sha256": "4f8d1af06035b0dc3e094a86f71394704824128bf41c48f63affb7ed3e19c6c0",
+      "runner_sha256": "6bdf36b86cf36e564269a0adaeb74f3b0e44bcd3148489c2d710dcde0e22fb30"
+    }
+  },
+  "plan_canonical_sha256": "7ba973a33a24b87523a5e6b0662c3d2903791a8c6bb6ba05f6b5ae0e1e85745c",
+  "plan_raw_sha256": "ab3a41ae6afdc87aadad80afd9b2e49788bdbef05cf47ffaeb32551fa8da8349",
+  "predecessor_versions": {
+    "d5-r1-j4": "khoakp/moviegraph-v2-d5-r1-j3/2 COMPLETE",
+    "d5-r2-j3": "khoakp/moviegraph-v2-d5-r2-j2/1 COMPLETE",
+    "d5-r3-j2": "oanhlu/moviegraph-v2-d5-r3-j1/1 previously verified; transfer private v1 remote SHA pending"
+  },
+  "quota": {
+    "account": "khoakp",
+    "observed_utc": "2026-11-28T09:55:04.048248+00:00",
+    "planned_job4_job7_job10_s": 23500,
+    "remaining_s": 93310.192,
+    "reserved_s": 0,
+    "safety_margin_s": 3600
+  },
+  "recorded_utc": "2026-11-28T09:59:14.946120+00:00",
+  "schema": "goal04_d5_next_wave_presubmit_v1",
+  "source_bundle_sha256": "1c5c1b4b862a3ed64c157cb24b567377a414b1f6bb2d02138ffe3f5f3d2882b0",
+  "status": "ALL_THREE_PRESUBMIT_GATES_PASS",
+  "tests": {
+    "full_regression": "141 PASS on rerun; initial run 140/141 with isolated toy recovery pass",
+    "isolated": "23 runtime project modules from ZIP; 2 repetition continuation toy runs PASS; 4 CPU S1 toy forwards, 0 optimizer",
+    "static": "12 jobs/26 source files PASS",
+    "targeted": "12 PASS"
+  },
+  "uncertain_job3_v1_attempts": "0_TO_6"
+}

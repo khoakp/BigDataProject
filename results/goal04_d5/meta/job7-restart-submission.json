@@ -1,0 +1,16 @@
+{
+  "schema": "goal04_d5_job7_restart_submission_v1",
+  "recorded_utc": "2026-11-28T11:23:35.457911+00:00",
+  "kernel": "khoakp/moviegraph-v2-d5-r2-j3",
+  "new_kernel_id": 148066277,
+  "new_version": 1,
+  "status": "QUEUED",
+  "source_sha256": "74891002070c6d8789f80097b7580e5df3d156b73ff8219131f91dd8e9e3ec1c",
+  "metadata_sha256": "3dcb6337aeaeb4992002c41d3e9d77cc7b58eb79329038f85a9fa2ba236883ff",
+  "remote_source_byte_equal": true,
+  "remote_metadata_matches": true,
+  "remote_dataset_source_order_normalized": true,
+  "gpu_quota_remaining_s": 90449.161456,
+  "prior_archive_sha256": "75fe1260d43fde53783f49262b3b7c674f330b0fbb9ac6551760600c32074cad",
+  "prior_versions": "six canceled, archived and remote deleted, physical forward attempts uncertain"
+}

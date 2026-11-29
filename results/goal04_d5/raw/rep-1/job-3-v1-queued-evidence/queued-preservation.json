@@ -1,0 +1,13 @@
+{
+  "schema": "goal04_d5_job3_v1_queued_preservation_v1",
+  "recorded_utc": "2026-11-28T04:12:16.884374+00:00",
+  "kernel": "khoakp/moviegraph-v2-d5-r1-j3",
+  "version": 1,
+  "status": "QUEUED",
+  "kernel_output_files": [],
+  "source_sha256": "0cdb438d64a51113f15e355529baa43b6a45162bdcb31497fb0bbc183d63abc6",
+  "metadata_sha256": "c762390c1cd0ae3365daf867b5bbc7713b071bb9b58c43f086a5a89e7d098bfb",
+  "forward_attempts_verified": 0,
+  "forward_evidence_basis": "QUEUED status and empty output file inventory before cancellation; post-cancel state must also be verified",
+  "job6_untouched": true
+}

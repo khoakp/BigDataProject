@@ -1,0 +1,11 @@
+{
+  "schema": "goal04_d5_job3_restart_cancelled_v1",
+  "observed_utc": "2026-11-28T04:23:09.286000+00:00",
+  "kernel": "khoakp/moviegraph-v2-d5-r1-j3",
+  "status": "CANCEL_ACKNOWLEDGED",
+  "output_files": [],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "log_bytes": 0,
+  "forward_attempts": "UNVERIFIED",
+  "job6_status": "RUNNING"
+}

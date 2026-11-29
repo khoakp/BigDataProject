@@ -1,0 +1,21 @@
+{
+  "schema": "goal04_d5_job7_restart_intent_v1",
+  "recorded_utc": "2026-11-28T11:22:33.680481+00:00",
+  "job_id": "d5-r2-j3",
+  "kernel": "khoakp/moviegraph-v2-d5-r2-j3",
+  "prior_versions": "1-6 CANCEL_ACKNOWLEDGED, archived then remote deleted",
+  "prior_archive_sha256": "75fe1260d43fde53783f49262b3b7c674f330b0fbb9ac6551760600c32074cad",
+  "prior_attempts": "0_TO_6_PER_VERSION_UNCERTAIN",
+  "accepted_scheduled_forwards_before": 37,
+  "source_bundle_sha256": "1c5c1b4b862a3ed64c157cb24b567377a414b1f6bb2d02138ffe3f5f3d2882b0",
+  "runner_sha256": "74891002070c6d8789f80097b7580e5df3d156b73ff8219131f91dd8e9e3ec1c",
+  "metadata_sha256": "ab72f051304a08eed2bf7b7ddb66da8aac885a30abfd1e64d59bbd1381827c0e",
+  "approval_sha256": "7bcc6fbfaa6ff9ab203f15e4251dc6b22f54c2889fea64718faf3ecc443785c1",
+  "plan_canonical_sha256": "7ba973a33a24b87523a5e6b0662c3d2903791a8c6bb6ba05f6b5ae0e1e85745c",
+  "quota_remaining_s_observed": 90584.027893,
+  "quota_observed_utc": "2026-11-28T11:21:16.560350+00:00",
+  "new_scheduled_slots": 6,
+  "optimizer_updates": 0,
+  "quality_evaluation": false,
+  "user_authorization": "2026-11-28 user requested deletion and restart of queued Job 7"
+}

@@ -1,0 +1,96 @@
+{
+  "schema": "goal04_d5_job3_job6_presubmit_v1",
+  "status": "OWNER_DECISION_REQUIRED",
+  "recorded_utc": "2026-11-28T03:18:56.520325+00:00",
+  "branch": "develop/v2",
+  "git_head": "f01a05285c052157af51838d252cb6cc1244b789",
+  "source_bundle_sha256": "466b788d6e15a7ea6d66955edd72c0b9787aa887c946310918465d93996c34da",
+  "source_files": 26,
+  "plan_canonical_sha256": "ba00c325cd28f5acb088892b3f16c888a861382b46fb467c4fa33f87daecb421",
+  "plan_raw_sha256": "6009cbc15df121001663dc8f8964129789f3c42b28cfe956c86aeeb7414d8851",
+  "jobs": {
+    "d5-r1-j3": {
+      "runner_sha256": "e84c710e15caf8a3d1118e503e2d51d9b9655f022bc062eaecdb701f66f358b7",
+      "metadata_sha256": "3c926be95c4e6c577ece4bc1b55cd55cfe28958fe33738d079ebc051c585b249",
+      "prior_receipt_sha256": "5302a5f1b89490251e3c5950dde57f6890626cd72ff98d7014e435a5901ed7fc",
+      "prior_kernel_version": 1
+    },
+    "d5-r2-j2": {
+      "runner_sha256": "3b5f81b9f9c84775c8d64f101596ca893300ad4fc82af7277d5d044a66e2f6bc",
+      "metadata_sha256": "8aee733e6a5574ea17f179c7f14fac0305ec3772fd6afc460715dbf34dee3b40",
+      "prior_receipt_sha256": "ba1274a14b308ebb7a33227e474ffd60fa47f1ce602a74535d21f5fffc6aefb9",
+      "prior_kernel_version": 1
+    }
+  },
+  "tests": {
+    "targeted_d5": "12 PASS",
+    "full_regression": "141 PASS",
+    "package_static": "PASS, 26 source files, 12 jobs, 71 D5 forwards",
+    "isolated": "PASS, 23 project modules inside extracted ZIP, CPU two-segment continuation 1+1 toy forwards, approval guard"
+  },
+  "local_integrity": {
+    "c0": "PASS",
+    "g0_manifest": "PASS",
+    "job2_receipt": "PASS",
+    "job5_receipt": "PASS",
+    "job2_replay_db": "PASS",
+    "job5_replay_db": "PASS",
+    "job2_job5_verification": "PASS"
+  },
+  "remote_checked": {
+    "feasibility_dataset": {
+      "version": 2,
+      "private": true
+    },
+    "canonical_dataset": {
+      "version": 1,
+      "private": true
+    },
+    "job2_kernel_status": "COMPLETE",
+    "job5_kernel_status": "COMPLETE",
+    "new_approval_datasets": "NOT_CREATED",
+    "current_quota_s": null
+  },
+  "budget": {
+    "authorized_total_s": 108000,
+    "historical_lower_bound_s": 24136.223552687,
+    "measured_analog_quality_job_s": 8515.841660315,
+    "measured_analog_serving_job_s": 5145.521267225,
+    "remaining_nine_job_analog_s": 53050.332191205,
+    "current_pair_analog_s": 13661.36292754,
+    "future_seven_job_analog_s": 39388.969263665,
+    "phase_e_reserved_s": 32400,
+    "projected_total_s_using_historical_lower_bound": 109586.55574389201,
+    "projected_shortfall_before_unknown_overhead_s": 1586.5557438920077,
+    "quota_required_for_pair_with_3600_s_margin": 17261.36292754,
+    "unknown_queue_teardown_s": null,
+    "measured_job2_window_7_to_12_eligible_users": [
+      981,
+      992,
+      909,
+      871,
+      882,
+      911
+    ],
+    "trend_note": "Measured phase sum rises as graph grows despite lower eligible-user counts; reduced 2022 users are not a demonstrated runtime saving.",
+    "measured_job2_window_7_to_12_phase_sum_rounded_s": [
+      1191,
+      1221,
+      1227,
+      1232,
+      1237,
+      1246
+    ]
+  },
+  "forward_accounting": {
+    "consumed": 19,
+    "d5_remaining": 54,
+    "phase_e_reserved": 27,
+    "new_forwards_this_turn": 0
+  },
+  "submission": {
+    "job3": "NOT_SUBMITTED",
+    "job6": "NOT_SUBMITTED"
+  },
+  "owner_decision": "Raise 30-hour aggregate D/E research cap while preserving forward/protocol contracts, or retain cap and stop before submission. Current Kaggle quota and timestamp also required before submission."
+}

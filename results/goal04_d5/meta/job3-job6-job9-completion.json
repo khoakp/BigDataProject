@@ -1,0 +1,118 @@
+{
+  "schema": "goal04_d5_job3_job6_job9_completion_v1",
+  "status": "PHASE_D5_JOB3_JOB6_JOB9_COMPLETE_READY_FOR_OWNER_REVIEW",
+  "verified_utc": "2026-11-28T09:12:39.765764+00:00",
+  "jobs": {
+    "job3": {
+      "verification_sha256": "358379169768d123d842bfd066ecafd8514720ca2d621d644b007ea1f1ad7b9c",
+      "receipt_sha256": "1b57fd80b6fb1f4869ed03186f904a03c0cf844aa5a979afab936e5b495872b8",
+      "journal_sha256": "452edbe2f8e1758c2bd6bc475d2964d91f202f8eaf3332ade8aa70e7a4477ae1",
+      "source_bundle_sha256": "af53cd2d9d1b7f2e3e4c68d9b453481e47b3d1b22e54c349c922749b1cb90094",
+      "windows": 6,
+      "quality_strategy_windows": 18,
+      "serving_strategy_windows": 18,
+      "forward_attempts": 6,
+      "optimizer_updates": 0,
+      "runner_elapsed_s": 8844.945059373,
+      "log_elapsed_lower_bound_s": 8859.198424388,
+      "performance_warnings": 0
+    },
+    "job6": {
+      "verification_sha256": "268db829c72cb9a0347ac676b3f6fb92fa4b2c8e51f2f49a705769bb1b8f5b1d",
+      "receipt_sha256": "1491bc210d284ff6668672a4f550c85c1f2603e73460f827c7134c2022a3fa62",
+      "journal_sha256": "be3cf6575c855f1619083aa8967e70f42595e9d75d400ceeddea4a7e3b091cfe",
+      "source_bundle_sha256": "af53cd2d9d1b7f2e3e4c68d9b453481e47b3d1b22e54c349c922749b1cb90094",
+      "windows": 6,
+      "quality_strategy_windows": 0,
+      "serving_strategy_windows": 18,
+      "forward_attempts": 6,
+      "optimizer_updates": 0,
+      "runner_elapsed_s": 5814.073068797,
+      "log_elapsed_lower_bound_s": 5829.232662751,
+      "performance_warnings": 0
+    },
+    "job9": {
+      "verification_sha256": "d0c7ea056ad8d6587139bd53ca26f0514ea20136908bc4ec30d0c5672b85e6f8",
+      "receipt_sha256": "641ed6cd69b177cfaf33751332ce181b47886a5b7e9a79efafa20cdd422fadbc",
+      "journal_sha256": "6bbc961a0dce2061d48adfed7bb466fc00573dd90348195507bc0c449fbf0029",
+      "source_bundle_sha256": "0f4632e1647fd06642116f72eaa9d5ce8c51f853d1ea261721ebe47d0d73a6c6",
+      "windows": 6,
+      "quality_strategy_windows": 0,
+      "serving_strategy_windows": 18,
+      "forward_attempts": 6,
+      "optimizer_updates": 0,
+      "runner_elapsed_s": 5487.236829578,
+      "log_elapsed_lower_bound_s": 5501.79021397,
+      "performance_warnings": 0
+    }
+  },
+  "quality_job3_six_month_descriptive_macro": {
+    "S0": {
+      "recall_20": 0.04220938684534144,
+      "ndcg_20": 0.026396153820472782
+    },
+    "S1": {
+      "recall_20": 0.042292909920162984,
+      "ndcg_20": 0.026420553321351424
+    },
+    "S2": {
+      "recall_20": 0.041871934331070164,
+      "ndcg_20": 0.026420536560735886
+    }
+  },
+  "quality_job3_six_month_paired_delta_vs_s0": {
+    "S1": {
+      "recall_20": 8.352307482154102e-05,
+      "ndcg_20": 2.4399500878642563e-05
+    },
+    "S2": {
+      "recall_20": -0.0003374525142712745,
+      "ndcg_20": 2.4382740263103584e-05
+    }
+  },
+  "accounting": {
+    "verified_scheduled_forwards": 37,
+    "scheduled_total": 100,
+    "remaining_scheduled_d5_forwards": 36,
+    "phase_e_scheduled_reserve": 27,
+    "job3_v1_extra_uncertain_attempts": "0_TO_6_NO_ACCEPTED_RESULT",
+    "aggregate_runner_s_new_three_jobs": 20146.254957748,
+    "aggregate_log_lower_bound_s_new_three_jobs": 20190.221301109,
+    "cumulative_research_lower_bound_s": 44326.444853796,
+    "owner_approved_research_cap_s": 115200,
+    "phase_e_time_reserve_s": 32400,
+    "future_six_d5_jobs_estimate_s": 37023.0343918,
+    "projected_total_s": 113749.479245596,
+    "projected_margin_before_unknown_overheads_s": 1450.5207544040022,
+    "future_estimate_basis": "Job4=Job3 log; Job7/8=Job6 log each; Job10/11/12=Job9 log each",
+    "unknown_time": "Job3 v1 canceled, queue/teardown, future execution variance"
+  },
+  "account_quota_2026_11_28_0900_utc": {
+    "khoakp_remaining_s": 93310.192,
+    "oanhlu_remaining_s": 102497.526
+  },
+  "progress": {
+    "logical_jobs_complete": 6,
+    "logical_jobs_total": 12,
+    "development_quality_months": 18,
+    "development_quality_months_total": 24,
+    "serving_repetition_boundaries": 36,
+    "serving_repetition_boundaries_total": 72
+  },
+  "environment": "Linux:x86_64:torch-2.11.0+cu130:Tesla T4:15636037632:cuda-13.0; cuda:0; FP32",
+  "concurrency_evidence": "Job3 v2 and Job9 v1 both observed RUNNING between at least 06:17:53 and 06:51:47 UTC; exact simultaneous GPU-active duration unavailable; Job6 completed earlier",
+  "verification_note": "Initial parallel CPU snapshot verifiers returned transient coordinate mismatch; independent EXCEPT ALL directions each zero, exact query later zero, both full verifiers PASS sequentially; original artifacts unchanged",
+  "forward_ledger_sha256": "fca1e4116989280ff13fc97275edddd1fa86a8986c033ca389e1c9c79e320e97",
+  "job9_private_input": "oanhlu/moviegraph-v2-d5-job9-inputs private v1; 22/22 remote SHA256 match; approval dataset private v1 remote JSON byte match",
+  "stop_gate": "No Job4/7/10, PhaseE, performance refactor or commit submitted",
+  "cross_job_artifact_audit": {
+    "receipts_complete": 6,
+    "unique_repetition_boundaries": 36,
+    "quality_months": 18,
+    "quality_strategy_window_records": 54,
+    "serving_strategy_window_records": 108,
+    "window_and_quality_file_sha256_match_journals": true,
+    "duplicate_accepted_slots": 0
+  },
+  "delegated_account_permission_evidence": "Owner-supplied screenshot of Kaggle Support ticket KG-7843256 plus successful oanhlu API authentication; sender authenticity not independently cryptographically verified"
+}

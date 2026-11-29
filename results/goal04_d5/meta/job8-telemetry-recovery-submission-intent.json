@@ -1,0 +1,19 @@
+{
+    "schema":  "goal04_d5_job8_telemetry_recovery_intent_v1",
+    "checked_utc":  "2026-11-29T02:16:11.5743114Z",
+    "original_kernel":  "khoakp/moviegraph-v2-d5-r2-j4/2",
+    "original_status":  "ERROR",
+    "original_receipt_sha256":  "a29e470545798f8f16fc6856efe24bac4b928c4470110d19cbbb635144ecf82",
+    "scientific_record_verification":  "results/goal04_d5/meta/job8-v2-scientific-records-verification.json",
+    "scientific_verification_sha256":  "e26c263b88c2d58ad8b3e572d984e847fb5a843a9fd7bf40922e518bf94a4d98",
+    "inventory_sha256":  "734ed8476732814e85e55f09090cdfb8bf55544490ebc13df215b7b97eb9beb9",
+    "recovery_kernel":  "khoakp/moviegraph-v2-d5-r2-j4-recovery",
+    "runner_sha256":  "cb65dc7c4ad15fe730166f946087fc9004dc50ae05efe337c9befef66d25568c",
+    "metadata_sha256":  "f227cbd2ad48d7d08c0896a57e665bc677875fd6cc9a6a97f1ff7729473c9385",
+    "recovery_uses_gpu":  false,
+    "recovery_model_calls":  0,
+    "recovery_optimizer_updates":  0,
+    "original_records_preserved":  true,
+    "python_compile":  "PASS",
+    "cpu_synthetic_test":  "PASS"
+}

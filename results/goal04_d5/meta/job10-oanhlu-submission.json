@@ -1,0 +1,31 @@
+{
+  "schema": "goal04_d5_job10_oanhlu_submission_v1",
+  "recorded_utc": "2026-11-28T11:36:37Z",
+  "git_head": "f01a05285c052157af51838d252cb6cc1244b789",
+  "account": "oanhlu",
+  "kernel": "oanhlu/moviegraph-v2-d5-r3-j2",
+  "version": 1,
+  "status": "QUEUED",
+  "intermediate_status_observed": "CANCEL_ACKNOWLEDGED_then_QUEUED",
+  "output_verified": false,
+  "forward_attempts_verified": 0,
+  "source_bundle_sha256": "6bc0decd772e44a8a775209975b5bb9c26bc7f50f2f68c6d6769c42d71242748",
+  "runner_sha256": "df09f5fb6c808268b6118d7c49f75f5a74ad82cbf6de5c10096bd44ebd92185b",
+  "metadata_sha256": "21ec37758484bdb18df0af48b485e824df2f6f44ed9814e9c199f77d66aea56e",
+  "approval_sha256": "52b232a712ef21da828fdf64ed1d949f533dbf8a8dd0d8ae199225ea51c1becd",
+  "transfer_manifest_sha256": "e081adac8145d7714b2a1dad07e987d6cd164480731f531605cbb6020b3bf742",
+  "private_datasets": {
+    "oanhlu/moviegraph-v2-d5-job9-inputs": 1,
+    "oanhlu/moviegraph-v2-d5-job9-continuation": 1,
+    "oanhlu/moviegraph-d5-d5-r3-j2-approval": 1
+  },
+  "verification": {
+    "local_approval_gate": "PASS",
+    "remote_approval_sha256": "PASS",
+    "remote_transfer_51_payloads_and_manifest_sha256": "PASS",
+    "remote_runner_byte_sha256": "PASS",
+    "remote_metadata_private_gpu_internet_off": "PASS"
+  },
+  "quota_before_push": "28.47h GPU remaining; Kaggle CLI rounds to two decimals",
+  "push_count": 1
+}

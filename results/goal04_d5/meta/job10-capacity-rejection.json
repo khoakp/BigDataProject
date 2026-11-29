@@ -1,0 +1,14 @@
+{
+  "schema": "goal04_d5_job10_capacity_rejection_v1",
+  "utc": "2026-11-28T09:59:58.504752+00:00",
+  "account": "khoakp",
+  "job_id": "d5-r3-j2",
+  "save_response_error": "Maximum batch GPU session count of 2 reached.",
+  "save_response_version": 0,
+  "save_response_ref": "",
+  "meaning": "No accepted Kaggle version or model forward; wait for a verified free session before resubmitting",
+  "other_jobs": [
+    "d5-r1-j4/1",
+    "d5-r2-j3/1"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+    "schema":  "goal04_d5_job8_recovery_attempts_v1",
+    "checked_utc":  "2026-11-29T02:31:36.1563855Z",
+    "original_job8_v2":  {
+                             "kernel":  "khoakp/moviegraph-v2-d5-r2-j4/2",
+                             "kaggle_status":  "ERROR",
+                             "runner_status":  "INCOMPLETE",
+                             "scientific_windows_verified":  6,
+                             "original_forward_attempts":  6,
+                             "error":  "PreflightSampler FileNotFoundError for disappearing DuckDB spill temp file",
+                             "receipt_sha256":  "a29e470545798f8f16fc6856efe24bcac4b928c4470110d19cbbb635144ecf82",
+                             "scientific_record_verification":  "results/goal04_d5/meta/job8-v2-scientific-records-verification.json"
+                         },
+    "recovery_submissions":  [
+                                 {
+                                     "kernel":  "khoakp/moviegraph-v2-d5-r2-j4-telemetry-recovery/1",
+                                     "status":  "ERROR",
+                                     "reason":  "Kaggle rejected ERROR Job8 kernel as kernel_source; no mounted receipt",
+                                     "model_calls":  0,
+                                     "optimizer_updates":  0,
+                                     "log_terminal_s":  9.738284774
+                                 },
+                                 {
+                                     "kernel":  "khoakp/moviegraph-v2-d5-r2-j4-telemetry-recovery/2",
+                                     "status":  "ERROR",
+                                     "reason":  "Runner literal receipt SHA typo; original receipt hash must be read from verified inventory",
+                                     "model_calls":  0,
+                                     "optimizer_updates":  0,
+                                     "log_terminal_s":  8.490144382,
+                                     "wrong_expected_receipt_sha256":  "a29e470545798f8f16fc6856efe24bac4b928c4470110d19cbbb635144ecf82"
+                                 }
+                             ],
+    "recovery_submission_limit":  2,
+    "recovery_submission_limit_exhausted":  true,
+    "local_derived_receipt_sha256":  "387f8a4064d24f3be9419bbc48de7a27fcaa034b1d26323dff07e7b6b7317294",
+    "local_recovery_verification":  "results/goal04_d5/meta/job8-recovered-local-independent-verification.json",
+    "further_submission_requires_owner_decision":  true
+}

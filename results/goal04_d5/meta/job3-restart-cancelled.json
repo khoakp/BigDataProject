@@ -1,0 +1,17 @@
+{
+  "schema": "goal04_d5_job3_restart_cancelled_accounting_v1",
+  "recorded_utc": "2026-11-28T04:24:23.463876+00:00",
+  "original_queued_delete_outcome_sha256": "1e6f069b83c04a141ec1d2cb097a4e712dfa60101b5c454a74bb2241b56da6ed",
+  "restart_submission_sha256": "3b1fa147afb8134e9b54949a375b607eedf504707faaa0d58362b66caacfd183",
+  "cancelled_status_sha256": "dae7030f92443aa183615bedb644ff5ce2f0ac92cb18f49ed5f137103d058df3",
+  "cancelled_source_sha256": "0cdb438d64a51113f15e355529baa43b6a45162bdcb31497fb0bbc183d63abc6",
+  "cancelled_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "status": "CANCEL_ACKNOWLEDGED",
+  "output_files": [],
+  "logs_bytes": 0,
+  "observed_running": false,
+  "forward_attempts": "NOT_INDEPENDENTLY_PROVEN_ZERO",
+  "remaining_recovery_submission_allowance": 1,
+  "job6_status": "RUNNING",
+  "decision": "Do not repeat a forward slot; wait for Job 6 terminal and further evidence before any final Job 3 submission"
+}

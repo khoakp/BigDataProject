@@ -1,0 +1,32 @@
+{
+  "schema": "goal04_d5_job4_job7_submission_v1",
+  "recorded_utc": "2026-11-28T10:00:35.528342+00:00",
+  "source_bundle_sha256": "1c5c1b4b862a3ed64c157cb24b567377a414b1f6bb2d02138ffe3f5f3d2882b0",
+  "plan_canonical_sha256": "7ba973a33a24b87523a5e6b0662c3d2903791a8c6bb6ba05f6b5ae0e1e85745c",
+  "jobs": {
+    "d5-r1-j4": {
+      "kernel": "khoakp/moviegraph-v2-d5-r1-j4",
+      "version": 1,
+      "observed_status": "QUEUED",
+      "remote_source_byte_equal": true,
+      "remote_private": true,
+      "remote_gpu": true,
+      "remote_internet": false,
+      "staging_metadata_sha256": "53cd26fb37ddcdeaa8cd87ac4e6f63c00d8f930ea05392db9ec2cc6116a8f4d1"
+    },
+    "d5-r2-j3": {
+      "kernel": "khoakp/moviegraph-v2-d5-r2-j3",
+      "version": 1,
+      "observed_status": "QUEUED",
+      "remote_source_byte_equal": true,
+      "remote_private": true,
+      "remote_gpu": true,
+      "remote_internet": false,
+      "staging_metadata_sha256": "ab72f051304a08eed2bf7b7ddb66da8aac885a30abfd1e64d59bbd1381827c0e"
+    }
+  },
+  "job10": {
+    "status": "CAPACITY_REJECTED_NO_VERSION",
+    "record": "job10-capacity-rejection.json"
+  }
+}

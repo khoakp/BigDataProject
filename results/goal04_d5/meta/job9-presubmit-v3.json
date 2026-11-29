@@ -1,0 +1,59 @@
+﻿{
+    "schema":  "goal04_d5_job9_presubmit_v3",
+    "status":  "BLOCKED_GLOBAL_FORWARD_ACCOUNTING",
+    "observed_utc":  "2026-11-28T05:58:26.293688+00:00",
+    "git_branch":  "develop/v2",
+    "git_head":  "f01a05285c052157af51838d252cb6cc1244b789",
+    "package":  "data/processed/goal04_d5_job9_package_v4",
+    "source_bundle_sha256":  "1520eefd31b72649fcd54d15a2f2ada806a5f182538109b0689dfc470b48a487",
+    "plan_canonical_sha256":  "4d041ab0934f07f680eb3e067623d9ef8b58732da4d7e64af8b68b90ce9de2c5",
+    "metadata_sha256":  "9e1dd39c449356c67f4ad301a2bd82048f0b7186a5ea90dab6d5a64ff56950b7",
+    "account":  "oanhlu",
+    "token":  "ROTATED_AND_PROCESS_SCOPED_NEVER_LOGGED",
+    "remote_private_input":  {
+                                 "ref":  "oanhlu/moviegraph-v2-d5-job9-inputs",
+                                 "version":  1,
+                                 "is_private":  true,
+                                 "file_count":  22,
+                                 "sha256_download_verified":  true,
+                                 "bytes":  881451832
+                             },
+    "account_gpu_quota":  {
+                              "observed_utc":  "2026-11-28T05:57:23.530582+00:00",
+                              "total_s":  108000,
+                              "used_s":  0,
+                              "reserved_s":  0,
+                              "remaining_s":  108000,
+                              "source":  "Kaggle quota_view timedelta.total_seconds"
+                          },
+    "research_budget":  {
+                            "owner_approved_total_s":  115200,
+                            "phase_e_reserved_s":  32400,
+                            "historical_lower_bound_s":  24137,
+                            "job3_planned_s":  8516,
+                            "job6_actual_ceil_s":  5815,
+                            "job9_planned_s":  5500,
+                            "future_d5_reserve_s":  33889,
+                            "projected_total_s":  110257,
+                            "margin_before_queue_and_uncertain_v1_s":  4943
+                        },
+    "tests":  {
+                  "full_unittest":  "141 PASS",
+                  "d5_targeted":  "12 PASS",
+                  "isolated_zip_imports":  "24 inside extracted package",
+                  "isolated_cpu_smoke":  "2 rep3 toy windows, 2 toy forwards, 0 optimizer, 0 quality",
+                  "approval_guard":  "PASS",
+                  "static_package":  "PASS_BLOCKED_PENDING_OWNER"
+              },
+    "global_forward_ledger":  {
+                                  "verified_consumed_lower_bound":  25,
+                                  "job3_v1":  "CANCEL_ACKNOWLEDGED; no journal; 0-6 forward attempts uncertain",
+                                  "job9_real_forward_attempts":  0,
+                                  "owner_evidence":  "Owner reports no additional evidence of v1 runner state"
+                              },
+    "pending":  [
+                    "independent resolution of Job3 v1 forward attempts or Owner scientific/budget decision",
+                    "Job3 v2 completion and independent verification",
+                    "final approval dataset, mounted input versions, fresh quota before submission"
+                ]
+}

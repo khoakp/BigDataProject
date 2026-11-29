@@ -1,0 +1,20 @@
+{
+  "schema": "goal04_d5_job9_submission_v1",
+  "observed_utc": "2026-11-28T06:17:39.325151+00:00",
+  "kernel": "oanhlu/moviegraph-v2-d5-r3-j1/1",
+  "status": "RUNNING",
+  "remote_code_sha256": "35df1bb7a1cf510770ee9c5f80a94e1dfb2b536910aee6442d8e0ed698e60da3",
+  "local_code_equal": true,
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [
+    "oanhlu/moviegraph-d5-j9-approval",
+    "oanhlu/moviegraph-v2-d5-job9-inputs"
+  ],
+  "kernel_sources": [],
+  "metadata_normalization": "Kaggle renamed code file and sorted dataset sources; byte code identical",
+  "forward_attempts": "UNKNOWN_WHILE_RUNNING",
+  "optimizer_updates": "UNKNOWN_WHILE_RUNNING"
+}

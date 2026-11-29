@@ -1,0 +1,169 @@
+{
+  "job_id": "d5-r2-j2",
+  "journal_sha256": "be3cf6575c855f1619083aa8967e70f42595e9d75d400ceeddea4a7e3b091cfe",
+  "kernel_version": 1,
+  "log_elapsed_lower_bound_s": 5829.232662751,
+  "new_forward_attempts": 6,
+  "optimizer_updates": 0,
+  "performance_warning_count": 0,
+  "prior_receipt_sha256": "ba1274a14b308ebb7a33227e474ffd60fa47f1ce602a74535d21f5fffc6aefb9",
+  "quality_strategy_windows": 0,
+  "quality_user_rows": 0,
+  "receipt_sha256": "1491bc210d284ff6668672a4f550c85c1f2603e73460f827c7134c2022a3fa62",
+  "replay_database_sha256": "134756cd63861e5ce49f4f1be4c6a1b73135b63fe0423115935ea0c81151ef1d",
+  "resources": {
+    "gpu_free_bytes": 14844493824,
+    "gpu_min_free_fraction": 0.9493769568333564,
+    "gpu_peak_allocated_bytes": 375548928,
+    "gpu_peak_reserved_bytes": 654311424,
+    "gpu_total_bytes": 15636037632,
+    "gpu_unavailable_reason": null,
+    "gpu_utilization_percent": null,
+    "gpu_utilization_unavailable_reason": "No calibrated GPU utilization telemetry",
+    "input_verification_s": 149.229524756,
+    "limitation": "Sampling can miss short peaks; children exiting between samples are omitted",
+    "min_disk_free_bytes": 19005308928,
+    "min_host_available_ram_bytes": 27833733120,
+    "observed_max_interval_s": 3.430571923000116,
+    "observed_mean_interval_s": 0.024593593322496762,
+    "peak_spill_bytes": 110592000,
+    "performance_warnings": [],
+    "process_tree_peak_rss_bytes": 4858290176,
+    "runner_total_elapsed_s": 5814.073068797,
+    "sample_count": 236115,
+    "sampler_overhead_s": 2188.67936501285,
+    "sampling_interval_s": 0.01,
+    "spill_unavailable_reason": null
+  },
+  "resources_sha256": "5eb692c018b4577b2375938e68f517fc7558bd529c6f2509bcddfc7c23f23357",
+  "runner_elapsed_s": 5814.073068797,
+  "schema": "goal04_d5_wave_job_independent_verification_v1",
+  "serving_strategy_windows": 18,
+  "source_bundle_sha256": "af53cd2d9d1b7f2e3e4c68d9b453481e47b3d1b22e54c349c922749b1cb90094",
+  "status": "INDEPENDENTLY_VERIFIED",
+  "terminal_replay": {
+    "canonical_graph_version": null,
+    "canonical_watermark_event_id": 30293044,
+    "cohort_manifest_sha256": "10411c083ec8076bf831e4cbf5c8180518fcd557feaa43898142547ced77929e",
+    "counts": {
+      "cold_movie": 1676,
+      "cold_user": 34961,
+      "inserted": 5273,
+      "omitted_movie": 2,
+      "omitted_user": 408,
+      "positive_events": 42320,
+      "rating_events": 87357,
+      "seen": 0,
+      "unique_positive_pairs": 42320,
+      "within_interval_repeat_events": 0
+    },
+    "degrees_sha256": "767383d719d0acfa3db206c2a7682217b704458f5e90948aaa23279baac5a153",
+    "edge_count": 5194771,
+    "edges_sha256": "60853ae515b61b76a6b60d8670a445db8d753b12308f1160152846cbe35cd889",
+    "last_canonical_order_key": [
+      1640995194,
+      48222,
+      4718,
+      7701402
+    ],
+    "mapping_sha256": "996848022d92e20ef63b498cfedb38b97545fb006da4c00fef9ed35d40dc90f9",
+    "observed_before_ts": 1640995200,
+    "projection_version": 13,
+    "registry_sha256": "066ecae1b8903f398b029f4093d077ded109552cc9e55c9b5383513dba6fe54b",
+    "schema_version": "fixed_cohort_projection_v1",
+    "source_sha256": "494a1e70e67a2d750297872020b3919da9e557dd68cb631f53d2c5cb9570f73e"
+  },
+  "verified_utc": "2026-11-28T05:41:28.327536+00:00",
+  "windows": [
+    {
+      "b": 1625097600,
+      "cache_manifest_sha256": "f46cef00892c71e0be26b787d8dc98774bc32c868bb39ee204ba597b187019e4",
+      "e": 1627776000,
+      "graph_edges": 5166073,
+      "month": "2021-07",
+      "serving_pool": 1967,
+      "serving_seconds": {
+        "S0": 63.52180348800016,
+        "S1": 62.53183096099997,
+        "S2": 72.24833253700012
+      },
+      "serving_selected": 1000,
+      "snapshot_manifest_sha256": "ea30692b8a32de356803bf83d191093e58584e9260cfaac93c740b0b0d5630c2"
+    },
+    {
+      "b": 1627776000,
+      "cache_manifest_sha256": "67b1f2b6a8f239a36998fd4915a04df2f69e95fcfd183d1a924ef56d60390d69",
+      "e": 1630454400,
+      "graph_edges": 5171290,
+      "month": "2021-08",
+      "serving_pool": 1887,
+      "serving_seconds": {
+        "S0": 63.38173957299978,
+        "S1": 62.371899555000255,
+        "S2": 71.92876714700014
+      },
+      "serving_selected": 1000,
+      "snapshot_manifest_sha256": "bb5a48ac9821d937b40e6237ead34c59e999fab26be7099f80a0c9ea2a8ec1e1"
+    },
+    {
+      "b": 1630454400,
+      "cache_manifest_sha256": "fe124b6a7f19e8543c9b37a547f71308683464a7a5e2aa8e6108bad1727360cf",
+      "e": 1633046400,
+      "graph_edges": 5176788,
+      "month": "2021-09",
+      "serving_pool": 1848,
+      "serving_seconds": {
+        "S0": 63.36238621700022,
+        "S1": 62.91591092999988,
+        "S2": 71.54626548499982
+      },
+      "serving_selected": 1000,
+      "snapshot_manifest_sha256": "a6ee65407ba2f8b37f9ca8bf06dc6409a2136619b3b15e2236b67a3c3a4a59c2"
+    },
+    {
+      "b": 1633046400,
+      "cache_manifest_sha256": "749984c4d378f34b1c5e4546d00abf5b802610ab86e4f227a25573b584c334e5",
+      "e": 1635724800,
+      "graph_edges": 5181700,
+      "month": "2021-10",
+      "serving_pool": 1846,
+      "serving_seconds": {
+        "S0": 63.59060858199973,
+        "S1": 62.79932880500019,
+        "S2": 71.98722386999998
+      },
+      "serving_selected": 1000,
+      "snapshot_manifest_sha256": "74864f48a444fc6e8265f90f90d02d2902d9bfb3438662bae5bc7db4891a40d7"
+    },
+    {
+      "b": 1635724800,
+      "cache_manifest_sha256": "a1970fbb6f795d265915e80bb9467c9471dbc6699b688167fd3ad2aabff30bd2",
+      "e": 1638316800,
+      "graph_edges": 5185641,
+      "month": "2021-11",
+      "serving_pool": 1780,
+      "serving_seconds": {
+        "S0": 64.07818362099988,
+        "S1": 62.51169847700021,
+        "S2": 73.16323175600064
+      },
+      "serving_selected": 1000,
+      "snapshot_manifest_sha256": "8db6a5b148db8f65196e674e4f8418438c58455f49fdf58f4fe700abf076a42b"
+    },
+    {
+      "b": 1638316800,
+      "cache_manifest_sha256": "dcb345025c918f75858bbd877a678fa4458e415d95856fd248f773c14dcb506b",
+      "e": 1640995200,
+      "graph_edges": 5189498,
+      "month": "2021-12",
+      "serving_pool": 1738,
+      "serving_seconds": {
+        "S0": 64.41987603500002,
+        "S1": 63.5651303730001,
+        "S2": 73.62411259500004
+      },
+      "serving_selected": 1000,
+      "snapshot_manifest_sha256": "71bbf04fc8a96c11570b08534993305a90b41f4170ae07acd19e54fb06b44ca9"
+    }
+  ]
+}

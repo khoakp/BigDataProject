@@ -1,0 +1,10 @@
+[{"stream_name":"stderr","time":1747.745722918,"data":"/kaggle/working/goal04_d5_source/src/models/lightgcn.py:15: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:760.)\n"}
+,{"stream_name":"stderr","time":1747.745799326,"data":"  return torch.sparse_coo_tensor(indices, values, adjacency.shape).coalesce()\n"}
+,{"stream_name":"stdout","time":6494.299266087,"data":"{\"status\": \"COMPLETE\", \"job_id\": \"d5-r3-j3\", \"forward_attempts\": 6}\n"}
+,{"stream_name":"stderr","time":6502.592727734,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":6502.59277637,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":6503.081796551,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":6503.081828721,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":6504.258212645,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":6505.756881286,"data":"[NbConvertApp] Writing 372547 bytes to __results__.html\n"}
+]

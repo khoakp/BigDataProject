@@ -30,7 +30,7 @@ def ts(year, month, day=1):
     return int(datetime(year, month, day, tzinfo=timezone.utc).timestamp())
 
 
-def toy(root):
+def toy(root, *, through_july=False):
     """Base nodes 2 users/3 movies; canonical also contains omitted/cold nodes."""
     base = ts(2020, 1)
     jan, feb, mar = ts(2021, 1), ts(2021, 2), ts(2021, 3)
@@ -47,6 +47,8 @@ def toy(root):
         (feb, 2, 10, 4.), (feb + 2, 1, 30, 5.),
         (mar, 1, 20, 5.),
     ]
+    if through_july:
+        raw.append((ts(2021, 7), 1, 10, 2.))
     ordered = sorted(((stamp, user, movie, rating, src)
                       for src, (stamp, user, movie, rating) in enumerate(raw)),
                      key=lambda row: (row[0], row[1], row[2], row[4]))

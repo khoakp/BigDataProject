@@ -226,3 +226,18 @@ Development ít nhất 647 eligible users và 2.733 labels/tháng. Holdout full 
 Tái lập CPU audit (output phải mới): `..\venv\Scripts\python.exe -m scripts.goal04_protocol_profile --source ..\ml-32m\ratings.csv --cohort results\model_cohort_v2_final\edges_5000000 --out results\goal04_protocol_repro`. Toy boundary/dedup/exclusion test: `..\venv\Scripts\python.exe -m unittest tests.test_goal04_protocol_profile -v`.
 
 **Limitation về checkpoint selection:** C0 được chọn trên stale-G0 validation, nên tiêu chí lựa chọn ưu tiên checkpoint có chất lượng tốt khi giữ G0; nó có thể tạo selection bias khi so với S1. Không chọn lại C0 theo S1/holdout trong primary experiment và không diễn giải kết quả là bằng chứng một phương pháp luôn vượt trội.
+
+
+## Owner amendment: forward accounting and recovery (2026-11-28)
+
+Mục 6 ở trên giữ nguyên làm hồ sơ protocol gốc. Quyết định Owner này **thay thế giới hạn cứng 100 forward calls và quy tắc không retry forward ngoài 100** trong mục đó. Có đúng **100 forward theo lịch nghiên cứu**: 1 lần tạo P0, 72 S1 development (24 tháng × 3 repetition) và 27 S1 final holdout (9 tháng × 3 repetition). Không thêm repetition hoặc slot đánh giá.
+
+Sổ thực thi ghi riêng forward theo lịch, attempt phục hồi, chẩn đoán, thất bại và không chắc chắn; không đặt trần cứng 100 hoặc 106 cho tổng attempt. Ưu tiên dùng cache đã kiểm chứng; chỉ tính lại khi cần để phục hồi hợp lệ. Mỗi (strategy, repetition, boundary) chỉ được nhận **một** kết quả thí nghiệm. Không chọn kết quả theo quality giữa các lần chạy. Ghi lý do, trạng thái, provenance và thời gian GPU của mọi attempt thêm hoặc chưa xác định, kể cả Job 3 v1 bị hủy không có journal. Việc cho phép recovery không cho phép retry vô hạn: vẫn áp dụng quota, giới hạn tài nguyên/nền tảng, xác minh artifact và stop gate khi không thể bảo đảm tính đúng đắn.
+
+Owner đã nâng trần thời gian nghiên cứu D/E từ 30 lên **32 giờ** (115.200 giây); vẫn dành 9 giờ và 27 forward theo lịch cho Phase E. Các giới hạn khoa học khác (C0 bất biến, 0 optimizer update, cohort/catalog, ranh giới thời gian, fairness, metrics) giữ nguyên.
+
+## Owner amendment: execution time is a planning estimate (2026-11-28)
+
+Quyết định Owner mới **thay thế trần thời gian cộng dồn D/E 32 giờ** nêu ở trên. Mốc 30/32 giờ và 9 giờ Phase E chỉ là dự toán để theo dõi, không phải điều kiện dừng thực thi hoặc điều kiện từ chối job vì ngoại suy vượt mốc. Ghi đầy đủ thời gian thực tế của job thành công, job lỗi và phục hồi; báo riêng sai số dự toán. Không tự giảm workload phát triển hoặc 27 forward holdout theo lịch.
+
+Vẫn bắt buộc kiểm tra quota Kaggle hiện có cho các job được phép nộp, giới hạn phiên thực tế của nền tảng, RAM, VRAM, disk, provenance, tính đúng đắn, và giới hạn retry có kiểm soát. Không lấy quyền bỏ trần dự toán làm quyền chạy thêm repetition, truy cập holdout trước phép, hoặc bỏ guard tài nguyên. Các điều khoản khoa học và sổ attempt ở amendment phía trên giữ nguyên.

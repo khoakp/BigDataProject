@@ -1,0 +1,98 @@
+{
+  "schema": "goal04_d5_bootstrap24_precheck_v1",
+  "status": "PASS_CPU_DEVELOPMENT_ONLY",
+  "computed_utc": "2026-11-28T15:35:35.489260+00:00",
+  "elapsed_s": 47.53199999999924,
+  "quality_file_sha256": {
+    "1": "02aad3a221d6effb32c5ee1b94707e3d460ee6e1d0aa09e69835307caca6b439",
+    "2": "b26c4985a72f7bb383c70928a87245ece22f679b5d19a086ed5d074d884cf748",
+    "3": "4ba5d32b16cd5116432fb222bc916e0c3833e4cf1854b60da3b65bbaf360ae5c",
+    "4": "5b6029196c28b3609ba04060330a7e13b81ffa67a5201fbfe8a7342570995bb7",
+    "5": "33d05aa753fa3f7054ddebefe18d807cfdedeb38c3c5c47571566bad367cca3d",
+    "6": "2147a1625483d0d8889144701dfd6781572e140f02587244b9d0b42a22c1dea1",
+    "7": "a8f51b40867084cb0b8bc68813d440b9890d811b752c9395194aaa4913443e6c",
+    "8": "dd067d6193e19121f5f8cb098449ba42c755f2c696d9d64abf44db10f47186ac",
+    "9": "755b66dc4783b21e15bd20bbfab92890580ce88ef1688620815655fbc8effe81",
+    "10": "daa359a279b9a611369205747d9c6d3624e02cb488b37b536c56b192e7f206e2",
+    "11": "3207df8e6e907693d104070c4d350da7c9e9a7e92fd16a2d56885a0c298cfc65",
+    "12": "d078f01228b5fe8d7b80018a2353a203dbd9ab4d6c780340bc9425485075d020",
+    "13": "699cd13bb3e6c73da7d3e6a0d69f7749a85ba5b0b7cac5a5e1cdc925cd6a5d0a",
+    "14": "8c6cb42dabfd038916377ac2de5400f253cd0dc39c66c46be901f57f7c1b13ef",
+    "15": "c71b1968aa8d464e27001eba7372e711474d1f2cbd59f2cbd4b0bf851b4886eb",
+    "16": "f2b7552671af3668d319830d290a497fae421f574d4f62e5cdba22be57081a47",
+    "17": "8b88b91fa0a80615f46da757fa2c1af8f5f7cb1b84f2ece9cf4a7b869b5f7eea",
+    "18": "bd70d132e15297d8b55778c144b4e74d038e3efeb5900c5bd607a41066ccb248",
+    "19": "fe5dca0c9755374a11b58755edcd820e6da34668939afa5431844ffc6cb52580",
+    "20": "ac63eb112529b94af43e86b7f5f7ea1111fb8f6bc6693ffdfb50976a372e6a17",
+    "21": "186a1396a32d6edc39bf919ac0df04cf3efe02a4b2215cfc419218115f3246ae",
+    "22": "325865e18b19a0007992a05898abfb40399be9d317de77fbe2945abbcd1b190b",
+    "23": "3df76780a8b301d7ea92301f8fbb6fbc0546ad8781194a514a298488dd6d89da",
+    "24": "22be84b4fd099cdddef78866d4242bf68ae17b15c5c22961193e9c1e2ecb2c3b"
+  },
+  "bootstrap": {
+    "seed": 7,
+    "replicates": 2000,
+    "valid_replicates": 2000,
+    "invalid_replicates": 0,
+    "empty_resamples": 0,
+    "original_empty_windows": 0,
+    "distinct_users": 4727,
+    "user_windows": 21516,
+    "window_count": 24,
+    "intervals": {
+      "S1-S0": {
+        "recall_20": {
+          "estimate": 0.0001330847450349225,
+          "ci_95": [
+            2.913741794801838e-05,
+            0.0002691691098857101
+          ]
+        },
+        "ndcg_20": {
+          "estimate": 4.639798880451599e-05,
+          "ci_95": [
+            1.2874081993847378e-05,
+            8.505129591388818e-05
+          ]
+        }
+      },
+      "S2-S0": {
+        "recall_20": {
+          "estimate": 0.00026181456272927515,
+          "ci_95": [
+            -0.00035697969366634664,
+            0.0008660134051531341
+          ]
+        },
+        "ndcg_20": {
+          "estimate": 0.00014668297839531914,
+          "ci_95": [
+            -3.6680154308774066e-05,
+            0.00032750558444497236
+          ]
+        }
+      },
+      "S1-S2": {
+        "recall_20": {
+          "estimate": -0.0001287298176943527,
+          "ci_95": [
+            -0.0007289256505410313,
+            0.00045656603453188716
+          ]
+        },
+        "ndcg_20": {
+          "estimate": -0.00010028498959080305,
+          "ci_95": [
+            -0.00027774564969189927,
+            7.461430997144082e-05
+          ]
+        }
+      }
+    },
+    "limitations": [
+      "Fixed C0 checkpoint and training seed",
+      "No correction for multiple comparisons",
+      "Low-support months may make intervals unstable"
+    ]
+  }
+}

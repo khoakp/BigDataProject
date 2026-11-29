@@ -1,0 +1,26 @@
+{
+  "schema": "goal04_d5_job3_queued_restart_v1",
+  "recorded_utc": "2026-11-28T04:16:10.790416+00:00",
+  "owner_instruction": "Stop queued Job 3 and restart; stop goal if both Job 3 and Job 6 RUNNING",
+  "deleted_queued_submission": {
+    "kernel": "khoakp/moviegraph-v2-d5-r1-j3",
+    "version": 1,
+    "preservation_sha256": "c08bf96899baff8c034e7d09f7c20dccb0a2269ada3cc57304a59d83b7909479",
+    "delete_intent_sha256": "9d4b72821df21edb4fb7ed5a011bc219fa66e31644ef2d971472d176a4b1afdf",
+    "delete_outcome_sha256": "1e6f069b83c04a141ec1d2cb097a4e712dfa60101b5c454a74bb2241b56da6ed",
+    "runner_forward_evidence": "QUEUED and empty output inventory immediately before deletion; no forward observed"
+  },
+  "replacement": {
+    "kernel": "khoakp/moviegraph-v2-d5-r1-j3",
+    "version": 1,
+    "source_sha256": "0cdb438d64a51113f15e355529baa43b6a45162bdcb31497fb0bbc183d63abc6",
+    "source_byte_equal": true,
+    "private": true,
+    "gpu": true,
+    "internet": false,
+    "status_observed": "QUEUED"
+  },
+  "job6_status_observed": "RUNNING",
+  "new_forward_attempts_verified": 0,
+  "do_not_repeat_submission": true
+}

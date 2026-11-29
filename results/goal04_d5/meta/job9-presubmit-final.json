@@ -1,0 +1,58 @@
+{
+  "schema": "goal04_d5_job9_final_presubmit_v1",
+  "status": "PASS_SUBMITTED_PRIVATE_VERSION_1",
+  "verified_utc": "2026-11-28T06:18:30.943643+00:00",
+  "branch": "develop/v2",
+  "head": "f01a05285c052157af51838d252cb6cc1244b789",
+  "source_bundle_sha256": "0f4632e1647fd06642116f72eaa9d5ce8c51f853d1ea261721ebe47d0d73a6c6",
+  "plan_canonical_sha256": "4d041ab0934f07f680eb3e067623d9ef8b58732da4d7e64af8b68b90ce9de2c5",
+  "staging_metadata_sha256": "624524c96189eaf89af8f6a026a93db19b99577679955815b0655b28876cd01d",
+  "approval_sha256": "425d094e293a357a099ac89d4bdeb3797e7a194b281710213785b25bebb16537",
+  "private_inputs": {
+    "oanhlu/moviegraph-v2-d5-job9-inputs": {
+      "version": 1,
+      "files": 22,
+      "all_remote_sha256_match": true,
+      "bytes": 881451832
+    },
+    "oanhlu/moviegraph-d5-j9-approval": {
+      "version": 1,
+      "remote_json_equal": true
+    }
+  },
+  "quota": {
+    "account": "oanhlu",
+    "observed_utc": "2026-11-28T06:16:05.857066+00:00",
+    "remaining_s": 108000,
+    "job9_planned_s": 5500,
+    "safety_margin_s": 3600
+  },
+  "research_time": {
+    "owner_cap_s": 115200,
+    "projected_total_s": 110257,
+    "margin_s": 4943,
+    "phase_e_reserved_s": 32400,
+    "unknown_queue_and_job3_v1_cost": true
+  },
+  "forward_policy": {
+    "scheduled_total": 100,
+    "hard_attempt_cap": null,
+    "job3_v1_uncertain_attempts": "0_TO_6",
+    "job9_scheduled_new": 6,
+    "phase_e_scheduled_reserved": 27
+  },
+  "tests": {
+    "targeted_d5": "12 PASS",
+    "full_unittest": "141 PASS",
+    "isolated_zip": "24 imports inside ZIP, 2 toy windows, 2 toy forwards, zero optimizer/quality",
+    "static_package": "12 jobs, 26 source files PASS",
+    "approval_gate": "PASS"
+  },
+  "remote_submission": {
+    "kernel": "oanhlu/moviegraph-v2-d5-r3-j1",
+    "version": 1,
+    "initial_status": "RUNNING",
+    "remote_code_equal": true,
+    "private_gpu_t4_internet_off": true
+  }
+}

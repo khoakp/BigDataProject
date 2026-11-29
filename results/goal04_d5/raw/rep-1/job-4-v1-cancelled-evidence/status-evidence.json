@@ -1,0 +1,15 @@
+{
+  "schema": "goal04_d5_job4_v1_status_evidence_v1",
+  "observed_utc": "2026-11-28T11:28:36.562880+00:00",
+  "kernel": "khoakp/moviegraph-v2-d5-r1-j4/1",
+  "status": "CANCEL_ACKNOWLEDGED",
+  "log_chars": 0,
+  "output_file_count": 0,
+  "pulled_file_sha256": {
+    "kernel-metadata.json": "185cf11825269c8d3624f4f6877315921cdb835c35c2a5fadef226bf9ce22b21",
+    "moviegraph-v2-d5-r1-j4.py": "c0ab8c2e510f0f19bf1877a8cea4d012814b19ad81a3d4cfffae0921600ac3b6"
+  },
+  "previously_observed_status": "RUNNING",
+  "forward_attempts": "UNVERIFIED_0_TO_6",
+  "note": "No journal/output; do not infer zero physical forwards or submit duplicate while status may be transient."
+}

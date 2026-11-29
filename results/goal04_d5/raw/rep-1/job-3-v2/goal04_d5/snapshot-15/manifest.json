@@ -1,0 +1,52 @@
+{
+  "schema_version": "fixed_cohort_projection_v1",
+  "projection_version": 15,
+  "observed_before_ts": 1646092800,
+  "canonical_graph_version": null,
+  "canonical_watermark_event_id": 30487675,
+  "last_canonical_order_key": [
+    1646046006,
+    117863,
+    590,
+    18829410
+  ],
+  "mapping_sha256": "996848022d92e20ef63b498cfedb38b97545fb006da4c00fef9ed35d40dc90f9",
+  "source_sha256": "494a1e70e67a2d750297872020b3919da9e557dd68cb631f53d2c5cb9570f73e",
+  "cohort_manifest_sha256": "10411c083ec8076bf831e4cbf5c8180518fcd557feaa43898142547ced77929e",
+  "edge_count": 5204157,
+  "counts": {
+    "cold_user": 33159,
+    "omitted_user": 391,
+    "cold_movie": 1605,
+    "omitted_movie": 0,
+    "seen": 0,
+    "inserted": 4681,
+    "rating_events": 89586,
+    "positive_events": 39836,
+    "unique_positive_pairs": 39836,
+    "within_interval_repeat_events": 0
+  },
+  "registry_sha256": "066ecae1b8903f398b029f4093d077ded109552cc9e55c9b5383513dba6fe54b",
+  "edges_sha256": "28f75ac39dfb13988b6b812d16c5fd550afe63ef0a619cbc9ba944788c2905d4",
+  "degrees_sha256": "db483a3b4865669383c67c20813dfc1e1fcf755489db8f024a25d45e10c87ec1",
+  "snapshot_id": "projection-15-28f75ac39dfb1398",
+  "created_utc": "2026-11-28T05:22:53.305654+00:00",
+  "normalization": "symmetric_degree_v1",
+  "dtype": "float64",
+  "self_loops": false,
+  "shape": [
+    90253,
+    90253
+  ],
+  "nnz": 10408314,
+  "files_sha256": {
+    "nodes.parquet": "51d7cb9783f7df172d2c2b3d6f5ab357522d4f62682209d4f7186b0ae685e832",
+    "edges.parquet": "d3e4303fde3da157f19551afbd8cc310aa9e3f1dca59f2843e42d247f0363d5b",
+    "degrees.parquet": "fc3348efd32f6426babfa5a98a2d0dc52bd2066c1f8e5a3ddfa9fb03c6bfa4f8",
+    "adjacency.parquet": "1362425fcaf3efd3ff05cf19428ed109ec0369eeffb4de12514483a706630d9c"
+  },
+  "coo_sha256": "979fd63382d8aa4a9d8484c13e9135909ac0d9b1b95583bf8fbf1ca410f2bd54",
+  "python_coo_sha256": "979fd63382d8aa4a9d8484c13e9135909ac0d9b1b95583bf8fbf1ca410f2bd54",
+  "normalization_max_abs_diff": 0.0,
+  "normalization_atol": 1e-12
+}

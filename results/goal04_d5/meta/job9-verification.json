@@ -1,0 +1,169 @@
+{
+  "job_id": "d5-r3-j1",
+  "journal_sha256": "6bbc961a0dce2061d48adfed7bb466fc00573dd90348195507bc0c449fbf0029",
+  "kernel_version": 1,
+  "log_elapsed_lower_bound_s": 5501.79021397,
+  "new_forward_attempts": 6,
+  "optimizer_updates": 0,
+  "performance_warning_count": 0,
+  "prior_receipt_sha256": null,
+  "quality_strategy_windows": 0,
+  "quality_user_rows": 0,
+  "receipt_sha256": "641ed6cd69b177cfaf33751332ce181b47886a5b7e9a79efafa20cdd422fadbc",
+  "replay_database_sha256": "b68b7fb0954c9e2554ab9cc1f011cebba8eba4e5fad40885401936fe2e5f1a54",
+  "resources": {
+    "gpu_free_bytes": 14953545728,
+    "gpu_min_free_fraction": 0.9563513519177491,
+    "gpu_peak_allocated_bytes": 372549632,
+    "gpu_peak_reserved_bytes": 545259520,
+    "gpu_total_bytes": 15636037632,
+    "gpu_unavailable_reason": null,
+    "gpu_utilization_percent": null,
+    "gpu_utilization_unavailable_reason": "No calibrated GPU utilization telemetry",
+    "input_verification_s": 134.208497973,
+    "limitation": "Sampling can miss short peaks; children exiting between samples are omitted",
+    "min_disk_free_bytes": 19005329408,
+    "min_host_available_ram_bytes": 27894140928,
+    "observed_max_interval_s": 3.5170439700000315,
+    "observed_mean_interval_s": 0.024967942711314212,
+    "peak_spill_bytes": 115703808,
+    "performance_warnings": [],
+    "process_tree_peak_rss_bytes": 4970209280,
+    "runner_total_elapsed_s": 5487.236829578,
+    "sample_count": 219707,
+    "sampler_overhead_s": 2139.063534936967,
+    "sampling_interval_s": 0.01,
+    "spill_unavailable_reason": null
+  },
+  "resources_sha256": "abd75620e53c8b8ebfada7788dd90d9544ff44564ea0de5519b19899da0ccb98",
+  "runner_elapsed_s": 5487.236829578,
+  "schema": "goal04_d5_wave_job_independent_verification_v1",
+  "serving_strategy_windows": 18,
+  "source_bundle_sha256": "0f4632e1647fd06642116f72eaa9d5ce8c51f853d1ea261721ebe47d0d73a6c6",
+  "status": "INDEPENDENTLY_VERIFIED",
+  "terminal_replay": {
+    "canonical_graph_version": null,
+    "canonical_watermark_event_id": 29772938,
+    "cohort_manifest_sha256": "10411c083ec8076bf831e4cbf5c8180518fcd557feaa43898142547ced77929e",
+    "counts": {
+      "cold_movie": 976,
+      "cold_user": 41612,
+      "inserted": 4624,
+      "omitted_movie": 2,
+      "omitted_user": 635,
+      "positive_events": 47849,
+      "rating_events": 92078,
+      "seen": 0,
+      "unique_positive_pairs": 47849,
+      "within_interval_repeat_events": 0
+    },
+    "degrees_sha256": "c693d0334055a28309c2bff6c49828fca87df634a4dc6c5edc62150bafc8c812",
+    "edge_count": 5166073,
+    "edges_sha256": "3364abd880d789db8b2947c545109de35dfa37915451fafdd7dc071d6cbb6484",
+    "last_canonical_order_key": [
+      1625097559,
+      88845,
+      200818,
+      14204899
+    ],
+    "mapping_sha256": "996848022d92e20ef63b498cfedb38b97545fb006da4c00fef9ed35d40dc90f9",
+    "observed_before_ts": 1625097600,
+    "projection_version": 7,
+    "registry_sha256": "066ecae1b8903f398b029f4093d077ded109552cc9e55c9b5383513dba6fe54b",
+    "schema_version": "fixed_cohort_projection_v1",
+    "source_sha256": "494a1e70e67a2d750297872020b3919da9e557dd68cb631f53d2c5cb9570f73e"
+  },
+  "verified_utc": "2026-11-28T09:08:22.634057+00:00",
+  "windows": [
+    {
+      "b": 1609459200,
+      "cache_manifest_sha256": "dd988539422622c3b219d57462da68708c01197786c538fdd371b3dd87996da6",
+      "e": 1612137600,
+      "graph_edges": 5128001,
+      "month": "2021-01",
+      "serving_pool": 2405,
+      "serving_seconds": {
+        "S0": 64.38294728699998,
+        "S1": 63.914002987,
+        "S2": 73.57297723099998
+      },
+      "serving_selected": 1000,
+      "snapshot_manifest_sha256": "895ff62ca4e0fc03b368acaea09a062d0b2c9714bfa559fe72be657811b04dbf"
+    },
+    {
+      "b": 1612137600,
+      "cache_manifest_sha256": "f7fb0344f04b2e3fc197ae3ff5c06300fe916eecd1984caa8ee8ae6d57f27b93",
+      "e": 1614556800,
+      "graph_edges": 5136192,
+      "month": "2021-02",
+      "serving_pool": 2417,
+      "serving_seconds": {
+        "S0": 64.98819245699997,
+        "S1": 65.35972835999996,
+        "S2": 75.35588547199995
+      },
+      "serving_selected": 1000,
+      "snapshot_manifest_sha256": "a7515d86d690211d20e8fb5b78b975234a29db6bf2276d57538733f9ec3d1074"
+    },
+    {
+      "b": 1614556800,
+      "cache_manifest_sha256": "e8bf28c98793c7077ed4bbeb92530ae39eb091e05b3f7faea6c8b070fbc5130b",
+      "e": 1617235200,
+      "graph_edges": 5143959,
+      "month": "2021-03",
+      "serving_pool": 2449,
+      "serving_seconds": {
+        "S0": 65.82064973999968,
+        "S1": 64.4702486440001,
+        "S2": 73.08470862499962
+      },
+      "serving_selected": 1000,
+      "snapshot_manifest_sha256": "565b0aef7651205629ca004cfd7d972f59e2a8d75f75d87359a8741738709130"
+    },
+    {
+      "b": 1617235200,
+      "cache_manifest_sha256": "71ff1d03f4a3f67ab05788ec4e30c6675a7fa17d83ecaf5c7b3e564cc65d034f",
+      "e": 1619827200,
+      "graph_edges": 5149896,
+      "month": "2021-04",
+      "serving_pool": 2359,
+      "serving_seconds": {
+        "S0": 66.05767701099967,
+        "S1": 65.42547281999987,
+        "S2": 76.59470112100007
+      },
+      "serving_selected": 1000,
+      "snapshot_manifest_sha256": "ef2a698bf987aadb48f650c08da23a268d26cd3368812ae52ff99bb8e9f9caac"
+    },
+    {
+      "b": 1619827200,
+      "cache_manifest_sha256": "e492fc66d4052b43171e554a3c12503e4180ebde07bbe76c3a4057bea17043b4",
+      "e": 1622505600,
+      "graph_edges": 5155953,
+      "month": "2021-05",
+      "serving_pool": 2211,
+      "serving_seconds": {
+        "S0": 66.70483481599967,
+        "S1": 65.18570219699996,
+        "S2": 75.61506322600053
+      },
+      "serving_selected": 1000,
+      "snapshot_manifest_sha256": "b2f3217c5a0b60e04701aa3c7c7b076af4425ea484410d1ce260f6bdd0af4134"
+    },
+    {
+      "b": 1622505600,
+      "cache_manifest_sha256": "2b9777cadb61f7ae914076f9b02623c2dda1fd9d0c674fc3d1c9720a1aa19304",
+      "e": 1625097600,
+      "graph_edges": 5161449,
+      "month": "2021-06",
+      "serving_pool": 2060,
+      "serving_seconds": {
+        "S0": 64.49682563199985,
+        "S1": 63.45959958700041,
+        "S2": 76.50392082500002
+      },
+      "serving_selected": 1000,
+      "snapshot_manifest_sha256": "5ee333bc908aab673cb585482138f513d028a871d2a49cf88517edf90017ec67"
+    }
+  ]
+}

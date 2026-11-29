@@ -1,0 +1,63 @@
+{
+    "schema":  "goal04_d5_final_wave_completion_v1",
+    "verified_utc":  "2026-11-29T04:28:03.0914194Z",
+    "status":  "FINAL_WAVE_INDEPENDENTLY_VERIFIED",
+    "jobs":  {
+                 "d5-r2-j4":  {
+                                  "kernel":  "khoakp/moviegraph-v2-d5-r2-j4-telemetry-recovery/3",
+                                  "status":  "INDEPENDENTLY_VERIFIED_RECOVERED",
+                                  "receipt_sha256":  "c7a415490cb4db02de0d1c713bea25c4c32430bb999994bb707a8210bd2cfe55",
+                                  "verification_record_sha256":  "d8b68e3e6a936a41f4dc20f6f036e1ea13c79b72af3e407d246ce6925ac43db7",
+                                  "windows":  6,
+                                  "serving_strategy_windows":  18,
+                                  "quality_strategy_windows":  0,
+                                  "scheduled_forward_attempts":  6,
+                                  "optimizer_updates":  0,
+                                  "runner_elapsed_s":  6016.0608264560005,
+                                  "log_elapsed_lower_bound_s":  6028.864178115,
+                                  "terminal_cutoff":  1672531200
+                              },
+                 "d5-r3-j3":  {
+                                  "kernel":  "khoakp/moviegraph-v2-d5-r3-j3/2",
+                                  "status":  "INDEPENDENTLY_VERIFIED",
+                                  "receipt_sha256":  "3fb4e699bef16d4e9fe57185a0a62f0db02fa11a5b7d66405de165512ef64444",
+                                  "verification_record_sha256":  "91db7e034ea026a7de3984f6cf848573f8826d0a2a680d46e10ccef68595ad73",
+                                  "windows":  6,
+                                  "serving_strategy_windows":  18,
+                                  "quality_strategy_windows":  0,
+                                  "scheduled_forward_attempts":  6,
+                                  "optimizer_updates":  0,
+                                  "runner_elapsed_s":  6478.998065563,
+                                  "log_elapsed_lower_bound_s":  6505.756881286,
+                                  "terminal_cutoff":  1656633600
+                              },
+                 "d5-r3-j4":  {
+                                  "kernel":  "khoakp/moviegraph-v2-d5-r3-j4/1",
+                                  "status":  "INDEPENDENTLY_VERIFIED",
+                                  "receipt_sha256":  "ad8b1d06d32e0b779c1ce0dc519a5e97107da2b08f427b4978736803dd3ae339",
+                                  "verification_record_sha256":  "a9e7bee2408140d4832322c4dfbdc75a3692793245493692fe42ca5430aa8153",
+                                  "windows":  6,
+                                  "serving_strategy_windows":  18,
+                                  "quality_strategy_windows":  0,
+                                  "scheduled_forward_attempts":  6,
+                                  "optimizer_updates":  0,
+                                  "runner_elapsed_s":  6131.6503551040005,
+                                  "log_elapsed_lower_bound_s":  6147.745828565,
+                                  "terminal_cutoff":  1672531200
+                              }
+             },
+    "new_scheduled_s1_forwards":  18,
+    "new_serving_strategy_windows":  54,
+    "new_quality_strategy_windows":  0,
+    "optimizer_updates":  0,
+    "job8_original_receipt_sha256":  "a29e470545798f8f16fc6856efe24bcac4b928c4470110d19cbbb635144ecf82",
+    "job8_recovery_new_model_calls":  0,
+    "new_cancelled_version_uncertain_attempts":  2,
+    "source_bundle_sha256":  "6f5a5826f7c3da46480f0ce9af50c524bbba2fb1ff80b149d917a8b990337e1b",
+    "plan_canonical_sha256":  "01d7fe59053d5b19dbf0c56b96db8061667832885e3387644bfe4956e5edce4a",
+    "quota_account":  "khoakp",
+    "quota_checked_utc":  "2026-11-29T04:28:03.0989782Z",
+    "quota_remaining_h_cli":  16.55,
+    "quota_precision_h":  0.01,
+    "phase_e_executed":  false
+}

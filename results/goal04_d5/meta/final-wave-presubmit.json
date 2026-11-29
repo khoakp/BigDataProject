@@ -1,0 +1,59 @@
+{
+  "schema": "goal04_d5_final_wave_presubmit_v1",
+  "status": "PASS_BEFORE_SUBMISSION",
+  "checked_utc": "2026-11-28T15:19:38.776647+00:00",
+  "branch": "develop/v2",
+  "git_head": "f01a05285c052157af51838d252cb6cc1244b789",
+  "source_bundle_sha256": "6f5a5826f7c3da46480f0ce9af50c524bbba2fb1ff80b149d917a8b990337e1b",
+  "plan_sha256": "01d7fe59053d5b19dbf0c56b96db8061667832885e3387644bfe4956e5edce4a",
+  "primary_account_quota_remaining_s_at_cli_precision": 78264,
+  "quota_cli": "GPU remaining 21.74h / 30h; not exact billed seconds",
+  "simultaneous_job_plan_s": {
+    "d5-r2-j4": 8000,
+    "d5-r3-j3": 8000
+  },
+  "safety_margin_s": 3600,
+  "remote_versions": {
+    "cohort_dataset": 2,
+    "canonical_dataset": 1,
+    "c3_kernel": 3,
+    "c4_kernel": 4,
+    "d4_kernel": 5,
+    "job7_kernel": 2,
+    "job10_shared_kernel": 3,
+    "job8_approval_dataset": 1,
+    "job11_approval_dataset": 1
+  },
+  "remote_approval_sha256_verified": true,
+  "isolated_smoke": "rep2+rep3 two CPU boundaries each PASS; 28 project modules from extracted ZIP",
+  "targeted_tests": "12 D5 PASS plus 1 finalizer rerun PASS",
+  "static_package": "PASS_BLOCKED_PENDING_OWNER",
+  "jobs": {
+    "d5-r2-j4": {
+      "repetition": 2,
+      "prior_receipt_sha256": "f89c3d59e9da6aee5ed51faab68aeeda910b848c03fed26f9b05494e8ad79f3b",
+      "prior_version": 2,
+      "metadata_sha256": "2640fedeed00fa6ae81ec05aa6dba0948746c875beb2c4d747646d425f74fa23",
+      "approval_sha256": "b3be40d07c019d584ddb9a4e6cb6727bbeb3ff70783ceed8f7572030c2776bd6",
+      "runner_sha256": "710637ff15e99db82552fab2095e78b297e480c016b8a54ed45ee5940b8b75d2",
+      "expected_months": 6,
+      "expected_serving_strategy_windows": 18,
+      "expected_quality_strategy_windows": 0,
+      "scheduled_s1_forwards": 6
+    },
+    "d5-r3-j3": {
+      "repetition": 3,
+      "prior_receipt_sha256": "b84cdb3743eb55b2b693e858b1c07a7cb93d80b8b57819af09fe2de91153cfea",
+      "prior_version": 3,
+      "metadata_sha256": "0cad77dcf3f79139997d20091ee084d686e6f68e3b2e1f1590038c6a3c2f3a0c",
+      "approval_sha256": "7c8d74aa4b06f277f2a60d09f04d3f3bec711cca9a557cca0dc96f6961275d2b",
+      "runner_sha256": "81769486a2badbfa17bd3f54cd0d63ab87d66586330556baa7317e2a4566b782",
+      "expected_months": 6,
+      "expected_serving_strategy_windows": 18,
+      "expected_quality_strategy_windows": 0,
+      "scheduled_s1_forwards": 6
+    }
+  },
+  "phase_e_slots_reserved": 27,
+  "optimizer_updates": 0
+}

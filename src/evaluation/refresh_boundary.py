@@ -156,6 +156,59 @@ def freeze_boundary(replay: ModelGraphReplay, b: int, snapshot: Path,
         profile_timings=profile_timings)
     if manifest['last_canonical_order_key'][0] >= b:
         raise ValueError('Future event in projection')
+    return _history_from_snapshot(b, snapshot, manifest, profile_timings)
+
+
+def inherit_boundary(replay: ModelGraphReplay, b: int, snapshot: Path,
+                     expected_manifest_sha256: str) -> BoundaryHistory:
+    """Bind an independently replayed boundary to the original D4 snapshot."""
+    if b != 1609459200:
+        raise ValueError('Only the exact D4 first-boundary snapshot may be inherited')
+    return inherit_verified_boundary(replay, b, snapshot, expected_manifest_sha256,
+                                     expected_version=1)
+
+
+def inherit_verified_boundary(replay: ModelGraphReplay, b: int, snapshot: Path,
+                              expected_manifest_sha256: str, *,
+                              expected_version: int) -> BoundaryHistory:
+    """Bind a verified saved snapshot to the independently reconstructed replay."""
+    if file_sha256(snapshot / 'manifest.json') != expected_manifest_sha256:
+        raise ValueError('Saved snapshot manifest changed')
+    replay.advance(b)
+    replay._check_state()
+    current = replay.current()
+    manifest, _, _ = load_projection_snapshot(
+        snapshot, expected_mapping=replay.meta['mapping_sha256'],
+        expected_version=expected_version, expected_boundary=b,
+        expected_source=replay.meta['source_sha256'], materialize=False)
+    fields = ('schema_version', 'projection_version', 'observed_before_ts',
+              'canonical_graph_version', 'canonical_watermark_event_id',
+              'last_canonical_order_key', 'mapping_sha256', 'source_sha256',
+              'cohort_manifest_sha256', 'edge_count', 'registry_sha256',
+              'edges_sha256', 'degrees_sha256')
+    if any(current[key] != manifest[key] for key in fields):
+        raise ValueError('Saved snapshot differs from independently replayed graph')
+    # Compare rows as well as version hashes; the verified snapshot checks normalized COO.
+    for name, query in (
+            ('nodes', 'SELECT * FROM nodes'),
+            ('edges', 'SELECT * FROM edges'),
+            ('degrees', '''SELECT node_id,count(*) AS degree FROM (
+                SELECT user_node_id AS node_id FROM edges UNION ALL
+                SELECT movie_node_id FROM edges) GROUP BY 1''')):
+        path = str(snapshot / (name + '.parquet')).replace("'", "''")
+        difference = replay.con.execute(f'''SELECT count(*) FROM (
+            (SELECT * FROM ({query}) EXCEPT ALL SELECT * FROM read_parquet('{path}'))
+            UNION ALL
+            (SELECT * FROM read_parquet('{path}') EXCEPT ALL SELECT * FROM ({query})))''').fetchone()[0]
+        if difference:
+            raise ValueError(f'Saved {name} differs from replay')
+    history = _history_from_snapshot(b, snapshot, manifest, None)
+    validate_history(history)
+    return history
+
+
+def _history_from_snapshot(b: int, snapshot: Path, manifest: dict,
+                           profile_timings: dict | None) -> BoundaryHistory:
     with duckdb.connect() as con:
         rows = con.execute('SELECT node_id,node_type,raw_id FROM read_parquet(?) ORDER BY node_id',
                            [str(snapshot / 'nodes.parquet')]).fetchall()

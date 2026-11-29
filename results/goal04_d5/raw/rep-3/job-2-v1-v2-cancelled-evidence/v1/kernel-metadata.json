@@ -1,0 +1,25 @@
+{
+  "id": "oanhlu/moviegraph-v2-d5-r3-j2",
+  "id_no": 148068630,
+  "title": "MovieGraph v2 d5-r3-j2",
+  "code_file": "moviegraph-v2-d5-r3-j2.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [
+    "gpu"
+  ],
+  "dataset_sources": [
+    "",
+    "",
+    ""
+  ],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": [],
+  "docker_image": "",
+  "machine_shape": "NvidiaTeslaT4"
+}

@@ -1,0 +1,86 @@
+{
+  "checkpoint_sha256": "2bf073f328551561bf21941ee9fa7f3d239080139922de348f86426862a25e66",
+  "completed_windows": [
+    {
+      "artifact_write_s": 0.008483388000058767,
+      "b": 1656633600,
+      "e": 1659312000,
+      "row_sha256": "f75fb9c5bf047050bd17ec09587d91bc1b37ee7e23eef0f7fb4497293211db27"
+    },
+    {
+      "artifact_write_s": 0.007636479000211693,
+      "b": 1659312000,
+      "e": 1661990400,
+      "row_sha256": "76f3badb7f12724d3d8f7031ccc047260945bffec31a1de38bed0e20ba01814b"
+    },
+    {
+      "artifact_write_s": 0.0074133569996774895,
+      "b": 1661990400,
+      "e": 1664582400,
+      "row_sha256": "5c58d4ffeed793c2eef30fe273cd1e82d16ddedd3ac907703075e23323cfc110"
+    },
+    {
+      "artifact_write_s": 0.006751417000486981,
+      "b": 1664582400,
+      "e": 1667260800,
+      "row_sha256": "c14a19f6b517538a1ea2bf78a919227113a7c6c754121b9fcf3fcd945c90647c"
+    },
+    {
+      "artifact_write_s": 0.008483096999952977,
+      "b": 1667260800,
+      "e": 1669852800,
+      "row_sha256": "35dea3aff55aa137cd9be35efea16cf89a1ebb02a5ac9b0ae58f57e5552678d9"
+    },
+    {
+      "artifact_write_s": 0.008279621999463416,
+      "b": 1669852800,
+      "e": 1672531200,
+      "row_sha256": "710fd2a54e0d26d5b145667de30ee5d1d17df0423463c7c44d881dcb69f5e78b"
+    }
+  ],
+  "forward_attempts": 6,
+  "job_id": "d5-r2-j4",
+  "journal_sha256": "3a1c69dfc88f1bb132f5a6823097369694782894751ff1e47ae5159edbebf71b",
+  "last_end": 1672531200,
+  "p0_manifest_sha256": "57696036dd11d1b2e9a5f1d8871967e9e787e9002b6e74377519129d870547c9",
+  "resources_sha256": "0473a492eca403f3a320bae64136bfbe8a03939cec434e113a67c036a6650363",
+  "source_bundle_sha256": "6f5a5826f7c3da46480f0ce9af50c524bbba2fb1ff80b149d917a8b990337e1b",
+  "status": "COMPLETE",
+  "technical_recovery": {
+    "attestation_sha256": "98de4fdd2de201fb8961b66d545f6245b6346b495846cc9f0bb4cfbe34698efd",
+    "new_model_calls": 0,
+    "original_receipt_sha256": "a29e470545798f8f16fc6856efe24bcac4b928c4470110d19cbbb635144ecf82"
+  },
+  "terminal_replay": {
+    "canonical_graph_version": null,
+    "canonical_watermark_event_id": 31206149,
+    "cohort_manifest_sha256": "10411c083ec8076bf831e4cbf5c8180518fcd557feaa43898142547ced77929e",
+    "counts": {
+      "cold_movie": 1792,
+      "cold_user": 31692,
+      "inserted": 5163,
+      "omitted_movie": 1,
+      "omitted_user": 197,
+      "positive_events": 38845,
+      "rating_events": 81400,
+      "seen": 0,
+      "unique_positive_pairs": 38845,
+      "within_interval_repeat_events": 0
+    },
+    "degrees_sha256": "9cb081d9f9b3b2a9d27545332ce171d97942e3d2dbcdd8d638f49bc062d33fa5",
+    "edge_count": 5240273,
+    "edges_sha256": "a1a82eabb6cedbfe424a12d954da9327fcc0341ed2d1be3dcbfd758f77e355d6",
+    "last_canonical_order_key": [
+      1672531000,
+      127535,
+      8798,
+      20369014
+    ],
+    "mapping_sha256": "996848022d92e20ef63b498cfedb38b97545fb006da4c00fef9ed35d40dc90f9",
+    "observed_before_ts": 1672531200,
+    "projection_version": 25,
+    "registry_sha256": "066ecae1b8903f398b029f4093d077ded109552cc9e55c9b5383513dba6fe54b",
+    "schema_version": "fixed_cohort_projection_v1",
+    "source_sha256": "494a1e70e67a2d750297872020b3919da9e557dd68cb631f53d2c5cb9570f73e"
+  }
+}

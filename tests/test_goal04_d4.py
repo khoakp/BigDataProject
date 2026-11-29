@@ -67,6 +67,27 @@ class D4LocalTest(unittest.TestCase):
         self.assertEqual(phase['gpu_allocated_bytes_at_end'], 12)
         self.assertEqual(phase['effective_host_available_bytes_at_end'], 300)
 
+    def test_spill_sampler_ignores_file_removed_during_sampling(self):
+        with tempfile.TemporaryDirectory() as directory:
+            spill = Path(directory) / 'spill'
+            spill.mkdir()
+            (spill / 'disappearing.tmp').write_bytes(b'x')
+            original_stat = Path.stat
+            calls = 0
+
+            def stat(path, *args, **kwargs):
+                nonlocal calls
+                if path.name == 'disappearing.tmp':
+                    calls += 1
+                    if calls == 2:
+                        raise FileNotFoundError(path)
+                return original_stat(path, *args, **kwargs)
+
+            with patch.object(Path, 'stat', stat):
+                sampler = PreflightSampler(spill_dir=spill)
+                sampler.sample()
+            self.assertIsNone(sampler.record()['spill_unavailable_reason'])
+
     def test_snapshot_counts_match_existing_cpu_counts(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

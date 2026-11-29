@@ -290,6 +290,51 @@ def prepare(strategy: str, history: BoundaryHistory, checkpoint: VerifiedC0,
     return StrategyState('S1', history, verified, identity, cache_path, cache_sha, 1)
 
 
+def inherit_d4_s1(history: BoundaryHistory, checkpoint: VerifiedC0, *,
+                  cache_path: Path, expected_manifest_sha256: str,
+                  device: str = 'cuda:0', timings: dict | None = None) -> StrategyState:
+    """Load only D4's first S1 result; never dispatch a model forward."""
+    if history.b != 1609459200 or history.projection_version != 1:
+        raise ValueError('Only D4 repetition 1 boundary 1 may be inherited')
+    return load_completed_s1(history, checkpoint, cache_path=cache_path,
+                             expected_manifest_sha256=expected_manifest_sha256,
+                             device=device, timings=timings)
+
+
+def load_completed_s1(history: BoundaryHistory, checkpoint: VerifiedC0, *,
+                      cache_path: Path, expected_manifest_sha256: str,
+                      device: str = 'cuda:0', timings: dict | None = None) -> StrategyState:
+    """Strict-load a previously attempted S1 slot after replay provenance checks."""
+    target = _device(device)
+    with _phase(timings, 'input_integrity_s'):
+        validate_history(history)
+    manifest, _, _, snapshot_sha = _verified_snapshot(
+        history.snapshot, mapping=history.mapping_sha256,
+        source=history.source_sha256, version=history.projection_version, boundary=history.b,
+        materialize=False, timings=timings)
+    if (snapshot_sha != history.snapshot_sha256 or
+            history.mapping_sha256 != checkpoint.provenance['mapping_sha256'] or
+            history.source_sha256 != checkpoint.provenance['source_sha256'] or
+            history.cohort_sha256 != checkpoint.provenance['cohort_manifest_sha256']):
+        raise ValueError('Saved history and checkpoint differ')
+    identity = _identity('S1', checkpoint, manifest, snapshot_sha, 1, device)
+    with _phase(timings, 'checkpoint_verify_s'):
+        model_hash = parameter_sha256(checkpoint.load())
+    with _phase(timings, 'cache_io_s'):
+        embeddings, cache_manifest = load_verified(
+            cache_path, identity, expected_manifest_sha256=expected_manifest_sha256)
+    if (cache_manifest['parameter_before'] != model_hash or
+            cache_manifest['parameter_after'] != model_hash or
+            cache_manifest['forward_attempts'] != 1 or
+            cache_manifest['optimizer_updates'] != 0):
+        raise ValueError('Saved S1 cache parameter or forward provenance differs')
+    with _phase(timings, 'cpu_to_gpu_transfer_s'):
+        embeddings = embeddings.to(target)
+        _sync(target)
+    return StrategyState('S1', history, embeddings, identity, cache_path,
+                         expected_manifest_sha256, 0)
+
+
 def get_scores(state: StrategyState):
     return dict(state.scores[1]) if state.strategy == 'S2' else state.scores.clone()
 

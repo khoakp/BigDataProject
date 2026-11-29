@@ -1,0 +1,74 @@
+{
+  "schema": "goal04_d5_job7_queued_versions_archive_v1",
+  "checked_utc": "2026-11-28T11:19:27.461449+00:00",
+  "kernel": "khoakp/moviegraph-v2-d5-r2-j3",
+  "versions": [
+    {
+      "version": 1,
+      "status": "CANCEL_ACKNOWLEDGED",
+      "log_chars": 0,
+      "output_file_count": 0,
+      "pulled_file_sha256": {
+        "kernel-metadata.json": "9956050abe3115c7a4668d1730688cfad91cc6a549a0ff764ef5c18158d21680",
+        "moviegraph-v2-d5-r2-j3.py": "74891002070c6d8789f80097b7580e5df3d156b73ff8219131f91dd8e9e3ec1c"
+      },
+      "forward_attempts": "UNVERIFIED_0_TO_6"
+    },
+    {
+      "version": 2,
+      "status": "CANCEL_ACKNOWLEDGED",
+      "log_chars": 0,
+      "output_file_count": 0,
+      "pulled_file_sha256": {
+        "kernel-metadata.json": "9956050abe3115c7a4668d1730688cfad91cc6a549a0ff764ef5c18158d21680",
+        "moviegraph-v2-d5-r2-j3.py": "272695d9a77aee156a7f13e3d27c52c389d149f3194aad2de25bba3236fc6e07"
+      },
+      "forward_attempts": "UNVERIFIED_0_TO_6"
+    },
+    {
+      "version": 3,
+      "status": "CANCEL_ACKNOWLEDGED",
+      "log_chars": 0,
+      "output_file_count": 0,
+      "pulled_file_sha256": {
+        "kernel-metadata.json": "9956050abe3115c7a4668d1730688cfad91cc6a549a0ff764ef5c18158d21680",
+        "moviegraph-v2-d5-r2-j3.py": "01c8959b035ee1528a58eb6c13114e63a7af8a9dde39a84d18a2a78a11f2e30d"
+      },
+      "forward_attempts": "UNVERIFIED_0_TO_6"
+    },
+    {
+      "version": 4,
+      "status": "CANCEL_ACKNOWLEDGED",
+      "log_chars": 0,
+      "output_file_count": 0,
+      "pulled_file_sha256": {
+        "kernel-metadata.json": "9956050abe3115c7a4668d1730688cfad91cc6a549a0ff764ef5c18158d21680",
+        "moviegraph-v2-d5-r2-j3.py": "67a3daa74112f91af7f302c584198b88639bef27cba1139ed9aab17e4cb18214"
+      },
+      "forward_attempts": "UNVERIFIED_0_TO_6"
+    },
+    {
+      "version": 5,
+      "status": "CANCEL_ACKNOWLEDGED",
+      "log_chars": 0,
+      "output_file_count": 0,
+      "pulled_file_sha256": {
+        "kernel-metadata.json": "9956050abe3115c7a4668d1730688cfad91cc6a549a0ff764ef5c18158d21680",
+        "moviegraph-v2-d5-r2-j3.py": "a8e85c92538240b9e539bb9bd6f0f633e04d691d5e1b03ff4d61ae4e8b01f643"
+      },
+      "forward_attempts": "UNVERIFIED_0_TO_6"
+    },
+    {
+      "version": 6,
+      "status": "CANCEL_ACKNOWLEDGED",
+      "log_chars": 0,
+      "output_file_count": 0,
+      "pulled_file_sha256": {
+        "kernel-metadata.json": "9956050abe3115c7a4668d1730688cfad91cc6a549a0ff764ef5c18158d21680",
+        "moviegraph-v2-d5-r2-j3.py": "dac95e1ca5373a88b2e5402a0b63aa4f8effbbd64d3564e3e2317e9c1622f822"
+      },
+      "forward_attempts": "UNVERIFIED_0_TO_6"
+    }
+  ],
+  "meaning": "No journal or output; cannot conclude zero physical forwards."
+}

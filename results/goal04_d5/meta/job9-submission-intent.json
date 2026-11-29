@@ -1,0 +1,24 @@
+{
+  "schema": "goal04_d5_job9_submission_intent_v1",
+  "recorded_utc": "2026-11-28T06:16:21.833213+00:00",
+  "job_id": "d5-r3-j1",
+  "account": "oanhlu",
+  "kernel": "oanhlu/moviegraph-v2-d5-r3-j1",
+  "source_bundle_sha256": "0f4632e1647fd06642116f72eaa9d5ce8c51f853d1ea261721ebe47d0d73a6c6",
+  "plan_canonical_sha256": "4d041ab0934f07f680eb3e067623d9ef8b58732da4d7e64af8b68b90ce9de2c5",
+  "staging_metadata_sha256": "624524c96189eaf89af8f6a026a93db19b99577679955815b0655b28876cd01d",
+  "approval_sha256": "425d094e293a357a099ac89d4bdeb3797e7a194b281710213785b25bebb16537",
+  "input_dataset_versions": {
+    "oanhlu/moviegraph-v2-d5-job9-inputs": 1,
+    "oanhlu/moviegraph-d5-j9-approval": 1
+  },
+  "quota_remaining_s": 108000,
+  "quota_observed_utc": "2026-11-28T06:16:05.857066+00:00",
+  "approved_research_total_s": 115200,
+  "scheduled_full_graph_forwards": 100,
+  "extra_or_uncertain_attempts": "record_separately_no_hard_cap",
+  "job3_v1_uncertain_attempts": "0_TO_6_UNVERIFIED",
+  "job9_attempts_before_submission": 0,
+  "job9_max_scheduled_new_forwards": 6,
+  "recovery_submissions_before": 0
+}

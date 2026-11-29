@@ -1,0 +1,372 @@
+{
+  "accepted_scheduled_forwards": 73,
+  "accepted_slots": [
+    "d4-p0",
+    "r1-b1",
+    "r1-b2",
+    "r1-b3",
+    "r1-b4",
+    "r1-b5",
+    "r1-b6",
+    "r1-b7",
+    "r1-b8",
+    "r1-b9",
+    "r1-b10",
+    "r1-b11",
+    "r1-b12",
+    "r1-b13",
+    "r1-b14",
+    "r1-b15",
+    "r1-b16",
+    "r1-b17",
+    "r1-b18",
+    "r1-b19",
+    "r1-b20",
+    "r1-b21",
+    "r1-b22",
+    "r1-b23",
+    "r1-b24",
+    "r2-b1",
+    "r2-b2",
+    "r2-b3",
+    "r2-b4",
+    "r2-b5",
+    "r2-b6",
+    "r2-b7",
+    "r2-b8",
+    "r2-b9",
+    "r2-b10",
+    "r2-b11",
+    "r2-b12",
+    "r2-b13",
+    "r2-b14",
+    "r2-b15",
+    "r2-b16",
+    "r2-b17",
+    "r2-b18",
+    "r2-b19",
+    "r2-b20",
+    "r2-b21",
+    "r2-b22",
+    "r2-b23",
+    "r2-b24",
+    "r3-b1",
+    "r3-b2",
+    "r3-b3",
+    "r3-b4",
+    "r3-b5",
+    "r3-b6",
+    "r3-b7",
+    "r3-b8",
+    "r3-b9",
+    "r3-b10",
+    "r3-b11",
+    "r3-b12",
+    "r3-b13",
+    "r3-b14",
+    "r3-b15",
+    "r3-b16",
+    "r3-b17",
+    "r3-b18",
+    "r3-b19",
+    "r3-b20",
+    "r3-b21",
+    "r3-b22",
+    "r3-b23",
+    "r3-b24"
+  ],
+  "d5_new_s1_forwards": 71,
+  "new_final_wave_slots": [
+    {
+      "boundary": 1656633600,
+      "cache_manifest_sha256": "45642c56a03db0a57d0eaac067b8fee45e7cfc65381fa13107495ed38bd4d8e4",
+      "job_id": "d5-r2-j4",
+      "receipt_sha256": "c7a415490cb4db02de0d1c713bea25c4c32430bb999994bb707a8210bd2cfe55",
+      "slot_id": "r2-b19"
+    },
+    {
+      "boundary": 1659312000,
+      "cache_manifest_sha256": "5c74e931be0c0d4f71fa1010236082794854376e437516cb9f905b0377a4c490",
+      "job_id": "d5-r2-j4",
+      "receipt_sha256": "c7a415490cb4db02de0d1c713bea25c4c32430bb999994bb707a8210bd2cfe55",
+      "slot_id": "r2-b20"
+    },
+    {
+      "boundary": 1661990400,
+      "cache_manifest_sha256": "39ee13b8cc4d5050be580836957106dd38c5f7f58038dc68173f41b64aef35e9",
+      "job_id": "d5-r2-j4",
+      "receipt_sha256": "c7a415490cb4db02de0d1c713bea25c4c32430bb999994bb707a8210bd2cfe55",
+      "slot_id": "r2-b21"
+    },
+    {
+      "boundary": 1664582400,
+      "cache_manifest_sha256": "443ce8a1bc08bc8c414c6c2401f01603f591373ca8b13fe7e093da516ae9091a",
+      "job_id": "d5-r2-j4",
+      "receipt_sha256": "c7a415490cb4db02de0d1c713bea25c4c32430bb999994bb707a8210bd2cfe55",
+      "slot_id": "r2-b22"
+    },
+    {
+      "boundary": 1667260800,
+      "cache_manifest_sha256": "0573251f420d60e9a2b06ab20407431a7c4e03ad8508524c8300c79aac235053",
+      "job_id": "d5-r2-j4",
+      "receipt_sha256": "c7a415490cb4db02de0d1c713bea25c4c32430bb999994bb707a8210bd2cfe55",
+      "slot_id": "r2-b23"
+    },
+    {
+      "boundary": 1669852800,
+      "cache_manifest_sha256": "b3f26fc91fe3643a7efd74f22fd2204ddb7b83cf5606073b2e775e646a59f5bc",
+      "job_id": "d5-r2-j4",
+      "receipt_sha256": "c7a415490cb4db02de0d1c713bea25c4c32430bb999994bb707a8210bd2cfe55",
+      "slot_id": "r2-b24"
+    },
+    {
+      "boundary": 1640995200,
+      "cache_manifest_sha256": "da4f5553ca25ce176cbd4a0b042cdaed1cd724c31d991f3a9e9f69b4e7e329f2",
+      "job_id": "d5-r3-j3",
+      "receipt_sha256": "3fb4e699bef16d4e9fe57185a0a62f0db02fa11a5b7d66405de165512ef64444",
+      "slot_id": "r3-b13"
+    },
+    {
+      "boundary": 1643673600,
+      "cache_manifest_sha256": "c88f3023ab9e075457c155696bbc399a96e628c90d5ea4206718f663731c5f32",
+      "job_id": "d5-r3-j3",
+      "receipt_sha256": "3fb4e699bef16d4e9fe57185a0a62f0db02fa11a5b7d66405de165512ef64444",
+      "slot_id": "r3-b14"
+    },
+    {
+      "boundary": 1646092800,
+      "cache_manifest_sha256": "ac4af4820571cc74bae9b4cd6492aebfb1d2e40e48c0343bcee0f49b1e5c14c9",
+      "job_id": "d5-r3-j3",
+      "receipt_sha256": "3fb4e699bef16d4e9fe57185a0a62f0db02fa11a5b7d66405de165512ef64444",
+      "slot_id": "r3-b15"
+    },
+    {
+      "boundary": 1648771200,
+      "cache_manifest_sha256": "446749365d10d2d95367e435ab677b80559ff0a9179de4f2b729d809fffcbb5b",
+      "job_id": "d5-r3-j3",
+      "receipt_sha256": "3fb4e699bef16d4e9fe57185a0a62f0db02fa11a5b7d66405de165512ef64444",
+      "slot_id": "r3-b16"
+    },
+    {
+      "boundary": 1651363200,
+      "cache_manifest_sha256": "a79f5cb663995b818486994d024a65efe799c8719d2e139749426b95e7492fea",
+      "job_id": "d5-r3-j3",
+      "receipt_sha256": "3fb4e699bef16d4e9fe57185a0a62f0db02fa11a5b7d66405de165512ef64444",
+      "slot_id": "r3-b17"
+    },
+    {
+      "boundary": 1654041600,
+      "cache_manifest_sha256": "8432490166d7a9e7b16779f8d3fc249b30a066f6037827dd529ca999c849d876",
+      "job_id": "d5-r3-j3",
+      "receipt_sha256": "3fb4e699bef16d4e9fe57185a0a62f0db02fa11a5b7d66405de165512ef64444",
+      "slot_id": "r3-b18"
+    },
+    {
+      "boundary": 1656633600,
+      "cache_manifest_sha256": "3b0643f0a2e049d25ccf46a7097106ce6cac895fbe90f1c8354f328756f5c635",
+      "job_id": "d5-r3-j4",
+      "receipt_sha256": "ad8b1d06d32e0b779c1ce0dc519a5e97107da2b08f427b4978736803dd3ae339",
+      "slot_id": "r3-b19"
+    },
+    {
+      "boundary": 1659312000,
+      "cache_manifest_sha256": "51e0c639311631a8e652d074bf6621c49013b16b5ff8312de27eeb3413aa0d2b",
+      "job_id": "d5-r3-j4",
+      "receipt_sha256": "ad8b1d06d32e0b779c1ce0dc519a5e97107da2b08f427b4978736803dd3ae339",
+      "slot_id": "r3-b20"
+    },
+    {
+      "boundary": 1661990400,
+      "cache_manifest_sha256": "02b905e952457b782e2e2ada70cfb95b89989e922390dc1276c46f1c6cb39531",
+      "job_id": "d5-r3-j4",
+      "receipt_sha256": "ad8b1d06d32e0b779c1ce0dc519a5e97107da2b08f427b4978736803dd3ae339",
+      "slot_id": "r3-b21"
+    },
+    {
+      "boundary": 1664582400,
+      "cache_manifest_sha256": "64bb513d644faafd3485a3e7f542b668993710ce590a44821f0ba74966ab0f71",
+      "job_id": "d5-r3-j4",
+      "receipt_sha256": "ad8b1d06d32e0b779c1ce0dc519a5e97107da2b08f427b4978736803dd3ae339",
+      "slot_id": "r3-b22"
+    },
+    {
+      "boundary": 1667260800,
+      "cache_manifest_sha256": "20e43491c8509c4ae2eea4b7ad2d6570b827dcad6568581f883bf312d46bb039",
+      "job_id": "d5-r3-j4",
+      "receipt_sha256": "ad8b1d06d32e0b779c1ce0dc519a5e97107da2b08f427b4978736803dd3ae339",
+      "slot_id": "r3-b23"
+    },
+    {
+      "boundary": 1669852800,
+      "cache_manifest_sha256": "42d076441877b8f8291962b19f436a52a4e92dec7f174788a06cd6749721f9ad",
+      "job_id": "d5-r3-j4",
+      "receipt_sha256": "ad8b1d06d32e0b779c1ce0dc519a5e97107da2b08f427b4978736803dd3ae339",
+      "slot_id": "r3-b24"
+    }
+  ],
+  "optimizer_updates": 0,
+  "phase_e_reserved_scheduled_forwards": 27,
+  "prior_ledger_sha256": "d1866834433eb9aadb0161d92c625a9cbf187a103e958c49905f8868aea818d6",
+  "recorded_utc": "2026-11-29T04:21:11.936860+00:00",
+  "scheduled_development_s1": 72,
+  "scheduled_p0": 1,
+  "schema": "goal04_d5_development_forward_ledger_v1",
+  "status": "DEVELOPMENT_SCHEDULED_SLOTS_VERIFIED",
+  "technical_recovery_attempts": [
+    {
+      "kernel": "khoakp/moviegraph-v2-d5-r2-j4-telemetry-recovery/1",
+      "model_calls": 0,
+      "optimizer_updates": 0,
+      "reason": "mounted input unavailable",
+      "status": "ERROR",
+      "version": 1
+    },
+    {
+      "kernel": "khoakp/moviegraph-v2-d5-r2-j4-telemetry-recovery/2",
+      "model_calls": 0,
+      "optimizer_updates": 0,
+      "reason": "literal receipt SHA typo",
+      "status": "ERROR",
+      "version": 2
+    },
+    {
+      "kernel": "khoakp/moviegraph-v2-d5-r2-j4-telemetry-recovery/3",
+      "model_calls": 0,
+      "optimizer_updates": 0,
+      "reason": "verified telemetry-only repair",
+      "status": "COMPLETE",
+      "version": 3
+    }
+  ],
+  "uncertain_attempts": [
+    {
+      "accepted_experimental_result": false,
+      "forward_attempts": "UNVERIFIED_0_TO_6",
+      "job_id": "d5-r1-j3",
+      "note": "No journal; not counted as unused merely from empty output",
+      "observed_output_files": 0,
+      "status": "CANCEL_ACKNOWLEDGED",
+      "version": 1
+    },
+    {
+      "accepted_experimental_result": false,
+      "forward_attempts": "UNVERIFIED_0_TO_6",
+      "job_id": "d5-r2-j3",
+      "kernel_generation": "prior_kernel_deleted",
+      "note": "User saved queued version; no journal/log/output. Archived source and metadata before user-authorized remote deletion; zero physical forwards not established.",
+      "observed_output_files": 0,
+      "status": "CANCEL_ACKNOWLEDGED_ARCHIVED_REMOTE_DELETED",
+      "version": 1
+    },
+    {
+      "accepted_experimental_result": false,
+      "forward_attempts": "UNVERIFIED_0_TO_6",
+      "job_id": "d5-r2-j3",
+      "kernel_generation": "prior_kernel_deleted",
+      "note": "User saved queued version; no journal/log/output. Archived source and metadata before user-authorized remote deletion; zero physical forwards not established.",
+      "observed_output_files": 0,
+      "status": "CANCEL_ACKNOWLEDGED_ARCHIVED_REMOTE_DELETED",
+      "version": 2
+    },
+    {
+      "accepted_experimental_result": false,
+      "forward_attempts": "UNVERIFIED_0_TO_6",
+      "job_id": "d5-r2-j3",
+      "kernel_generation": "prior_kernel_deleted",
+      "note": "User saved queued version; no journal/log/output. Archived source and metadata before user-authorized remote deletion; zero physical forwards not established.",
+      "observed_output_files": 0,
+      "status": "CANCEL_ACKNOWLEDGED_ARCHIVED_REMOTE_DELETED",
+      "version": 3
+    },
+    {
+      "accepted_experimental_result": false,
+      "forward_attempts": "UNVERIFIED_0_TO_6",
+      "job_id": "d5-r2-j3",
+      "kernel_generation": "prior_kernel_deleted",
+      "note": "User saved queued version; no journal/log/output. Archived source and metadata before user-authorized remote deletion; zero physical forwards not established.",
+      "observed_output_files": 0,
+      "status": "CANCEL_ACKNOWLEDGED_ARCHIVED_REMOTE_DELETED",
+      "version": 4
+    },
+    {
+      "accepted_experimental_result": false,
+      "forward_attempts": "UNVERIFIED_0_TO_6",
+      "job_id": "d5-r2-j3",
+      "kernel_generation": "prior_kernel_deleted",
+      "note": "User saved queued version; no journal/log/output. Archived source and metadata before user-authorized remote deletion; zero physical forwards not established.",
+      "observed_output_files": 0,
+      "status": "CANCEL_ACKNOWLEDGED_ARCHIVED_REMOTE_DELETED",
+      "version": 5
+    },
+    {
+      "accepted_experimental_result": false,
+      "forward_attempts": "UNVERIFIED_0_TO_6",
+      "job_id": "d5-r2-j3",
+      "kernel_generation": "prior_kernel_deleted",
+      "note": "User saved queued version; no journal/log/output. Archived source and metadata before user-authorized remote deletion; zero physical forwards not established.",
+      "observed_output_files": 0,
+      "status": "CANCEL_ACKNOWLEDGED_ARCHIVED_REMOTE_DELETED",
+      "version": 6
+    },
+    {
+      "accepted_experimental_result": false,
+      "forward_attempts": "UNVERIFIED_0_TO_6",
+      "job_id": "d5-r1-j4",
+      "note": "Owner confirmed manual cancellation of v1 after RUNNING was observed. No journal/log/output; physical attempts remain uncertain 0-6. Job 4 v2 is the active execution.",
+      "observed_output_files": 0,
+      "status": "CANCEL_ACKNOWLEDGED_AFTER_RUNNING",
+      "version": 1
+    },
+    {
+      "accepted_experimental_result": false,
+      "forward_attempts": "UNVERIFIED_0_TO_6",
+      "job_id": "d5-r2-j3",
+      "kernel_generation": "fresh_kernel_id_148066277",
+      "note": "Owner stopped the newly submitted v1 and saved v2; no journal/log/output. Do not infer zero physical forwards.",
+      "observed_output_files": 0,
+      "status": "CANCEL_ACKNOWLEDGED_AFTER_QUEUED",
+      "version": 1
+    },
+    {
+      "accepted_experimental_result": false,
+      "account": "oanhlu",
+      "forward_attempts": "UNVERIFIED_0_TO_6",
+      "job_id": "d5-r3-j2",
+      "note": "Collaborator-operated canceled version; no journal/log/output. Zero physical forwards not established.",
+      "observed_output_files": 0,
+      "status": "CANCEL_ACKNOWLEDGED",
+      "version": 1
+    },
+    {
+      "accepted_experimental_result": false,
+      "account": "oanhlu",
+      "forward_attempts": "UNVERIFIED_0_TO_6",
+      "job_id": "d5-r3-j2",
+      "note": "Collaborator-operated canceled version; no journal/log/output. Zero physical forwards not established.",
+      "observed_output_files": 0,
+      "status": "CANCEL_ACKNOWLEDGED",
+      "version": 2
+    },
+    {
+      "accepted_experimental_result": false,
+      "evidence": "results/goal04_d5/raw/rep-2/job-4-v1-cancelled-evidence/status-evidence.json",
+      "forward_attempts": "UNVERIFIED_0_TO_6",
+      "job_id": "d5-r2-j4",
+      "kernel_generation": "final_wave_2026_11_28",
+      "observed_output_files": 0,
+      "status": "CANCEL_ACKNOWLEDGED",
+      "version": 1
+    },
+    {
+      "accepted_experimental_result": false,
+      "evidence": "results/goal04_d5/raw/rep-3/job-3-v1-cancelled-evidence/status-evidence.json",
+      "forward_attempts": "UNVERIFIED_0_TO_6",
+      "job_id": "d5-r3-j3",
+      "kernel_generation": "final_wave_2026_11_28",
+      "observed_output_files": 0,
+      "status": "CANCEL_ACKNOWLEDGED",
+      "version": 1
+    }
+  ],
+  "uncertain_physical_attempts_not_assumed_zero": true
+}

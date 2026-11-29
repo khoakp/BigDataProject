@@ -1,0 +1,28 @@
+{
+  "id": "khoakp/moviegraph-v2-d5-r2-j4",
+  "id_no": 148109045,
+  "title": "MovieGraph v2 d5-r2-j4",
+  "code_file": "moviegraph-v2-d5-r2-j4.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "khoakp/moviegraph-d5-d5-r2-j4-approval",
+    "khoakp/moviegraph-v2-c3-canonical",
+    "khoakp/moviegraph-v2-feasibility-input"
+  ],
+  "kernel_sources": [
+    "khoakp/moviegraph-v2-c3-real-5m-preflight",
+    "khoakp/moviegraph-v2-c4-single-t4-training",
+    "khoakp/moviegraph-v2-d4-resource-preflight",
+    "khoakp/moviegraph-v2-d5-r2-j3"
+  ],
+  "competition_sources": [],
+  "model_sources": [],
+  "docker_image": "",
+  "machine_shape": "NvidiaTeslaT4"
+}

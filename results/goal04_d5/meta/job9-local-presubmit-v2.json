@@ -1,0 +1,58 @@
+{
+  "account_evidence": {
+    "current_quota": "NOT_VERIFIED",
+    "exposed_token": "REQUIRES_ROTATION_BEFORE_USE",
+    "kaggle_support_ticket": "KG-7843256_owner_supplied_screenshot_only",
+    "oanhlu_authentication": "PASS_read_only_in_prior_turn",
+    "private_artifact_access": "NOT_VERIFIED",
+    "ticket_authenticity": "NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "checks": {
+    "d5_targeted_tests": "12 PASS",
+    "full_regression": "141 PASS before one-line Job9 waiver guard; 12 PASS after guard",
+    "git_diff_check": "PASS",
+    "isolated_package": "24 project imports from extracted ZIP, 2 toy windows, 2 toy forwards, optimizer 0, quality 0",
+    "original_c0_g0_d4_p0_s1_cohort": "SHA-256 and strict payload loaders PASS",
+    "static_package": "PASS_BLOCKED_PENDING_OWNER; 12 jobs, 26 source files"
+  },
+  "git_branch": "develop/v2",
+  "git_head": "f01a05285c052157af51838d252cb6cc1244b789",
+  "historical_verified_forwards_before_wave": 19,
+  "job3_job6_live_forward_attempts": "UNKNOWN_WHILE_RUNNING",
+  "job9_real_forward_attempts": 0,
+  "job9_submission_count": 0,
+  "job_id": "d5-r3-j1",
+  "metadata_sha256": "ba98e63a2b5520e26a5861475a16e5f1c9dfba00f9944beb7f2e304c0b4868f2",
+  "new_forward_allocation": 6,
+  "pending_gates": [
+    "token rotation",
+    "account-specific private input access and quota",
+    "30-hour aggregate feasibility or Owner cap change",
+    "final account-specific metadata and approval dataset",
+    "remote presubmit"
+  ],
+  "plan_canonical_sha256": "4d041ab0934f07f680eb3e067623d9ef8b58732da4d7e64af8b68b90ce9de2c5",
+  "plan_raw_sha256": "c1d356eee962d57a7baf68e789c4483c51a348997842161f6636f9d40156a222",
+  "recorded_utc": "2026-11-28T05:27:46.572636+00:00",
+  "repetition": 3,
+  "research_budget_s": {
+    "approved_total": 108000,
+    "phase_e_reserved": 32400,
+    "pre_wave_lower_bound": 24136.223552687,
+    "projected_shortfall": 1586.5557438920077,
+    "projected_total": 109586.55574389201,
+    "qualification": "Job 3/6 actual runtime, queue and teardown unknown",
+    "remaining_nine_job_projection": 53050.332191205
+  },
+  "runner_sha256": "fa185ec38d2c2cec5cb0dad0567f8400bd6a095c0a6bbbb3d5463cc0d94b6f8d",
+  "schema": "goal04_d5_job9_local_presubmit_v2",
+  "source_bundle_sha256": "4177df45643e8d1cccc9c4bba196b7995fc4d934a1e669af210d569d16d0e5ea",
+  "status": "LOCAL_PACKAGE_VERIFIED_REMOTE_SUBMISSION_BLOCKED",
+  "supersedes": "job9-local-presubmit.json",
+  "windows": [
+    [
+      "2021-01",
+      "2021-07"
+    ]
+  ]
+}

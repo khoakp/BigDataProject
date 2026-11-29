@@ -1,0 +1,23 @@
+{
+    "schema":  "goal04_d5_job8_recovery_v3_presubmit_v1",
+    "checked_utc":  "2026-11-29T02:33:33.7921740Z",
+    "owner_extra_submission_approval":  "Owner reply: Cho phép thêm một recovery CPU",
+    "original_kernel":  "khoakp/moviegraph-v2-d5-r2-j4/2",
+    "original_receipt_sha256":  "a29e470545798f8f16fc6856efe24bcac4b928c4470110d19cbbb635144ecf82",
+    "original_scientific_verification":  "INDEPENDENTLY_VERIFIED_SIX_WINDOWS",
+    "private_input_dataset":  "khoakp/moviegraph-d5-job8-v2-artifacts",
+    "dataset_version":  1,
+    "dataset_private":  true,
+    "dataset_ready":  true,
+    "remote_receipt_sha256_verified":  true,
+    "remote_file_names_and_sizes_match":  true,
+    "runner_sha256":  "c16b39ac4a280fa65cc9260cca7e0b45dbc1ecf5e98e8de8bc478821feabe759",
+    "metadata_sha256":  "133e213cfa71f778303d0f89f798d643bc333aed2ad3ed2afd6eb323846da1df",
+    "isolated_exact_runner_smoke":  "PASS",
+    "isolated_smoke_receipt_sha256":  "387f8a4064d24f3be9419bbc48de7a27fcaa034b1d26323dff07e7b6b7317294",
+    "synthetic_cpu_recovery_test":  "PASS",
+    "new_gpu_forwards":  0,
+    "new_optimizer_updates":  0,
+    "job12_uninterrupted":  true,
+    "historical_recovery_v1_v2_preserved":  true
+}

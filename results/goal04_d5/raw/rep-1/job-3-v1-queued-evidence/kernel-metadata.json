@@ -1,0 +1,26 @@
+{
+  "id": "khoakp/moviegraph-v2-d5-r1-j3",
+  "id_no": 147983902,
+  "title": "MovieGraph v2 d5-r1-j3",
+  "code_file": "moviegraph-v2-d5-r1-j3.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "khoakp/moviegraph-d5-j3-approval",
+    "khoakp/moviegraph-v2-c3-canonical",
+    "khoakp/moviegraph-v2-feasibility-input"
+  ],
+  "kernel_sources": [
+    "khoakp/moviegraph-v2-c3-real-5m-preflight",
+    "khoakp/moviegraph-v2-c4-single-t4-training",
+    "khoakp/moviegraph-v2-d4-resource-preflight",
+    "khoakp/moviegraph-v2-d5-r1-j2"
+  ],
+  "competition_sources": [],
+  "model_sources": []
+}

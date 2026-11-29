@@ -1,0 +1,13 @@
+{
+    "schema":  "goal04_d5_cancelled_version_evidence_v1",
+    "checked_utc":  "2026-11-29T02:42:48.1120102Z",
+    "kernel":  "khoakp/moviegraph-v2-d5-r2-j4/1",
+    "remote_status":  "CANCEL_ACKNOWLEDGED",
+    "owner_action":  "Owner canceled v1 and saved v2",
+    "remote_files_count":  0,
+    "remote_log_entries_count":  0,
+    "forward_attempts":  "UNVERIFIED_0_TO_6",
+    "accepted_result":  false,
+    "source_runner_sha256":  "710637ff15e99db82552fab2095e78b297e480c016b8a54ed45ee5940b8b75d2",
+    "metadata_sha256":  "f46490da2b1718964a47143ad39e1e1414b6dad02dc93d4b84a21b24ae6c3b8d"
+}

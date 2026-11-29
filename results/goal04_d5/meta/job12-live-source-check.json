@@ -1,0 +1,15 @@
+{
+    "schema":  "goal04_d5_job12_live_source_check_v1",
+    "checked_utc":  "2026-11-29T02:52:08.5289924Z",
+    "kernel":  "khoakp/moviegraph-v2-d5-r3-j4/1",
+    "remote_status":  "RUNNING",
+    "private":  true,
+    "gpu":  true,
+    "machine_shape":  "NvidiaTeslaT4",
+    "internet":  false,
+    "source_bundle_sha256":  "6f5a5826f7c3da46480f0ce9af50c524bbba2fb1ff80b149d917a8b990337e1b",
+    "remote_runner_text_equal_stage":  true,
+    "approval_dataset":  "khoakp/moviegraph-d5-d5-r3-j4-approval",
+    "predecessor_kernel":  "khoakp/moviegraph-v2-d5-r3-j3",
+    "scientific_result_accepted":  false
+}

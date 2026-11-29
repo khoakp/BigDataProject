@@ -1,0 +1,20 @@
+{
+  "schema": "goal04_d5_job7_v1_cancelled_evidence_v1",
+  "recorded_utc": "2026-11-28T10:40:28.531422+00:00",
+  "kernel": "khoakp/moviegraph-v2-d5-r2-j3",
+  "version": 1,
+  "status": "CANCEL_ACKNOWLEDGED",
+  "failure_message": null,
+  "remote_output_files": [],
+  "remote_log_chars": 0,
+  "forward_attempts": "UNVERIFIED_0_TO_6",
+  "accepted_result": false,
+  "source_sha256": "74891002070c6d8789f80097b7580e5df3d156b73ff8219131f91dd8e9e3ec1c",
+  "metadata_sha256": "9956050abe3115c7a4668d1730688cfad91cc6a549a0ff764ef5c18158d21680",
+  "note": "Cancellation was observed via API; no local cancellation command issued. Empty output is not proof of zero model calls.",
+  "later_observation": {
+    "utc": "2026-11-28T10:40:41.217083+00:00",
+    "status": "QUEUED",
+    "interpretation": "CANCEL_ACKNOWLEDGED was not terminal; same version remains active; no resubmission"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "goal04_d5_live_kaggle_gpu_quota_v1",
+  "observed_utc": "2026-11-28T04:19:06.465492+00:00",
+  "source": "Official Kaggle CLI 2.2.5 quota_view",
+  "gpu_used_s": 1445.693741,
+  "gpu_total_s": 108000.0,
+  "gpu_remaining_s": 106554.306259,
+  "gpu_reserved_s": 0.0,
+  "quota_refresh_utc": "2026-12-05T00:00:00Z",
+  "note": "Live account quota reading; not cumulative D/E research wall-time accounting"
+}

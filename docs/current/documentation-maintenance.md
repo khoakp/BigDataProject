@@ -47,3 +47,14 @@ Tổng Markdown tăng do 18 compatibility notes bắt buộc cho links trong fro
 - **Ponytail Review:** 18/18 compatibility notes có caller thật; không có stub dự phòng, index trùng vai trò hoặc MUST/SHOULD FIX còn lại. Verdict: Ship.
 
 Remaining debt: compatibility notes làm root `docs/` còn 22 Markdown files. Chỉ có thể bỏ chúng khi tạo version mới của frozen report và cập nhật các report generators theo một phê duyệt riêng. External URLs không thuộc link check local.
+
+## Academic reporting knowledge base (28/11/2026)
+
+Ba tài liệu chính thức là [Context](../reporting-v2/project-context.md), [Claim Map](../reporting-v2/claim-evidence-map.md), [Results](../reporting-v2/experiment-results.md). Git repository là nguồn kỹ thuật; bản đưa vào BigData-report chỉ là snapshot, không tự đồng bộ. Mỗi file ghi thời gian ICT, branch, commit theo từng nhóm evidence, working-tree state, evidence snapshot, document status và verification còn thiếu. Một SHA của HEAD không thay source-bundle/commit của từng run.
+
+- Khi architecture, scope, method hoặc protocol đã duyệt thay đổi: cập nhật Context, rồi rà Claim Map/Results chịu ảnh hưởng. Phân biệt quyết định mới với mô tả lịch sử; không sửa protocol để hòa giải tài liệu.
+- Khi experiment/repetition hoàn thành: chỉ đọc output ổn định, kiểm raw, manifest, config/source/artifact hashes và verifier; cập nhật Results trước, Claim Map sau. Context chỉ đổi khi có thay đổi quan trọng về phương pháp hoặc trạng thái hệ thống. Quyền chạy job không là Owner approval cho kết quả.
+- Khi thấy lỗi: bảo toàn evidence cũ, đánh `INVALID`/`SUPERSEDED` và nguyên nhân; tìm claims, figures, sections phải sửa. Không ghi đè raw hoặc hình frozen.
+- Mỗi milestone rà cả ba file, số liệu, sample/denominator, validation–development–holdout, quality–serving, repetition/job, links và metadata. Chỉ claims có evidence đúng scope mới chuyển `VERIFIED`; pending hợp lệ không cản trở bản tài liệu hữu ích.
+- Một documentation session làm đầu mối ghi ba file. Experimental sessions chỉ bàn giao evidence; nếu có thay đổi đồng thời ở cùng file, dừng sửa file xung đột và báo Owner cách tích hợp an toàn, không reset/stash/checkout worktree khác.
+- Sau khi Owner cho phép commit/push, BigData-report đọc bản GitHub mới nhất và đối chiếu snapshot/hash. Upload cũ không tự cập nhật; cần trigger hoặc session bảo trì mới. Không đưa private Kaggle binary/credential lên nguồn kiến thức.

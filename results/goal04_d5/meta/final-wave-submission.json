@@ -1,0 +1,22 @@
+{
+  "schema": "goal04_d5_final_wave_submission_v1",
+  "recorded_utc": "2026-11-28T15:20:39.492965+00:00",
+  "presubmit_sha256": "ed084ba6aa2b1155f2c2ea015de000f30f9b5d232f494c644d8351c41685a389",
+  "jobs": {
+    "d5-r2-j4": {
+      "account": "khoakp",
+      "kernel": "khoakp/moviegraph-v2-d5-r2-j4",
+      "version": 1,
+      "initial_status": "QUEUED"
+    },
+    "d5-r3-j3": {
+      "account": "khoakp",
+      "kernel": "khoakp/moviegraph-v2-d5-r3-j3",
+      "version": 1,
+      "initial_status": "QUEUED"
+    }
+  },
+  "accepted_new_forwards": 0,
+  "physical_attempts": "UNKNOWN_UNTIL_JOURNAL_VERIFIED",
+  "job12_submitted": false
+}

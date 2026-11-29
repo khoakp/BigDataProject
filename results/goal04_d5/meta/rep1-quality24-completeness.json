@@ -1,0 +1,159 @@
+{
+  "schema": "goal04_d5_rep1_quality24_completeness_v1",
+  "status": "COMPLETE_24_MONTHS",
+  "quality_strategy_window_records": 72,
+  "per_user_records": 64548,
+  "months": [
+    {
+      "month": "2021-01",
+      "quality_sha256": "02aad3a221d6effb32c5ee1b94707e3d460ee6e1d0aa09e69835307caca6b439",
+      "eligible_users": 1361,
+      "per_user_rows": 4083
+    },
+    {
+      "month": "2021-02",
+      "quality_sha256": "b26c4985a72f7bb383c70928a87245ece22f679b5d19a086ed5d074d884cf748",
+      "eligible_users": 1239,
+      "per_user_rows": 3717
+    },
+    {
+      "month": "2021-03",
+      "quality_sha256": "4ba5d32b16cd5116432fb222bc916e0c3833e4cf1854b60da3b65bbaf360ae5c",
+      "eligible_users": 1162,
+      "per_user_rows": 3486
+    },
+    {
+      "month": "2021-04",
+      "quality_sha256": "5b6029196c28b3609ba04060330a7e13b81ffa67a5201fbfe8a7342570995bb7",
+      "eligible_users": 1138,
+      "per_user_rows": 3414
+    },
+    {
+      "month": "2021-05",
+      "quality_sha256": "33d05aa753fa3f7054ddebefe18d807cfdedeb38c3c5c47571566bad367cca3d",
+      "eligible_users": 1084,
+      "per_user_rows": 3252
+    },
+    {
+      "month": "2021-06",
+      "quality_sha256": "2147a1625483d0d8889144701dfd6781572e140f02587244b9d0b42a22c1dea1",
+      "eligible_users": 933,
+      "per_user_rows": 2799
+    },
+    {
+      "month": "2021-07",
+      "quality_sha256": "a8f51b40867084cb0b8bc68813d440b9890d811b752c9395194aaa4913443e6c",
+      "eligible_users": 981,
+      "per_user_rows": 2943
+    },
+    {
+      "month": "2021-08",
+      "quality_sha256": "dd067d6193e19121f5f8cb098449ba42c755f2c696d9d64abf44db10f47186ac",
+      "eligible_users": 992,
+      "per_user_rows": 2976
+    },
+    {
+      "month": "2021-09",
+      "quality_sha256": "755b66dc4783b21e15bd20bbfab92890580ce88ef1688620815655fbc8effe81",
+      "eligible_users": 909,
+      "per_user_rows": 2727
+    },
+    {
+      "month": "2021-10",
+      "quality_sha256": "daa359a279b9a611369205747d9c6d3624e02cb488b37b536c56b192e7f206e2",
+      "eligible_users": 871,
+      "per_user_rows": 2613
+    },
+    {
+      "month": "2021-11",
+      "quality_sha256": "3207df8e6e907693d104070c4d350da7c9e9a7e92fd16a2d56885a0c298cfc65",
+      "eligible_users": 882,
+      "per_user_rows": 2646
+    },
+    {
+      "month": "2021-12",
+      "quality_sha256": "d078f01228b5fe8d7b80018a2353a203dbd9ab4d6c780340bc9425485075d020",
+      "eligible_users": 911,
+      "per_user_rows": 2733
+    },
+    {
+      "month": "2022-01",
+      "quality_sha256": "699cd13bb3e6c73da7d3e6a0d69f7749a85ba5b0b7cac5a5e1cdc925cd6a5d0a",
+      "eligible_users": 929,
+      "per_user_rows": 2787
+    },
+    {
+      "month": "2022-02",
+      "quality_sha256": "8c6cb42dabfd038916377ac2de5400f253cd0dc39c66c46be901f57f7c1b13ef",
+      "eligible_users": 827,
+      "per_user_rows": 2481
+    },
+    {
+      "month": "2022-03",
+      "quality_sha256": "c71b1968aa8d464e27001eba7372e711474d1f2cbd59f2cbd4b0bf851b4886eb",
+      "eligible_users": 772,
+      "per_user_rows": 2316
+    },
+    {
+      "month": "2022-04",
+      "quality_sha256": "f2b7552671af3668d319830d290a497fae421f574d4f62e5cdba22be57081a47",
+      "eligible_users": 792,
+      "per_user_rows": 2376
+    },
+    {
+      "month": "2022-05",
+      "quality_sha256": "8b88b91fa0a80615f46da757fa2c1af8f5f7cb1b84f2ece9cf4a7b869b5f7eea",
+      "eligible_users": 756,
+      "per_user_rows": 2268
+    },
+    {
+      "month": "2022-06",
+      "quality_sha256": "bd70d132e15297d8b55778c144b4e74d038e3efeb5900c5bd607a41066ccb248",
+      "eligible_users": 706,
+      "per_user_rows": 2118
+    },
+    {
+      "month": "2022-07",
+      "quality_sha256": "fe5dca0c9755374a11b58755edcd820e6da34668939afa5431844ffc6cb52580",
+      "eligible_users": 724,
+      "per_user_rows": 2172
+    },
+    {
+      "month": "2022-08",
+      "quality_sha256": "ac63eb112529b94af43e86b7f5f7ea1111fb8f6bc6693ffdfb50976a372e6a17",
+      "eligible_users": 727,
+      "per_user_rows": 2181
+    },
+    {
+      "month": "2022-09",
+      "quality_sha256": "186a1396a32d6edc39bf919ac0df04cf3efe02a4b2215cfc419218115f3246ae",
+      "eligible_users": 647,
+      "per_user_rows": 1941
+    },
+    {
+      "month": "2022-10",
+      "quality_sha256": "325865e18b19a0007992a05898abfb40399be9d317de77fbe2945abbcd1b190b",
+      "eligible_users": 706,
+      "per_user_rows": 2118
+    },
+    {
+      "month": "2022-11",
+      "quality_sha256": "3df76780a8b301d7ea92301f8fbb6fbc0546ad8781194a514a298488dd6d89da",
+      "eligible_users": 690,
+      "per_user_rows": 2070
+    },
+    {
+      "month": "2022-12",
+      "quality_sha256": "22be84b4fd099cdddef78866d4242bf68ae17b15c5c22961193e9c1e2ecb2c3b",
+      "eligible_users": 777,
+      "per_user_rows": 2331
+    }
+  ],
+  "source_jobs": [
+    "d5-r1-j1",
+    "d5-r1-j2",
+    "d5-r1-j3",
+    "d5-r1-j4"
+  ],
+  "note": "Completeness/fairness/hash check only; no final bootstrap or holdout access."
+}

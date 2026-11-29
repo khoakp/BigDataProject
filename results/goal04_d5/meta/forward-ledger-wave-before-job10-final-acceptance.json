@@ -1,0 +1,660 @@
+{
+  "accepted_scheduled_forwards": 49,
+  "consumed": [
+    {
+      "boundary": 1577836800,
+      "slot_id": "d4-p0",
+      "status": "CONSUMED_D4"
+    },
+    {
+      "boundary": 1609459200,
+      "slot_id": "r1-b1",
+      "status": "CONSUMED_D4"
+    },
+    {
+      "boundary": 1612137600,
+      "cache_manifest_sha256": "7c11f5163cbf50eacae0dc2fbed27c1d47a45956021048718fb643b7470e786f",
+      "slot_id": "r1-b2",
+      "status": "CONSUMED_JOB1"
+    },
+    {
+      "boundary": 1614556800,
+      "cache_manifest_sha256": "1e013353508caf788644f99a9a0294d8620f08d0572dd6061a0c5b25d4f47a43",
+      "slot_id": "r1-b3",
+      "status": "CONSUMED_JOB1"
+    },
+    {
+      "boundary": 1617235200,
+      "cache_manifest_sha256": "ce276cf412cb1e6e58e70a6c3c292c9b1b4a5415688d48431fac7abd1b5b4b04",
+      "slot_id": "r1-b4",
+      "status": "CONSUMED_JOB1"
+    },
+    {
+      "boundary": 1619827200,
+      "cache_manifest_sha256": "e08e8c0afd1ebf17b75a3946c8d5805bd1e8f9e64ab5a8af518a0bc96618ddaa",
+      "slot_id": "r1-b5",
+      "status": "CONSUMED_JOB1"
+    },
+    {
+      "boundary": 1622505600,
+      "cache_manifest_sha256": "146877a87248a6c19e725aee483a843507d1e986198d086d313dd8758c530c6f",
+      "slot_id": "r1-b6",
+      "status": "CONSUMED_JOB1"
+    },
+    {
+      "boundary": 1625097600,
+      "cache_manifest_sha256": "c8b308ff7e4e4fa99ab707a8e4710053fe6162113b933517e7f6ed15a3fa3858",
+      "end": 1627776000,
+      "job_id": "d5-r1-j2",
+      "kernel_version": 1,
+      "slot_id": "r1-b7",
+      "snapshot_manifest_sha256": "b1c8f9a9fa684fe9b87b2103e2b6694574541448c774c6ef7fa3b715a7a3712d",
+      "status": "CONSUMED_VERIFIED"
+    },
+    {
+      "boundary": 1627776000,
+      "cache_manifest_sha256": "0b1882b273b41c765e09448630b94130992806a6dd62ed89ccfc393a118df7d2",
+      "end": 1630454400,
+      "job_id": "d5-r1-j2",
+      "kernel_version": 1,
+      "slot_id": "r1-b8",
+      "snapshot_manifest_sha256": "ce19d0611e3af464b1cb646e2750ae38b606cee5964c72580c4f5e0c28ab2267",
+      "status": "CONSUMED_VERIFIED"
+    },
+    {
+      "boundary": 1630454400,
+      "cache_manifest_sha256": "d3cfff18e1038b7b108802066a1f7497b70805f2b0619d815fd6a51bcce6fb32",
+      "end": 1633046400,
+      "job_id": "d5-r1-j2",
+      "kernel_version": 1,
+      "slot_id": "r1-b9",
+      "snapshot_manifest_sha256": "659ca1d334833c58c66eac70b66a541baeddc1264ea7015dec88f5897f1d8599",
+      "status": "CONSUMED_VERIFIED"
+    },
+    {
+      "boundary": 1633046400,
+      "cache_manifest_sha256": "0312e31c0a4ee33bbf5618762f91c1bd1b3f83ba110e3d66ef2801b9ec013c66",
+      "end": 1635724800,
+      "job_id": "d5-r1-j2",
+      "kernel_version": 1,
+      "slot_id": "r1-b10",
+      "snapshot_manifest_sha256": "144673340fe1a7206e8dca33f80ebd091f403df4ab0a09bd089887032f7e71e8",
+      "status": "CONSUMED_VERIFIED"
+    },
+    {
+      "boundary": 1635724800,
+      "cache_manifest_sha256": "a427b259b356783a30aed6fdde96c23924b4e6da82695b07fd14254e022c515f",
+      "end": 1638316800,
+      "job_id": "d5-r1-j2",
+      "kernel_version": 1,
+      "slot_id": "r1-b11",
+      "snapshot_manifest_sha256": "2eae491f8eb17596371ef26a0e98367bf5d6a8d4b8ed52258d2b02ee6815806c",
+      "status": "CONSUMED_VERIFIED"
+    },
+    {
+      "boundary": 1638316800,
+      "cache_manifest_sha256": "81e7fc945b951f72da5fd07a943545535bc307bb4810c10c440c333248735b9e",
+      "end": 1640995200,
+      "job_id": "d5-r1-j2",
+      "kernel_version": 1,
+      "slot_id": "r1-b12",
+      "snapshot_manifest_sha256": "bd1deaf84bb27f0d1e01af046d9523fdba37f110623ef316bbe6a3fa61a47e8b",
+      "status": "CONSUMED_VERIFIED"
+    },
+    {
+      "boundary": 1609459200,
+      "cache_manifest_sha256": "868d2df8895ce3c970142ccb541978a24b6b971cc57958afb7ec248befb6d79e",
+      "end": 1612137600,
+      "job_id": "d5-r2-j1",
+      "kernel_version": 1,
+      "slot_id": "r2-b1",
+      "snapshot_manifest_sha256": "9efdde055cd3d1889f64c949e082238db0c7f2b3b57c9ce2661a353614dcd411",
+      "status": "CONSUMED_VERIFIED"
+    },
+    {
+      "boundary": 1612137600,
+      "cache_manifest_sha256": "c489adbb2d88920f7fd429a378ce6112850518b3774ebf17370ff1fbcca8de0a",
+      "end": 1614556800,
+      "job_id": "d5-r2-j1",
+      "kernel_version": 1,
+      "slot_id": "r2-b2",
+      "snapshot_manifest_sha256": "3ff459df813936563840547925cd873579d657e8d5d77727fc96f2128d9af217",
+      "status": "CONSUMED_VERIFIED"
+    },
+    {
+      "boundary": 1614556800,
+      "cache_manifest_sha256": "b03ba0b7a19fa1a2fd8949a92ec7fc296cbd1e2e3c4f58f22ad60caa1136b61b",
+      "end": 1617235200,
+      "job_id": "d5-r2-j1",
+      "kernel_version": 1,
+      "slot_id": "r2-b3",
+      "snapshot_manifest_sha256": "781156fd6b39522d5f7141d629baba4a7ce4462d0c3146dd2679de2ee458ed18",
+      "status": "CONSUMED_VERIFIED"
+    },
+    {
+      "boundary": 1617235200,
+      "cache_manifest_sha256": "4fb6339ccba9e2229b4b843482beccf5bea4a940e4ea73e580f82016961a3111",
+      "end": 1619827200,
+      "job_id": "d5-r2-j1",
+      "kernel_version": 1,
+      "slot_id": "r2-b4",
+      "snapshot_manifest_sha256": "c1c7a719ec5c1c80d14fda49c769293f774b3e31f4b89c5f29b94e4e5031ad31",
+      "status": "CONSUMED_VERIFIED"
+    },
+    {
+      "boundary": 1619827200,
+      "cache_manifest_sha256": "2f6edfc3425413af6fd0b1c1b04a3968a870856cb20d5d96afcf7e13aaf54b55",
+      "end": 1622505600,
+      "job_id": "d5-r2-j1",
+      "kernel_version": 1,
+      "slot_id": "r2-b5",
+      "snapshot_manifest_sha256": "604319fa2e90a0f82979dab224b3b0338fb0513fb2b2d86fccba705511e0d302",
+      "status": "CONSUMED_VERIFIED"
+    },
+    {
+      "boundary": 1622505600,
+      "cache_manifest_sha256": "712615e4f0969b2c6855cc9565fbdddd387f4be90ca06c095d4ff3371ee86534",
+      "end": 1625097600,
+      "job_id": "d5-r2-j1",
+      "kernel_version": 1,
+      "slot_id": "r2-b6",
+      "snapshot_manifest_sha256": "f8ea5f57fb10a16c02a3e7149a2423bf867676cd1d248e08501f716e0bd960ac",
+      "status": "CONSUMED_VERIFIED"
+    },
+    {
+      "boundary": 1625097600,
+      "cache_manifest_sha256": "f46cef00892c71e0be26b787d8dc98774bc32c868bb39ee204ba597b187019e4",
+      "end": 1627776000,
+      "job_id": "d5-r2-j2",
+      "kernel_version": 1,
+      "slot_id": "r2-b7",
+      "snapshot_manifest_sha256": "ea30692b8a32de356803bf83d191093e58584e9260cfaac93c740b0b0d5630c2",
+      "status": "CONSUMED_VERIFIED"
+    },
+    {
+      "boundary": 1627776000,
+      "cache_manifest_sha256": "67b1f2b6a8f239a36998fd4915a04df2f69e95fcfd183d1a924ef56d60390d69",
+      "end": 1630454400,
+      "job_id": "d5-r2-j2",
+      "kernel_version": 1,
+      "slot_id": "r2-b8",
+      "snapshot_manifest_sha256": "bb5a48ac9821d937b40e6237ead34c59e999fab26be7099f80a0c9ea2a8ec1e1",
+      "status": "CONSUMED_VERIFIED"
+    },
+    {
+      "boundary": 1630454400,
+      "cache_manifest_sha256": "fe124b6a7f19e8543c9b37a547f71308683464a7a5e2aa8e6108bad1727360cf",
+      "end": 1633046400,
+      "job_id": "d5-r2-j2",
+      "kernel_version": 1,
+      "slot_id": "r2-b9",
+      "snapshot_manifest_sha256": "a6ee65407ba2f8b37f9ca8bf06dc6409a2136619b3b15e2236b67a3c3a4a59c2",
+      "status": "CONSUMED_VERIFIED"
+    },
+    {
+      "boundary": 1633046400,
+      "cache_manifest_sha256": "749984c4d378f34b1c5e4546d00abf5b802610ab86e4f227a25573b584c334e5",
+      "end": 1635724800,
+      "job_id": "d5-r2-j2",
+      "kernel_version": 1,
+      "slot_id": "r2-b10",
+      "snapshot_manifest_sha256": "74864f48a444fc6e8265f90f90d02d2902d9bfb3438662bae5bc7db4891a40d7",
+      "status": "CONSUMED_VERIFIED"
+    },
+    {
+      "boundary": 1635724800,
+      "cache_manifest_sha256": "a1970fbb6f795d265915e80bb9467c9471dbc6699b688167fd3ad2aabff30bd2",
+      "end": 1638316800,
+      "job_id": "d5-r2-j2",
+      "kernel_version": 1,
+      "slot_id": "r2-b11",
+      "snapshot_manifest_sha256": "8db6a5b148db8f65196e674e4f8418438c58455f49fdf58f4fe700abf076a42b",
+      "status": "CONSUMED_VERIFIED"
+    },
+    {
+      "boundary": 1638316800,
+      "cache_manifest_sha256": "dcb345025c918f75858bbd877a678fa4458e415d95856fd248f773c14dcb506b",
+      "end": 1640995200,
+      "job_id": "d5-r2-j2",
+      "kernel_version": 1,
+      "slot_id": "r2-b12",
+      "snapshot_manifest_sha256": "71bbf04fc8a96c11570b08534993305a90b41f4170ae07acd19e54fb06b44ca9",
+      "status": "CONSUMED_VERIFIED"
+    },
+    {
+      "boundary": 1640995200,
+      "cache_manifest_sha256": "35922f4d41f75153b906c95886cf3e41e8cdcd102fe19cf597d00b2e5281254f",
+      "end": 1643673600,
+      "job_id": "d5-r1-j3",
+      "kernel_version": 2,
+      "slot_id": "r1-b13",
+      "snapshot_manifest_sha256": "c3e77283b04a9b285ef3f8dfc761da862a87a014c7c3d4be91039d361dd42fe6",
+      "status": "CONSUMED_VERIFIED_SCHEDULED"
+    },
+    {
+      "boundary": 1643673600,
+      "cache_manifest_sha256": "9efac575d400ddf440e7f69d52da050a2ef5fd4992c9e3968dcfc21c25d4d8bb",
+      "end": 1646092800,
+      "job_id": "d5-r1-j3",
+      "kernel_version": 2,
+      "slot_id": "r1-b14",
+      "snapshot_manifest_sha256": "ad31d880a378c240608cecade57f4d37be38752a6591561820fb0e6e5468220f",
+      "status": "CONSUMED_VERIFIED_SCHEDULED"
+    },
+    {
+      "boundary": 1646092800,
+      "cache_manifest_sha256": "0bc2a9b39451f074b3d9c96512200532568fe4d55fe522f11bfb142d830b85c7",
+      "end": 1648771200,
+      "job_id": "d5-r1-j3",
+      "kernel_version": 2,
+      "slot_id": "r1-b15",
+      "snapshot_manifest_sha256": "6f4f98b4c6a43eec292292f2a0129664da637eed1a22f0e86900824c2681b3cf",
+      "status": "CONSUMED_VERIFIED_SCHEDULED"
+    },
+    {
+      "boundary": 1648771200,
+      "cache_manifest_sha256": "330832f63b8f3c532c7de4def12343a5daca7113894e6022fc8fb6d4189f7311",
+      "end": 1651363200,
+      "job_id": "d5-r1-j3",
+      "kernel_version": 2,
+      "slot_id": "r1-b16",
+      "snapshot_manifest_sha256": "4cf97d22b1ad00a8dff0afaec48c8593636790e70b23866af9eb9dbc27f80e3b",
+      "status": "CONSUMED_VERIFIED_SCHEDULED"
+    },
+    {
+      "boundary": 1651363200,
+      "cache_manifest_sha256": "b72e54d9091edc1b72ee822965f74cbe3fbb3d466a89b3ee689ef06a0c5fd124",
+      "end": 1654041600,
+      "job_id": "d5-r1-j3",
+      "kernel_version": 2,
+      "slot_id": "r1-b17",
+      "snapshot_manifest_sha256": "cd2094433ae445fc01ad40f5a44001c733f58166cadf2fb5ff7aa3d187c5190b",
+      "status": "CONSUMED_VERIFIED_SCHEDULED"
+    },
+    {
+      "boundary": 1654041600,
+      "cache_manifest_sha256": "41031a8f2eaf531eb5b3943a4d765a9613999d02fddca858bd20abf8210bcc5c",
+      "end": 1656633600,
+      "job_id": "d5-r1-j3",
+      "kernel_version": 2,
+      "slot_id": "r1-b18",
+      "snapshot_manifest_sha256": "6ffe09617432ac00af599b9ff3ac239659cee3594ffe116cd806d9409e4e49a2",
+      "status": "CONSUMED_VERIFIED_SCHEDULED"
+    },
+    {
+      "boundary": 1609459200,
+      "cache_manifest_sha256": "dd988539422622c3b219d57462da68708c01197786c538fdd371b3dd87996da6",
+      "end": 1612137600,
+      "job_id": "d5-r3-j1",
+      "kernel_version": 1,
+      "slot_id": "r3-b1",
+      "snapshot_manifest_sha256": "895ff62ca4e0fc03b368acaea09a062d0b2c9714bfa559fe72be657811b04dbf",
+      "status": "CONSUMED_VERIFIED_SCHEDULED"
+    },
+    {
+      "boundary": 1612137600,
+      "cache_manifest_sha256": "f7fb0344f04b2e3fc197ae3ff5c06300fe916eecd1984caa8ee8ae6d57f27b93",
+      "end": 1614556800,
+      "job_id": "d5-r3-j1",
+      "kernel_version": 1,
+      "slot_id": "r3-b2",
+      "snapshot_manifest_sha256": "a7515d86d690211d20e8fb5b78b975234a29db6bf2276d57538733f9ec3d1074",
+      "status": "CONSUMED_VERIFIED_SCHEDULED"
+    },
+    {
+      "boundary": 1614556800,
+      "cache_manifest_sha256": "e8bf28c98793c7077ed4bbeb92530ae39eb091e05b3f7faea6c8b070fbc5130b",
+      "end": 1617235200,
+      "job_id": "d5-r3-j1",
+      "kernel_version": 1,
+      "slot_id": "r3-b3",
+      "snapshot_manifest_sha256": "565b0aef7651205629ca004cfd7d972f59e2a8d75f75d87359a8741738709130",
+      "status": "CONSUMED_VERIFIED_SCHEDULED"
+    },
+    {
+      "boundary": 1617235200,
+      "cache_manifest_sha256": "71ff1d03f4a3f67ab05788ec4e30c6675a7fa17d83ecaf5c7b3e564cc65d034f",
+      "end": 1619827200,
+      "job_id": "d5-r3-j1",
+      "kernel_version": 1,
+      "slot_id": "r3-b4",
+      "snapshot_manifest_sha256": "ef2a698bf987aadb48f650c08da23a268d26cd3368812ae52ff99bb8e9f9caac",
+      "status": "CONSUMED_VERIFIED_SCHEDULED"
+    },
+    {
+      "boundary": 1619827200,
+      "cache_manifest_sha256": "e492fc66d4052b43171e554a3c12503e4180ebde07bbe76c3a4057bea17043b4",
+      "end": 1622505600,
+      "job_id": "d5-r3-j1",
+      "kernel_version": 1,
+      "slot_id": "r3-b5",
+      "snapshot_manifest_sha256": "b2f3217c5a0b60e04701aa3c7c7b076af4425ea484410d1ce260f6bdd0af4134",
+      "status": "CONSUMED_VERIFIED_SCHEDULED"
+    },
+    {
+      "boundary": 1622505600,
+      "cache_manifest_sha256": "2b9777cadb61f7ae914076f9b02623c2dda1fd9d0c674fc3d1c9720a1aa19304",
+      "end": 1625097600,
+      "job_id": "d5-r3-j1",
+      "kernel_version": 1,
+      "slot_id": "r3-b6",
+      "snapshot_manifest_sha256": "5ee333bc908aab673cb585482138f513d028a871d2a49cf88517edf90017ec67",
+      "status": "CONSUMED_VERIFIED_SCHEDULED"
+    },
+    {
+      "slot_id": "r1-b19",
+      "status": "CONSUMED_VERIFIED",
+      "job_id": "d5-r1-j4",
+      "kernel_version": 2,
+      "boundary": 1656633600,
+      "end": 1659312000,
+      "cache_manifest_sha256": "e9ece46774d59698dd4130ba64f657bffac0498ab65fb2a52bed61e72fd0f205",
+      "snapshot_manifest_sha256": "a1284ae275520964d4a81ef4d64b616f883b1a734028cdf13c3ad48ba017b37a"
+    },
+    {
+      "slot_id": "r1-b20",
+      "status": "CONSUMED_VERIFIED",
+      "job_id": "d5-r1-j4",
+      "kernel_version": 2,
+      "boundary": 1659312000,
+      "end": 1661990400,
+      "cache_manifest_sha256": "22dd6dc361d04238b223969ff84dbb7b06517fd3b915617276a7e2501658067e",
+      "snapshot_manifest_sha256": "43d5f2e44c640e2c0d2e845d29941fb5cc4fddc39d0f1eeeaa3e9e8eeac6ac17"
+    },
+    {
+      "slot_id": "r1-b21",
+      "status": "CONSUMED_VERIFIED",
+      "job_id": "d5-r1-j4",
+      "kernel_version": 2,
+      "boundary": 1661990400,
+      "end": 1664582400,
+      "cache_manifest_sha256": "415116178e883af187e8500a011dcb85f145f0b667a0264cfa4ba45f388b5fa3",
+      "snapshot_manifest_sha256": "cbde882594120e3429d030a4ebc4071ec308d329e2223ffa05a2905b3443070c"
+    },
+    {
+      "slot_id": "r1-b22",
+      "status": "CONSUMED_VERIFIED",
+      "job_id": "d5-r1-j4",
+      "kernel_version": 2,
+      "boundary": 1664582400,
+      "end": 1667260800,
+      "cache_manifest_sha256": "ce2ec01e9e188db919ae126728484d89f48f58a880758e233e54ca4c46a41705",
+      "snapshot_manifest_sha256": "c81008d5cd446e0da82b676590eea35cab6597c716932c5584b5c226a175b11e"
+    },
+    {
+      "slot_id": "r1-b23",
+      "status": "CONSUMED_VERIFIED",
+      "job_id": "d5-r1-j4",
+      "kernel_version": 2,
+      "boundary": 1667260800,
+      "end": 1669852800,
+      "cache_manifest_sha256": "c30feb997b99b2ea106d61c96ac944da2897d3ebaa456c9edd3ab014fba91741",
+      "snapshot_manifest_sha256": "bb8615437db4348284e886f90245f052ca9bdf11083835d6987ca1e14ee673c9"
+    },
+    {
+      "slot_id": "r1-b24",
+      "status": "CONSUMED_VERIFIED",
+      "job_id": "d5-r1-j4",
+      "kernel_version": 2,
+      "boundary": 1669852800,
+      "end": 1672531200,
+      "cache_manifest_sha256": "e3f9912d85cced014208f87733636b45f6ed6e960af0ec483d8dc447ad6d6795",
+      "snapshot_manifest_sha256": "30a5021222185114a4dac3597a796b48809f4f548f8f54280b3b7aaa4aa63e5f"
+    },
+    {
+      "slot_id": "r2-b13",
+      "status": "CONSUMED_VERIFIED",
+      "job_id": "d5-r2-j3",
+      "kernel_version": 2,
+      "boundary": 1640995200,
+      "end": 1643673600,
+      "cache_manifest_sha256": "9e70afd388fded2ede8180ac4d4ead7f74a7431ede0b3307dbe776dd40936938",
+      "snapshot_manifest_sha256": "fe67e0549002e2635620da936776b577bf41f8ffe791c4335e0a6837413abc1d"
+    },
+    {
+      "slot_id": "r2-b14",
+      "status": "CONSUMED_VERIFIED",
+      "job_id": "d5-r2-j3",
+      "kernel_version": 2,
+      "boundary": 1643673600,
+      "end": 1646092800,
+      "cache_manifest_sha256": "a67f9c9e0c6cd6a389e4fc0d24970f6d7cf62ed52c865ac150f2f43d05a44a27",
+      "snapshot_manifest_sha256": "adec0f9c8db11ed75871ad8538a087244c8b2babd583514a77b15bfb4b04da0f"
+    },
+    {
+      "slot_id": "r2-b15",
+      "status": "CONSUMED_VERIFIED",
+      "job_id": "d5-r2-j3",
+      "kernel_version": 2,
+      "boundary": 1646092800,
+      "end": 1648771200,
+      "cache_manifest_sha256": "e53b245fe8da705ed6b33d56f329181baab7dc2b70c51ce25ddda74ea773af40",
+      "snapshot_manifest_sha256": "d3e92a60d6a8ad176ff8e9dc0d9747c5a55f81f3c4ca7214391231b12a736acd"
+    },
+    {
+      "slot_id": "r2-b16",
+      "status": "CONSUMED_VERIFIED",
+      "job_id": "d5-r2-j3",
+      "kernel_version": 2,
+      "boundary": 1648771200,
+      "end": 1651363200,
+      "cache_manifest_sha256": "26693a0d8e07e968581d5abb3b27cfa2badafa6ac824f30780ce444adbc1afb4",
+      "snapshot_manifest_sha256": "a7e52cd7941f1d50ade1894850f10b48ceb8df877f940abe28f3a397d8415eb4"
+    },
+    {
+      "slot_id": "r2-b17",
+      "status": "CONSUMED_VERIFIED",
+      "job_id": "d5-r2-j3",
+      "kernel_version": 2,
+      "boundary": 1651363200,
+      "end": 1654041600,
+      "cache_manifest_sha256": "6ba7960d90ddbffe656236b6eb5d6664673030ea8ec53e1a2f69c7655ef99969",
+      "snapshot_manifest_sha256": "a28d5c332e7fba9fe3e15ee6f9675059a6fab70e4ae2c298f66d139f80592ac3"
+    },
+    {
+      "slot_id": "r2-b18",
+      "status": "CONSUMED_VERIFIED",
+      "job_id": "d5-r2-j3",
+      "kernel_version": 2,
+      "boundary": 1654041600,
+      "end": 1656633600,
+      "cache_manifest_sha256": "be1c030c85eb945f28c247024ad0f9360e04afaeb9d7b12686222383a26a61d9",
+      "snapshot_manifest_sha256": "8e3cdd97460f1d5e5a15a05c053e6c13ed28fa444e1679253b8dbc4f37695ad3"
+    }
+  ],
+  "forward_accounting_policy": "scheduled_slots_and_extra_or_uncertain_attempts_separate",
+  "forward_attempt_hard_cap": null,
+  "job1_receipt_sha256": "56529009285e6b43f2a663b8e48da629cf2f363c295b36f49515c4d680c98f68",
+  "job3_verification_sha256": "358379169768d123d842bfd066ecafd8514720ca2d621d644b007ea1f1ad7b9c",
+  "job6_verification_sha256": "268db829c72cb9a0347ac676b3f6fb92fa4b2c8e51f2f49a705769bb1b8f5b1d",
+  "job9_verification_sha256": "d0c7ea056ad8d6587139bd53ca26f0514ea20136908bc4ec30d0c5672b85e6f8",
+  "official_consumed_forwards": 49,
+  "official_consumed_forwards_qualification": "49 accepted scheduled results; Job 10 v3 has six output-verified scheduled forwards pending direct remote input-version check. Canceled Job 3 v1, Job 4 v1, Job 7 prior-kernel v1-v6/fresh-kernel v1 and Job 10 v1-v2 have separately uncertain physical attempts 0-6 per version.",
+  "official_count_is_verified_lower_bound": false,
+  "optimizer_updates": 0,
+  "owner_forward_amendment_utc_date": "2026-11-28",
+  "phase_e_reserved_forwards": 27,
+  "planned_new_forwards": 0,
+  "prior_ledger_sha256": "f0da9902b56d6e296fff26ab2219428d9ba942dd6b66c5bc1f0712100ae4b011",
+  "recorded_utc": "2026-11-28T14:29:44.432494+00:00",
+  "remaining_d5_forward_allocation": 24,
+  "remaining_d5_forward_allocation_is_upper_bound": false,
+  "scheduled_d5_new_forwards_consumed": 47,
+  "scheduled_decomposition": {
+    "development_s1": 72,
+    "holdout_s1": 27,
+    "p0": 1
+  },
+  "scheduled_full_graph_forwards": 100,
+  "schema": "goal04_d5_wave_forward_ledger_v1",
+  "source_bundle_sha256": "1c5c1b4b862a3ed64c157cb24b567377a414b1f6bb2d02138ffe3f5f3d2882b0",
+  "status": "JOB4_JOB7_COMPLETE_JOB10_OUTPUT_VERIFIED_INPUT_VERSION_PENDING",
+  "submissions": {
+    "d5-r1-j2": {
+      "kernel_version": 1,
+      "receipt_sha256": "5302a5f1b89490251e3c5950dde57f6890626cd72ff98d7014e435a5901ed7fc",
+      "status_observed": "COMPLETE"
+    },
+    "d5-r1-j3": {
+      "account": "khoakp",
+      "kernel_version": 2,
+      "receipt_sha256": "1b57fd80b6fb1f4869ed03186f904a03c0cf844aa5a979afab936e5b495872b8",
+      "status_observed": "COMPLETE",
+      "verification_sha256": "358379169768d123d842bfd066ecafd8514720ca2d621d644b007ea1f1ad7b9c"
+    },
+    "d5-r2-j1": {
+      "kernel_version": 1,
+      "receipt_sha256": "ba1274a14b308ebb7a33227e474ffd60fa47f1ce602a74535d21f5fffc6aefb9",
+      "status_observed": "COMPLETE"
+    },
+    "d5-r2-j2": {
+      "kernel_version": 1,
+      "receipt_sha256": "1491bc210d284ff6668672a4f550c85c1f2603e73460f827c7134c2022a3fa62",
+      "status_observed": "COMPLETE"
+    },
+    "d5-r3-j1": {
+      "account": "oanhlu",
+      "kernel_version": 1,
+      "receipt_sha256": "641ed6cd69b177cfaf33751332ce181b47886a5b7e9a79efafa20cdd422fadbc",
+      "status_observed": "COMPLETE",
+      "verification_sha256": "d0c7ea056ad8d6587139bd53ca26f0514ea20136908bc4ec30d0c5672b85e6f8"
+    },
+    "d5-r1-j4": {
+      "account": "khoakp",
+      "kernel_version": 2,
+      "status_observed": "COMPLETE",
+      "receipt_sha256": "55edd5aefa31a2295c52f411371d1a36824f93880fc2027c2c37e141766b5d62",
+      "verification_sha256": "858ba8c3a9716c96d93e0cfaa68c25f65b7c4b71a89f3b57678e396c77528a9d"
+    },
+    "d5-r2-j3": {
+      "account": "khoakp",
+      "kernel_version": 2,
+      "status_observed": "COMPLETE",
+      "receipt_sha256": "f89c3d59e9da6aee5ed51faab68aeeda910b848c03fed26f9b05494e8ad79f3b",
+      "verification_sha256": "5e1d31764c86b66fa92d2dcd3f62ffc33ca30d820e4cfd2843c21603aee66213"
+    },
+    "d5-r3-j2": {
+      "account": "oanhlu",
+      "kernel_version": 3,
+      "status_observed": "COMPLETE",
+      "result_status": "OUTPUT_VERIFIED_REMOTE_INPUT_VERSION_PENDING",
+      "receipt_sha256": "b84cdb3743eb55b2b693e858b1c07a7cb93d80b8b57819af09fe2de91153cfea",
+      "verification_sha256": "3736526abe5fd76895154c6c4cab4f420f2252f24c671c3304e6574f3a2dd5c2"
+    }
+  },
+  "superseded_unsubmitted_source_bundle_sha256": "1302dd32636328a8d2290c85011b3496f002662a704fc26e11ab4333c8c43bbc",
+  "uncertain_attempts": [
+    {
+      "accepted_experimental_result": false,
+      "forward_attempts": "UNVERIFIED_0_TO_6",
+      "job_id": "d5-r1-j3",
+      "note": "No journal; not counted as unused merely from empty output",
+      "observed_output_files": 0,
+      "status": "CANCEL_ACKNOWLEDGED",
+      "version": 1
+    },
+    {
+      "job_id": "d5-r2-j3",
+      "version": 1,
+      "status": "CANCEL_ACKNOWLEDGED_ARCHIVED_REMOTE_DELETED",
+      "forward_attempts": "UNVERIFIED_0_TO_6",
+      "accepted_experimental_result": false,
+      "observed_output_files": 0,
+      "note": "User saved queued version; no journal/log/output. Archived source and metadata before user-authorized remote deletion; zero physical forwards not established.",
+      "kernel_generation": "prior_kernel_deleted"
+    },
+    {
+      "job_id": "d5-r2-j3",
+      "version": 2,
+      "status": "CANCEL_ACKNOWLEDGED_ARCHIVED_REMOTE_DELETED",
+      "forward_attempts": "UNVERIFIED_0_TO_6",
+      "accepted_experimental_result": false,
+      "observed_output_files": 0,
+      "note": "User saved queued version; no journal/log/output. Archived source and metadata before user-authorized remote deletion; zero physical forwards not established.",
+      "kernel_generation": "prior_kernel_deleted"
+    },
+    {
+      "job_id": "d5-r2-j3",
+      "version": 3,
+      "status": "CANCEL_ACKNOWLEDGED_ARCHIVED_REMOTE_DELETED",
+      "forward_attempts": "UNVERIFIED_0_TO_6",
+      "accepted_experimental_result": false,
+      "observed_output_files": 0,
+      "note": "User saved queued version; no journal/log/output. Archived source and metadata before user-authorized remote deletion; zero physical forwards not established.",
+      "kernel_generation": "prior_kernel_deleted"
+    },
+    {
+      "job_id": "d5-r2-j3",
+      "version": 4,
+      "status": "CANCEL_ACKNOWLEDGED_ARCHIVED_REMOTE_DELETED",
+      "forward_attempts": "UNVERIFIED_0_TO_6",
+      "accepted_experimental_result": false,
+      "observed_output_files": 0,
+      "note": "User saved queued version; no journal/log/output. Archived source and metadata before user-authorized remote deletion; zero physical forwards not established.",
+      "kernel_generation": "prior_kernel_deleted"
+    },
+    {
+      "job_id": "d5-r2-j3",
+      "version": 5,
+      "status": "CANCEL_ACKNOWLEDGED_ARCHIVED_REMOTE_DELETED",
+      "forward_attempts": "UNVERIFIED_0_TO_6",
+      "accepted_experimental_result": false,
+      "observed_output_files": 0,
+      "note": "User saved queued version; no journal/log/output. Archived source and metadata before user-authorized remote deletion; zero physical forwards not established.",
+      "kernel_generation": "prior_kernel_deleted"
+    },
+    {
+      "job_id": "d5-r2-j3",
+      "version": 6,
+      "status": "CANCEL_ACKNOWLEDGED_ARCHIVED_REMOTE_DELETED",
+      "forward_attempts": "UNVERIFIED_0_TO_6",
+      "accepted_experimental_result": false,
+      "observed_output_files": 0,
+      "note": "User saved queued version; no journal/log/output. Archived source and metadata before user-authorized remote deletion; zero physical forwards not established.",
+      "kernel_generation": "prior_kernel_deleted"
+    },
+    {
+      "job_id": "d5-r1-j4",
+      "version": 1,
+      "status": "CANCEL_ACKNOWLEDGED_AFTER_RUNNING",
+      "forward_attempts": "UNVERIFIED_0_TO_6",
+      "accepted_experimental_result": false,
+      "observed_output_files": 0,
+      "note": "Owner confirmed manual cancellation of v1 after RUNNING was observed. No journal/log/output; physical attempts remain uncertain 0-6. Job 4 v2 is the active execution."
+    },
+    {
+      "job_id": "d5-r2-j3",
+      "version": 1,
+      "kernel_generation": "fresh_kernel_id_148066277",
+      "status": "CANCEL_ACKNOWLEDGED_AFTER_QUEUED",
+      "forward_attempts": "UNVERIFIED_0_TO_6",
+      "accepted_experimental_result": false,
+      "observed_output_files": 0,
+      "note": "Owner stopped the newly submitted v1 and saved v2; no journal/log/output. Do not infer zero physical forwards."
+    },
+    {
+      "job_id": "d5-r3-j2",
+      "account": "oanhlu",
+      "version": 1,
+      "status": "CANCEL_ACKNOWLEDGED",
+      "forward_attempts": "UNVERIFIED_0_TO_6",
+      "accepted_experimental_result": false,
+      "observed_output_files": 0,
+      "note": "Collaborator-operated canceled version; no journal/log/output. Zero physical forwards not established."
+    },
+    {
+      "job_id": "d5-r3-j2",
+      "account": "oanhlu",
+      "version": 2,
+      "status": "CANCEL_ACKNOWLEDGED",
+      "forward_attempts": "UNVERIFIED_0_TO_6",
+      "accepted_experimental_result": false,
+      "observed_output_files": 0,
+      "note": "Collaborator-operated canceled version; no journal/log/output. Zero physical forwards not established."
+    }
+  ],
+  "verification_sha256": "f17350404926482ff1d2aaa54e12b2a650ba075347e221e4664afb72cbdc0cd8",
+  "job4_verification_sha256": "858ba8c3a9716c96d93e0cfaa68c25f65b7c4b71a89f3b57678e396c77528a9d",
+  "job7_verification_sha256": "5e1d31764c86b66fa92d2dcd3f62ffc33ca30d820e4cfd2843c21603aee66213",
+  "job10_output_verification_sha256": "3736526abe5fd76895154c6c4cab4f420f2252f24c671c3304e6574f3a2dd5c2"
+}

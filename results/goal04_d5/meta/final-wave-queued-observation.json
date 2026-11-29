@@ -1,0 +1,14 @@
+{
+  "schema": "goal04_d5_final_wave_queued_observation_v1",
+  "observed_utc": "2026-11-28T15:56:37.098898+00:00",
+  "submission_sha256": "c63573bc4de869ee0248bdb1d6820b940bc393f579e75d3e1e845510f079eab2",
+  "status": {
+    "d5-r2-j4/1": "QUEUED",
+    "d5-r3-j3/1": "QUEUED"
+  },
+  "job8_log_files": 0,
+  "primary_account_quota_remaining_h_cli": "21.74",
+  "accepted_new_forwards": 0,
+  "physical_attempts": "UNKNOWN_UNTIL_DURABLE_EVIDENCE",
+  "action": "MONITOR_UNCHANGED_VERSIONS_NO_RESUBMISSION"
+}

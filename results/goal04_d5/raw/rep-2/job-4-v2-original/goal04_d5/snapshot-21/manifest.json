@@ -1,0 +1,52 @@
+{
+  "schema_version": "fixed_cohort_projection_v1",
+  "projection_version": 21,
+  "observed_before_ts": 1661990400,
+  "canonical_graph_version": null,
+  "canonical_watermark_event_id": 30918278,
+  "last_canonical_order_key": [
+    1661990318,
+    181807,
+    197711,
+    29011744
+  ],
+  "mapping_sha256": "996848022d92e20ef63b498cfedb38b97545fb006da4c00fef9ed35d40dc90f9",
+  "source_sha256": "494a1e70e67a2d750297872020b3919da9e557dd68cb631f53d2c5cb9570f73e",
+  "cohort_manifest_sha256": "10411c083ec8076bf831e4cbf5c8180518fcd557feaa43898142547ced77929e",
+  "edge_count": 5225705,
+  "counts": {
+    "cold_user": 32401,
+    "omitted_user": 88,
+    "cold_movie": 1262,
+    "omitted_movie": 5,
+    "seen": 0,
+    "inserted": 3934,
+    "rating_events": 80105,
+    "positive_events": 37690,
+    "unique_positive_pairs": 37690,
+    "within_interval_repeat_events": 0
+  },
+  "registry_sha256": "066ecae1b8903f398b029f4093d077ded109552cc9e55c9b5383513dba6fe54b",
+  "edges_sha256": "b6f992d1b5d1e17af623b774221dc9e70a9e5c17d5f94dd2b41312c2df87820a",
+  "degrees_sha256": "ed2bfc15f5e481127effae4f210a6d3f4fce45e78214b20ae8c1dd9cdcdb5ceb",
+  "snapshot_id": "projection-21-b6f992d1b5d1e17a",
+  "created_utc": "2026-11-28T16:54:01.835515+00:00",
+  "normalization": "symmetric_degree_v1",
+  "dtype": "float64",
+  "self_loops": false,
+  "shape": [
+    90253,
+    90253
+  ],
+  "nnz": 10451410,
+  "files_sha256": {
+    "nodes.parquet": "51d7cb9783f7df172d2c2b3d6f5ab357522d4f62682209d4f7186b0ae685e832",
+    "edges.parquet": "fff9de8f1439ec56d98c4954bd29f7b1d9d7f0f1a5bef199969ef7cf95f6b42d",
+    "degrees.parquet": "65063f693da6a25d8f0027442262f1b8bc69538cce26b39e11d578ea865bea2f",
+    "adjacency.parquet": "678f3f8cf59d1670635c42a3873e8c64ca6b6a6d8d7b62d343a74f4a434def57"
+  },
+  "coo_sha256": "1b0fe6256c58b129e9f0e390e50a7188fd6a3cac812fdad2f9152423d6e3145d",
+  "python_coo_sha256": "1b0fe6256c58b129e9f0e390e50a7188fd6a3cac812fdad2f9152423d6e3145d",
+  "normalization_max_abs_diff": 0.0,
+  "normalization_atol": 1e-12
+}

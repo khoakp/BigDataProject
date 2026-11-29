@@ -1,0 +1,33 @@
+{
+  "schema": "goal04_d5_job10_v1_v2_cancelled_evidence_v1",
+  "observed_utc": "2026-11-28T14:15:15.470058+00:00",
+  "account": "oanhlu",
+  "kernel": "oanhlu/moviegraph-v2-d5-r3-j2",
+  "versions": [
+    {
+      "version": 1,
+      "status": "CANCEL_ACKNOWLEDGED",
+      "log_chars": 0,
+      "output_file_count": 0,
+      "source_bundle_sha256": "6bc0decd772e44a8a775209975b5bb9c26bc7f50f2f68c6d6769c42d71242748",
+      "pulled_file_sha256": {
+        "kernel-metadata.json": "4a9ad44d6905e56269844288946f2f9bbbbadf9435dc0f9d56e61f0265ad36dd",
+        "moviegraph-v2-d5-r3-j2.py": "df09f5fb6c808268b6118d7c49f75f5a74ad82cbf6de5c10096bd44ebd92185b"
+      },
+      "forward_attempts": "UNVERIFIED_0_TO_6"
+    },
+    {
+      "version": 2,
+      "status": "CANCEL_ACKNOWLEDGED",
+      "log_chars": 0,
+      "output_file_count": 0,
+      "source_bundle_sha256": "6bc0decd772e44a8a775209975b5bb9c26bc7f50f2f68c6d6769c42d71242748",
+      "pulled_file_sha256": {
+        "kernel-metadata.json": "4a9ad44d6905e56269844288946f2f9bbbbadf9435dc0f9d56e61f0265ad36dd",
+        "moviegraph-v2-d5-r3-j2.py": "f9f1041d35077f9b011a5926556fc6363190c0ef32ab4b555cd68bdd5ee776cb"
+      },
+      "forward_attempts": "UNVERIFIED_0_TO_6"
+    }
+  ],
+  "note": "No journal/log/output; physical attempts uncertain. Collaborator operated account, read-only shared access used."
+}

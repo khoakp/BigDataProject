@@ -1,0 +1,11 @@
+{
+  "schema": "goal04_d5_job3_v1_queued_delete_outcome_v1",
+  "observed_utc": "2026-11-28T04:14:52.204113+00:00",
+  "deleted_kernel": "khoakp/moviegraph-v2-d5-r1-j3",
+  "deleted_version": 1,
+  "remote_exact_kernel_matches_after": 0,
+  "job6_status_after": "RUNNING",
+  "forward_accounting": "0 verified Job 3 attempts; queued status and empty inventory immediately before deletion; no runner artifacts",
+  "preservation_sha256": "c08bf96899baff8c034e7d09f7c20dccb0a2269ada3cc57304a59d83b7909479",
+  "delete_intent_sha256": "9d4b72821df21edb4fb7ed5a011bc219fa66e31644ef2d971472d176a4b1afdf"
+}

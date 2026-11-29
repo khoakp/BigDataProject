@@ -1,0 +1,45 @@
+{
+  "schema": "goal04_d5_job3_job7_job4_cross_rep_fairness_v1",
+  "status": "PASS",
+  "same_months_13_to_18": [
+    {
+      "month": 13,
+      "graph_edges": 5194771,
+      "mask_sha256": "6b021f662619528e14ac2b8c37aa8364b56dffd9993c8905908978e6dfe120a1",
+      "selected_sha256": "59e4abd881153990114ddfd951b2e0bb1a09c806552105737204ab2e9f015f57"
+    },
+    {
+      "month": 14,
+      "graph_edges": 5199476,
+      "mask_sha256": "33a829b23c21253774fbd5b11d0521f96e9a1698533a8722624ad0780fe54a14",
+      "selected_sha256": "95b15bbac5efdf0ee443b43f22df2ce6792628be4218f92e1462a76c25e3ec50"
+    },
+    {
+      "month": 15,
+      "graph_edges": 5204157,
+      "mask_sha256": "03ebc764119eb37118fcbdc81af1d054ebdca9712db050caef267a74c755f2fb",
+      "selected_sha256": "9257fcd7f7c7eaa66413b17a364548d0a995c5315b30d21e9e458bb987799fce"
+    },
+    {
+      "month": 16,
+      "graph_edges": 5207732,
+      "mask_sha256": "fcc8aa074da2f2a280b6c7d0354c76dd9cc72a1558138506958b0a1e94673fb9",
+      "selected_sha256": "93eeb3e09beb79eede9ff9a750ee049077a07c28ab7ca00e1dcd979d1ad8a210"
+    },
+    {
+      "month": 17,
+      "graph_edges": 5211502,
+      "mask_sha256": "496900e0ce4eff2734c94975a86047dc8c9eec0191da9bd5ff29732835e79850",
+      "selected_sha256": "797ea53818a786ae416b67f77ba53b1eaca0deba5e41040c82004634a60761ec"
+    },
+    {
+      "month": 18,
+      "graph_edges": 5215098,
+      "mask_sha256": "d5ff6a89b5308d53975a45b1e10b80534da19542891060d3ded04bb12f0696b2",
+      "selected_sha256": "fc7809afb3e856f6d17950968d316445275b7db95851fb464d271e63ad57b200"
+    }
+  ],
+  "terminal_b19_job3_equals_job7": true,
+  "terminal_b19_equals_job4_first_window": true,
+  "note": "Graph, mask and serving workload identities only; no quality-based selection."
+}

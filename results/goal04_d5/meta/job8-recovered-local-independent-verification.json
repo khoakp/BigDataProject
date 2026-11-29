@@ -1,0 +1,169 @@
+{
+  "job_id": "d5-r2-j4",
+  "journal_sha256": "3995bc5ddae4a9dfbaf216cf89ea4ab5903ffad050095ffa5881f9461ecdf0ca",
+  "kernel_version": 2,
+  "log_elapsed_lower_bound_s": 6028.864178115,
+  "new_forward_attempts": 6,
+  "optimizer_updates": 0,
+  "performance_warning_count": 0,
+  "prior_receipt_sha256": "f89c3d59e9da6aee5ed51faab68aeeda910b848c03fed26f9b05494e8ad79f3b",
+  "quality_strategy_windows": 0,
+  "quality_user_rows": 0,
+  "receipt_sha256": "387f8a4064d24f3be9419bbc48de7a27fcaa034b1d26323dff07e7b6b7317294",
+  "replay_database_sha256": "be98030f0110599a5374ffb952d7d37a0a1348bea8d5d19bccebc2bae9c973ee",
+  "resources": {
+    "gpu_free_bytes": 15010168832,
+    "gpu_min_free_fraction": 0.9599726724423376,
+    "gpu_peak_allocated_bytes": 344603136,
+    "gpu_peak_reserved_bytes": 488636416,
+    "gpu_total_bytes": 15636037632,
+    "gpu_unavailable_reason": null,
+    "gpu_utilization_percent": null,
+    "gpu_utilization_unavailable_reason": "No calibrated GPU utilization telemetry",
+    "input_verification_s": 135.68016656900002,
+    "limitation": "Sampling can miss short peaks; children exiting between samples are omitted",
+    "min_disk_free_bytes": 19005296640,
+    "min_host_available_ram_bytes": 27134926848,
+    "observed_max_interval_s": 3.98693461400012,
+    "observed_mean_interval_s": 0.02417433559566288,
+    "peak_spill_bytes": 142192648,
+    "performance_warnings": [],
+    "process_tree_peak_rss_bytes": 5380829184,
+    "runner_total_elapsed_s": 6016.0608264560005,
+    "sample_count": 248645,
+    "sampler_overhead_s": 2194.9238463449938,
+    "sampling_interval_s": 0.01,
+    "spill_unavailable_reason": "FileNotFoundError: [Errno 2] No such file or directory: '/kaggle/working/goal04_d5/spill/duckdb_temp_storage_S160K-0.tmp'"
+  },
+  "resources_sha256": "0473a492eca403f3a320bae64136bfbe8a03939cec434e113a67c036a6650363",
+  "runner_elapsed_s": 6016.0608264560005,
+  "schema": "goal04_d5_wave_job_independent_verification_v1",
+  "serving_strategy_windows": 18,
+  "source_bundle_sha256": "6f5a5826f7c3da46480f0ce9af50c524bbba2fb1ff80b149d917a8b990337e1b",
+  "status": "INDEPENDENTLY_VERIFIED_RECOVERED",
+  "terminal_replay": {
+    "canonical_graph_version": null,
+    "canonical_watermark_event_id": 31206149,
+    "cohort_manifest_sha256": "10411c083ec8076bf831e4cbf5c8180518fcd557feaa43898142547ced77929e",
+    "counts": {
+      "cold_movie": 1792,
+      "cold_user": 31692,
+      "inserted": 5163,
+      "omitted_movie": 1,
+      "omitted_user": 197,
+      "positive_events": 38845,
+      "rating_events": 81400,
+      "seen": 0,
+      "unique_positive_pairs": 38845,
+      "within_interval_repeat_events": 0
+    },
+    "degrees_sha256": "9cb081d9f9b3b2a9d27545332ce171d97942e3d2dbcdd8d638f49bc062d33fa5",
+    "edge_count": 5240273,
+    "edges_sha256": "a1a82eabb6cedbfe424a12d954da9327fcc0341ed2d1be3dcbfd758f77e355d6",
+    "last_canonical_order_key": [
+      1672531000,
+      127535,
+      8798,
+      20369014
+    ],
+    "mapping_sha256": "996848022d92e20ef63b498cfedb38b97545fb006da4c00fef9ed35d40dc90f9",
+    "observed_before_ts": 1672531200,
+    "projection_version": 25,
+    "registry_sha256": "066ecae1b8903f398b029f4093d077ded109552cc9e55c9b5383513dba6fe54b",
+    "schema_version": "fixed_cohort_projection_v1",
+    "source_sha256": "494a1e70e67a2d750297872020b3919da9e557dd68cb631f53d2c5cb9570f73e"
+  },
+  "verified_utc": "2026-11-29T02:30:19.198529+00:00",
+  "windows": [
+    {
+      "b": 1656633600,
+      "cache_manifest_sha256": "45642c56a03db0a57d0eaac067b8fee45e7cfc65381fa13107495ed38bd4d8e4",
+      "e": 1659312000,
+      "graph_edges": 5218457,
+      "month": "2022-07",
+      "serving_pool": 1494,
+      "serving_seconds": {
+        "S0": 63.668539278000026,
+        "S1": 62.36635210999998,
+        "S2": 71.8109188200001
+      },
+      "serving_selected": 1000,
+      "snapshot_manifest_sha256": "55737f80389693ee902270726580650d21a48cce7103c6081ebe8fca17f473eb"
+    },
+    {
+      "b": 1659312000,
+      "cache_manifest_sha256": "5c74e931be0c0d4f71fa1010236082794854376e437516cb9f905b0377a4c490",
+      "e": 1661990400,
+      "graph_edges": 5221771,
+      "month": "2022-08",
+      "serving_pool": 1434,
+      "serving_seconds": {
+        "S0": 62.869340531000034,
+        "S1": 62.051353604999804,
+        "S2": 72.13942294199978
+      },
+      "serving_selected": 1000,
+      "snapshot_manifest_sha256": "acff743c72567ebd445092d65427eecbcf94209cfaf3a02ec6b2899d4a2a4b58"
+    },
+    {
+      "b": 1661990400,
+      "cache_manifest_sha256": "39ee13b8cc4d5050be580836957106dd38c5f7f58038dc68173f41b64aef35e9",
+      "e": 1664582400,
+      "graph_edges": 5225705,
+      "month": "2022-09",
+      "serving_pool": 1424,
+      "serving_seconds": {
+        "S0": 63.09055190199979,
+        "S1": 62.02370930899997,
+        "S2": 72.00324788099988
+      },
+      "serving_selected": 1000,
+      "snapshot_manifest_sha256": "d3fc7402b68b15780fa9e063789a5ec6cbbb91f6a9a2f034d1dba75ff678fb72"
+    },
+    {
+      "b": 1664582400,
+      "cache_manifest_sha256": "443ce8a1bc08bc8c414c6c2401f01603f591373ca8b13fe7e093da516ae9091a",
+      "e": 1667260800,
+      "graph_edges": 5228438,
+      "month": "2022-10",
+      "serving_pool": 1390,
+      "serving_seconds": {
+        "S0": 62.95262464000007,
+        "S1": 63.708389754999644,
+        "S2": 72.5283210030002
+      },
+      "serving_selected": 1000,
+      "snapshot_manifest_sha256": "2054f42408f5faf2f86ef53e4695790901367ee0a69ec2f812f107b7dcc39002"
+    },
+    {
+      "b": 1667260800,
+      "cache_manifest_sha256": "0573251f420d60e9a2b06ab20407431a7c4e03ad8508524c8300c79aac235053",
+      "e": 1669852800,
+      "graph_edges": 5232075,
+      "month": "2022-11",
+      "serving_pool": 1383,
+      "serving_seconds": {
+        "S0": 62.69570592200034,
+        "S1": 62.76514476000011,
+        "S2": 71.54636876800032
+      },
+      "serving_selected": 1000,
+      "snapshot_manifest_sha256": "8ab5c67a26a096110adb7a2ff2a7ca57b1539fa2a3c4e16fa5b446d30cecb148"
+    },
+    {
+      "b": 1669852800,
+      "cache_manifest_sha256": "b3f26fc91fe3643a7efd74f22fd2204ddb7b83cf5606073b2e775e646a59f5bc",
+      "e": 1672531200,
+      "graph_edges": 5235110,
+      "month": "2022-12",
+      "serving_pool": 1384,
+      "serving_seconds": {
+        "S0": 62.17934978099947,
+        "S1": 62.114186662000066,
+        "S2": 73.11968865699964
+      },
+      "serving_selected": 1000,
+      "snapshot_manifest_sha256": "41195526816c0944edd8ff2fe87adc72959de4883755587e25e2c4ff27853883"
+    }
+  ]
+}

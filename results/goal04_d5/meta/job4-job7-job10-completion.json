@@ -1,0 +1,140 @@
+{
+  "schema": "goal04_d5_job4_job7_job10_completion_v1",
+  "status": "PHASE_D5_JOB4_JOB7_JOB10_COMPLETE_READY_FOR_OWNER_REVIEW",
+  "verified_utc": "2026-11-28T14:47:33.535432+00:00",
+  "git_branch": "develop/v2",
+  "git_head": "f01a05285c052157af51838d252cb6cc1244b789",
+  "jobs": {
+    "d5-r1-j4": {
+      "account": "khoakp",
+      "version": 2,
+      "receipt_sha256": "55edd5aefa31a2295c52f411371d1a36824f93880fc2027c2c37e141766b5d62",
+      "verification_sha256": "b172d22cc94a266f38a27994e4b87923ccc34b13b3ef0ffc6ef8c0e6ebfea6df",
+      "source_bundle_sha256": "1c5c1b4b862a3ed64c157cb24b567377a414b1f6bb2d02138ffe3f5f3d2882b0",
+      "windows": 6,
+      "quality_strategy_windows": 18,
+      "serving_strategy_windows": 18,
+      "new_scheduled_s1_forwards": 6,
+      "optimizer_updates": 0,
+      "runner_elapsed_s": 9049.232271744,
+      "log_elapsed_lower_bound_s": 9064.538213159,
+      "runner_start_estimated_utc": "2026-11-28T10:36:07.607912+00:00",
+      "runner_end_recorded_utc": "2026-11-28T13:06:56.840184+00:00",
+      "process_tree_peak_rss_bytes": 5083463680,
+      "min_host_available_ram_bytes": 27548585984,
+      "min_disk_free_bytes": 19005300736,
+      "gpu_peak_allocated_bytes": 376227840,
+      "gpu_peak_reserved_bytes": 549453824,
+      "gpu_min_free_fraction": 0.9560831059529648,
+      "performance_warning_count": 0
+    },
+    "d5-r2-j3": {
+      "account": "khoakp",
+      "version": 2,
+      "receipt_sha256": "f89c3d59e9da6aee5ed51faab68aeeda910b848c03fed26f9b05494e8ad79f3b",
+      "verification_sha256": "93dbf7994b955c85b02800196c7ef3346e2e47629b4eb23830f142371b6ddd71",
+      "source_bundle_sha256": "1c5c1b4b862a3ed64c157cb24b567377a414b1f6bb2d02138ffe3f5f3d2882b0",
+      "windows": 6,
+      "quality_strategy_windows": 0,
+      "serving_strategy_windows": 18,
+      "new_scheduled_s1_forwards": 6,
+      "optimizer_updates": 0,
+      "runner_elapsed_s": 5960.249371725,
+      "log_elapsed_lower_bound_s": 5989.205914668,
+      "runner_start_estimated_utc": "2026-11-28T11:33:08.045752+00:00",
+      "runner_end_recorded_utc": "2026-11-28T13:12:28.295124+00:00",
+      "process_tree_peak_rss_bytes": 5236756480,
+      "min_host_available_ram_bytes": 27569938432,
+      "min_disk_free_bytes": 19005300736,
+      "gpu_peak_allocated_bytes": 343063552,
+      "gpu_peak_reserved_bytes": 488636416,
+      "gpu_min_free_fraction": 0.9599726724423376,
+      "performance_warning_count": 0
+    },
+    "d5-r3-j2": {
+      "account": "oanhlu",
+      "version": 3,
+      "receipt_sha256": "b84cdb3743eb55b2b693e858b1c07a7cb93d80b8b57819af09fe2de91153cfea",
+      "verification_sha256": "3736526abe5fd76895154c6c4cab4f420f2252f24c671c3304e6574f3a2dd5c2",
+      "source_bundle_sha256": "6bc0decd772e44a8a775209975b5bb9c26bc7f50f2f68c6d6769c42d71242748",
+      "windows": 6,
+      "quality_strategy_windows": 0,
+      "serving_strategy_windows": 18,
+      "new_scheduled_s1_forwards": 6,
+      "optimizer_updates": 0,
+      "runner_elapsed_s": 5945.977950213,
+      "log_elapsed_lower_bound_s": 5959.225574441,
+      "runner_start_estimated_utc": "2026-11-28T11:37:57.773984+00:00",
+      "runner_end_recorded_utc": "2026-11-28T13:17:03.751934+00:00",
+      "process_tree_peak_rss_bytes": 4925169664,
+      "min_host_available_ram_bytes": 27890995200,
+      "min_disk_free_bytes": 19005325312,
+      "gpu_peak_allocated_bytes": 374129152,
+      "gpu_peak_reserved_bytes": 713031680,
+      "gpu_min_free_fraction": 0.9456215133263757,
+      "performance_warning_count": 0
+    }
+  },
+  "input_gate_sha256": "49b2d5440aacbbbe6e1e104b39843731520be35d690983ece03a19ff57f4102a",
+  "quality24_completeness_sha256": "fbd8165030e07e350de5c5ba4d62e2f4b1a501320114fcd7b3a88051e5ccc3d5",
+  "cross_rep_fairness_sha256": {
+    "job3-job7-job4-fairness.json": "cd09cc104e9b2e2e93ef07e98a5f4210a5fb8e767c6cfbd2f13b21986f8b6a34",
+    "job2-job6-job10-fairness.json": "ae7e24f81c67eeb075d193456997da907bbba153c2611ebd1be4f170bca8b28e"
+  },
+  "progress": {
+    "logical_jobs_complete": 9,
+    "logical_jobs_total": 12,
+    "development_quality_months": 24,
+    "development_quality_months_total": 24,
+    "quality_strategy_window_records": 72,
+    "quality_per_user_rows": 64548,
+    "serving_repetition_boundaries": 54,
+    "serving_repetition_boundaries_total": 72,
+    "serving_strategy_window_records": 162
+  },
+  "forward_accounting": {
+    "accepted_scheduled": 55,
+    "scheduled_total": 100,
+    "remaining_d5_scheduled": 18,
+    "phase_e_scheduled_reserved": 27,
+    "optimizer_updates": 0,
+    "uncertain_cancelled_versions": 11,
+    "uncertain_attempts_note": "0-6 possible physical forwards per canceled version, recorded separately; no accepted result selected by quality.",
+    "ledger_sha256": "d1866834433eb9aadb0161d92c625a9cbf187a103e958c49905f8868aea818d6"
+  },
+  "timing": {
+    "wave_runner_sum_s": 20955.46,
+    "wave_log_lower_bound_sum_s": 21012.97,
+    "prior_cumulative_lower_bound_s": 44326.44,
+    "new_cumulative_lower_bound_s": 65339.41,
+    "all_three_runner_overlap_estimate_s": 5339.07,
+    "cancelled_attempt_cost": "UNKNOWN_SEPARATELY_RECORDED",
+    "note": "Runner intervals estimated from journal phase UTC minus runner elapsed; not platform session start/end."
+  },
+  "quota": {
+    "khoakp_remaining_s": 78251.673366,
+    "observed_utc": "2026-11-28T14:46:28.145851+00:00",
+    "oanhlu_remaining_s": null,
+    "note": "Account quotas are not pooled; missing post-completion collaborator quota is a reporting limitation."
+  },
+  "forecast": {
+    "remaining_d5_jobs": [
+      "d5-r2-j4",
+      "d5-r3-j3",
+      "d5-r3-j4"
+    ],
+    "phase_e_planning_reserve_s": 32400,
+    "low_base_high_per_serving_job_s": [
+      5500,
+      6000,
+      8000
+    ],
+    "projected_total_de_s": [
+      114239.41,
+      115739.41,
+      121739.41
+    ],
+    "not_hard_stop": true
+  },
+  "stop_gate": "No Job 8/11/12, Phase E, performance refactor, integrity simplification, commit, push or merge."
+}

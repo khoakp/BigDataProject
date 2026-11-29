@@ -1,0 +1,38 @@
+{
+  "schema": "goal04_d5_job10_input_version_gate_v1",
+  "checked_utc": "2026-11-28T14:45:06.384146+00:00",
+  "account_used": "khoakp",
+  "kernel": "oanhlu/moviegraph-v2-d5-r3-j2/3",
+  "kernel_status": "COMPLETE",
+  "output_verification": "PASS",
+  "source_bundle_sha256": "6bc0decd772e44a8a775209975b5bb9c26bc7f50f2f68c6d6769c42d71242748",
+  "approval_sha256": "52b232a712ef21da828fdf64ed1d949f533dbf8a8dd0d8ae199225ea51c1becd",
+  "job9_transfer_manifest_sha256": "e081adac8145d7714b2a1dad07e987d6cd164480731f531605cbb6020b3bf742",
+  "job9_transfer_payloads_verified": 51,
+  "private_input_datasets": {
+    "oanhlu/moviegraph-v2-d5-job9-inputs": {
+      "current_version": 1,
+      "status": "READY_PRIVATE",
+      "files": 22,
+      "all_payload_sha256_match": true,
+      "payload_bytes": 881451832,
+      "downloaded_zip_sha256": "c052460832c16c59aa05dcd0ce74f1a9032b062d78dc070ba8b87b16df0b1e21"
+    },
+    "oanhlu/moviegraph-v2-d5-job9-continuation": {
+      "current_version": 1,
+      "status": "READY_PRIVATE",
+      "files": 52,
+      "transfer_manifest_sha256": "e081adac8145d7714b2a1dad07e987d6cd164480731f531605cbb6020b3bf742",
+      "prior_receipt_sha256": "641ed6cd69b177cfaf33751332ce181b47886a5b7e9a79efafa20cdd422fadbc",
+      "payloads_verified_against_manifest": 51
+    },
+    "oanhlu/moviegraph-d5-d5-r3-j2-approval": {
+      "current_version": 1,
+      "status": "READY_PRIVATE",
+      "files": 1,
+      "approval_sha256": "52b232a712ef21da828fdf64ed1d949f533dbf8a8dd0d8ae199225ea51c1becd"
+    }
+  },
+  "status": "PASS_ALL_REMOTE_INPUT_VERSION_AND_HASH_CHECKS",
+  "note": "Project account has read-only access to all three private datasets. Kaggle status reports current version 1 for each; exact v1 C0/G0/canonical/D4 files 22/22 matched local verified payload SHA-256. Transfer manifest and predecessor receipt plus approval JSON downloaded directly at v1 and matched SHA-256. Job 10 output and source bundle independently verified."
+}

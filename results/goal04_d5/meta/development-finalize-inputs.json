@@ -1,0 +1,14 @@
+{
+    "d5-r1-j1":  "data/processed/goal04_d5_job1_continuation_v3/remote-output-v3/goal04_d5",
+    "d5-r1-j2":  "results/goal04_d5/raw/rep-1/job-2-v1/goal04_d5",
+    "d5-r1-j3":  "results/goal04_d5/raw/rep-1/job-3-v2/goal04_d5",
+    "d5-r1-j4":  "results/goal04_d5/raw/rep-1/job-4-v2/goal04_d5",
+    "d5-r2-j1":  "results/goal04_d5/raw/rep-2/job-1-v1/goal04_d5",
+    "d5-r2-j2":  "results/goal04_d5/raw/rep-2/job-2-v1/goal04_d5",
+    "d5-r2-j3":  "results/goal04_d5/raw/rep-2/job-3-v2/goal04_d5",
+    "d5-r2-j4":  "results/goal04_d5/raw/rep-2/job-4-recovery-v3/job8-recovered/goal04_d5",
+    "d5-r3-j1":  "results/goal04_d5/raw/rep-3/job-1-v1/goal04_d5",
+    "d5-r3-j2":  "results/goal04_d5/raw/rep-3/job-2-v3/goal04_d5",
+    "d5-r3-j3":  "results/goal04_d5/raw/rep-3/job-3-v2/goal04_d5",
+    "d5-r3-j4":  "results/goal04_d5/raw/rep-3/job-4-v1/goal04_d5"
+}

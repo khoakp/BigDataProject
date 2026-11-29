@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import threading
 from pathlib import Path
+from time import perf_counter
 
 import psutil
 from src.ingest.replay import slice_events, sql_path
@@ -59,8 +60,20 @@ class PreflightSampler:
         self.peak_spill_bytes = 0
         self.min_disk_free_bytes = None
         self.spill_error = None
+        self.sample_count = 0
+        self.sample_overhead_s = 0.0
+        self.observed_interval_sum_s = 0.0
+        self.observed_interval_max_s = 0.0
+        self.last_sample_start = None
 
     def sample(self):
+        start = perf_counter()
+        if self.last_sample_start is not None:
+            interval = start - self.last_sample_start
+            self.observed_interval_sum_s += interval
+            self.observed_interval_max_s = max(self.observed_interval_max_s, interval)
+        self.last_sample_start = start
+        self.sample_count += 1
         try:
             family = [self.parent, *self.parent.children(recursive=True)]
             rss = sum(process.memory_info().rss for process in family if process.is_running())
@@ -73,10 +86,17 @@ class PreflightSampler:
         if self.spill_dir is not None:
             import shutil
             try:
-                used = sum(path.stat().st_size for path in self.spill_dir.rglob('*')
-                           if path.is_file()) if self.spill_dir.is_dir() else 0
+                used = 0
+                if self.spill_dir.is_dir():
+                    for path in self.spill_dir.rglob('*'):
+                        try:
+                            if path.is_file():
+                                used += path.stat().st_size
+                        except FileNotFoundError:
+                            pass  # DuckDB may remove a spill file between is_file and stat.
                 self.peak_spill_bytes = max(self.peak_spill_bytes, used)
-                free = shutil.disk_usage(self.spill_dir.parent).free
+                base = self.spill_dir.parent
+                free = shutil.disk_usage(base if base.exists() else base.parent).free
                 self.min_disk_free_bytes = (free if self.min_disk_free_bytes is None
                                             else min(self.min_disk_free_bytes, free))
             except OSError as exc:
@@ -95,6 +115,7 @@ class PreflightSampler:
                                               else min(self.min_gpu_free_fraction, fraction))
             except Exception as exc:
                 self.gpu_error = f'{type(exc).__name__}: {exc}'
+        self.sample_overhead_s += perf_counter() - start
 
     def _run(self):
         while not self.stop.is_set():
@@ -122,6 +143,12 @@ class PreflightSampler:
                     gpu_unavailable_reason=(self.gpu_error or
                         ('CPU measurement; no CUDA device sampled' if self.device == 'cpu' else None)),
                     sampling_interval_s=self.interval,
+                    sample_count=self.sample_count,
+                    observed_mean_interval_s=(self.observed_interval_sum_s /
+                        (self.sample_count - 1) if self.sample_count > 1 else None),
+                    observed_max_interval_s=(self.observed_interval_max_s
+                        if self.sample_count > 1 else None),
+                    sampler_overhead_s=self.sample_overhead_s,
                     peak_spill_bytes=self.peak_spill_bytes if self.spill_dir else None,
                     spill_unavailable_reason=(self.spill_error if self.spill_dir else
                                               'No spill directory configured'),

@@ -1,0 +1,11 @@
+{
+  "schema": "goal04_d5_job3_v1_queued_delete_intent_v1",
+  "observed_utc": "2026-11-28T04:14:32.521702+00:00",
+  "kernel": "khoakp/moviegraph-v2-d5-r1-j3",
+  "version": 1,
+  "status_before": "QUEUED",
+  "output_files_before": [],
+  "preservation_sha256": "c08bf96899baff8c034e7d09f7c20dccb0a2269ada3cc57304a59d83b7909479",
+  "owner_instruction": "Stop queued Job 3 and restart; leave Job 6 running",
+  "deletion_scope": "Exact Job 3 kernel only"
+}

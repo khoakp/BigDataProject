@@ -1,0 +1,19 @@
+{
+  "schema": "goal04_d5_job4_v2_observation_v1",
+  "observed_utc": "2026-11-28T11:31:11.866037+00:00",
+  "kernel": "khoakp/moviegraph-v2-d5-r1-j4/2",
+  "status": "RUNNING",
+  "source_bundle_sha256": "1c5c1b4b862a3ed64c157cb24b567377a414b1f6bb2d02138ffe3f5f3d2882b0",
+  "remote_runner_sha256": "0917038bbafc917b687538e329d591c09e12a1bc17a968d90fa87478a4a5ff93",
+  "remote_metadata_sha256": "10e8f35b42c11fc0cdc5e9f1ac34730b456d4aef8c71659d6f2856ef6015191d",
+  "wrapper_diff": "one leading Kaggle cell marker only",
+  "remote_private": true,
+  "remote_gpu": true,
+  "remote_internet": false,
+  "sources_equal_as_sets": true,
+  "v1_status": "CANCEL_ACKNOWLEDGED_AFTER_RUNNING",
+  "v1_attempts": "UNVERIFIED_0_TO_6",
+  "accepted_experimental_result": false,
+  "note": "Detected independent v2 while monitoring. Do not submit another Job 4 version or interrupt healthy v2.",
+  "owner_clarification": "Owner confirmed Job 4 v1 was manually cancelled; focus on v2. Physical v1 forwards remain uncertain."
+}

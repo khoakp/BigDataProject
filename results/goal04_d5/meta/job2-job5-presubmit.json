@@ -1,0 +1,119 @@
+{
+  "schema": "goal04_d5_job2_job5_presubmit_v1",
+  "status": "POSTRUN_INDEPENDENTLY_VERIFIED",
+  "recorded_utc": "2026-11-27T17:25:46.004318+00:00",
+  "git_head": "f01a05285c052157af51838d252cb6cc1244b789",
+  "source_bundle_sha256": "5f487e6e40d3ac1ad907ef2499219ddf3d07ffbc7f07f7bec2daf0283a1a978c",
+  "execution_plan_canonical_sha256": "ac236f1c530d0ce2cf8dfd6ed446eda392cbbf7760d9b8d62e561dea70b1eee0",
+  "execution_plan_raw_sha256": "926fa7db49047cd134b04d529fe8b0f058786643be8c26dc578335dfde19b8f6",
+  "job1_receipt_sha256": "56529009285e6b43f2a663b8e48da629cf2f363c295b36f49515c4d680c98f68",
+  "job1_version": 3,
+  "staging": {
+    "d5-r1-j2": {
+      "runner_sha256": "217f1aeeaa11fb33349eb2dca6c302c98ad7b94fcc197cb126b1d1e9c2b6d171",
+      "metadata_sha256": "eff53723a9c68188ae15fc29be48090870a1a67ff57dbee4f357e9e074c76836",
+      "approval_json_sha256": "44140d6404e3b68110f05d7670f8256ae475b12a0cf5a7f6e34f7ecae31823d8",
+      "approval_dataset": "khoakp/moviegraph-d5-j2-approval",
+      "approval_dataset_version": 1,
+      "approval_private": true
+    },
+    "d5-r2-j1": {
+      "runner_sha256": "601f563fe6c6f7b93d45edd03675a77437f8a2262f3d61d923d2b6c3a1ba1e84",
+      "metadata_sha256": "16b6cd31f90d1a9b71daedef042b8038f94ab279b45de793ea319b8a2fc1c6db",
+      "approval_json_sha256": "f4a71295752db88d3aca2f4837d13f76cb688a7066959d812950a7910edd8d1a",
+      "approval_dataset": "khoakp/moviegraph-d5-j5-approval",
+      "approval_dataset_version": 1,
+      "approval_private": true
+    }
+  },
+  "slot_reservation_sha256": "1908796517447b6a858bb37185b1e9911cca1091659f89ecb30f2c5b77986e3a",
+  "verified_remote_dataset_versions": {
+    "feasibility": 2,
+    "canonical": 1,
+    "job2_approval": 1,
+    "job5_approval": 1
+  },
+  "remote_private_dataset_visibility": {
+    "feasibility": true,
+    "canonical": true,
+    "job2_approval": true,
+    "job5_approval": true
+  },
+  "remote_kernel_status": {
+    "job1": "COMPLETE",
+    "d4": "COMPLETE",
+    "c4": "COMPLETE",
+    "c3": "COMPLETE"
+  },
+  "local_cpu_tests": {
+    "d5_targeted_pass": 12,
+    "full_regression_pass": 141,
+    "isolated_project_modules": 23,
+    "isolated_job5_smoke": "PASS",
+    "actual_package_approval_gate": "PASS for both jobs against actual v4 package and 94440s Owner quota"
+  },
+  "budget": {
+    "research_total_s": 108000,
+    "historical_d4_plus_job1_lower_bound_s": 10474.860625147001,
+    "historical_queue_and_teardown_s": null,
+    "job2_candidate_limit_s": 8500,
+    "job5_candidate_limit_s": 5500,
+    "remaining_nine_d5_jobs_base_reserve_s": 50000,
+    "phase_e_reserve_s": 32400,
+    "total_if_allocations_exhausted_s": 106874.860625147,
+    "lower_bound_headroom_s": 1125.1393748529954,
+    "quota_needed_from_now_s": 17600,
+    "current_quota_s": 94440,
+    "concurrent_gpu_sessions_verified": false,
+    "quota_observed_local": "2026-11-28T00:02:00+07:00 (Owner reading: 12:02, 28/11/2026)",
+    "quota_shortfall_s": 0,
+    "projected_future_quota_shortfall_s": 1960,
+    "quota_safety_margin_s": 3600
+  },
+  "measured_basis": {
+    "job1_2021_b2_b3_b4_b6_full_month_mean_s": 1268.0833923735,
+    "job1_2021_b2_b3_b4_b6_serving_only_month_mean_s": 771.49972796125,
+    "per_job_initialization_planning_allowance_s": 300,
+    "job2_six_month_base_estimate_s": 7908.500354241,
+    "job5_six_month_base_estimate_s": 4928.9983677675,
+    "remaining_nine_base_projection_s": 50320.0
+  },
+  "limitations": [
+    "Historical charged time is a lower bound; queue and teardown unknown",
+    "Two concurrent private GPU sessions are not yet verified",
+    "Future job reserve is an estimate, not a result",
+    "Account quota cannot be queried through Kaggle API/CLI; Owner reading at 00:02 local is used",
+    "Future projected quota shortfall 1960s is separately recorded; no reset assumed"
+  ],
+  "required_next_evidence": "Owner review; no Job 3, Job 6, or Phase E submission authorized in this goal",
+  "superseded_unsubmitted_source_bundle_sha256": "1302dd32636328a8d2290c85011b3496f002662a704fc26e11ab4333c8c43bbc",
+  "submission": {
+    "d5-r1-j2": {
+      "kernel": "khoakp/moviegraph-v2-d5-r1-j2",
+      "version": 1,
+      "status_observed": "COMPLETE",
+      "observed_utc": "2026-11-27T17:27:20.616444+00:00",
+      "remote_pulled_runner_byte_equal": true,
+      "remote_pulled_input_sources_set_equal": true,
+      "remote_private": true,
+      "remote_gpu_enabled": true,
+      "remote_internet_enabled": false,
+      "receipt_sha256": "5302a5f1b89490251e3c5950dde57f6890626cd72ff98d7014e435a5901ed7fc"
+    },
+    "d5-r2-j1": {
+      "kernel": "khoakp/moviegraph-v2-d5-r2-j1",
+      "version": 1,
+      "status_observed": "COMPLETE",
+      "observed_utc": "2026-11-27T17:27:20.616444+00:00",
+      "remote_pulled_runner_byte_equal": true,
+      "remote_pulled_input_sources_set_equal": true,
+      "remote_private": true,
+      "remote_gpu_enabled": true,
+      "remote_internet_enabled": false,
+      "receipt_sha256": "ba1274a14b308ebb7a33227e474ffd60fa47f1ce602a74535d21f5fffc6aefb9"
+    }
+  },
+  "concurrent_gpu_sessions_verified": "Both kernels reported RUNNING; actual simultaneous GPU computation and resource charge to be checked in outputs",
+  "remote_pulled_metadata_note": "Kaggle sorts dataset_sources and omits machine_shape in pulled metadata; runtime asserts Tesla T4 cuda:0",
+  "postrun_verification_sha256": "f17350404926482ff1d2aaa54e12b2a650ba075347e221e4664afb72cbdc0cd8"
+}

@@ -2,7 +2,10 @@
 from __future__ import annotations
 
 from collections import defaultdict
+from datetime import datetime, timezone
 from math import isfinite
+import random
+from statistics import pstdev
 
 from src.evaluation.refresh_boundary import QualityBundle, stable_hash, validate_history
 from src.evaluation.temporal import evaluate_topk
@@ -111,6 +114,10 @@ def aggregate_split(window_rows: list[dict], *, split: str) -> dict:
                                 macro_ndcg_20=(sum(r['mean_ndcg_20'] for r in nonempty) / len(nonempty)
                                                if nonempty else None),
                                 macro_denominator_windows=len(nonempty))
+        result[strategy]['window_std_recall_20'] = (
+            pstdev(r['mean_recall_20'] for r in nonempty) if nonempty else None)
+        result[strategy]['window_std_ndcg_20'] = (
+            pstdev(r['mean_ndcg_20'] for r in nonempty) if nonempty else None)
     bundles = {tuple(sorted((r['b'], r['e'], r['bundle_sha256']) for r in by_strategy[s]))
                for s in ('S0', 'S1', 'S2')}
     if len(bundles) != 1:
@@ -152,3 +159,105 @@ def paired_comparisons(per_user_rows: list[dict]) -> dict:
              for label in ('S1-S0', 'S2-S0', 'S1-S2')}
     return dict(windows=windows, macro=macro, macro_denominator_windows=len(windows),
                 distinct_users=len({key[2] for key in grouped}), user_windows=len(grouped))
+
+
+def bootstrap_development(per_user_rows: list[dict], window_rows: list[dict],
+                          *, replicates: int = 2000, seed: int = 7) -> dict:
+    """Paired raw-user cluster bootstrap of the complete 24-window macro estimand."""
+    if type(replicates) is not int or replicates < 1 or type(seed) is not int:
+        raise ValueError('Invalid bootstrap configuration')
+    months = [(row['b'], row['e']) for row in window_rows if row['strategy'] == 'S0']
+    expected_months = []
+    for i in range(24):
+        year, month = 2021 + i // 12, i % 12 + 1
+        following = datetime(year + (month == 12), month % 12 + 1, 1,
+                             tzinfo=timezone.utc)
+        expected_months.append((int(datetime(year, month, 1,
+            tzinfo=timezone.utc).timestamp()), int(following.timestamp())))
+    if months != expected_months:
+        raise ValueError('Bootstrap requires all 24 complete development months')
+    summary = aggregate_split(window_rows, split='development')
+    if any(v['full_windows'] != 24 for v in summary['strategies'].values()):
+        raise ValueError('Incomplete development quality windows')
+    windows = {(row['b'], row['e']): row for row in window_rows if row['strategy'] == 'S0'}
+    grouped = defaultdict(dict)
+    for row in per_user_rows:
+        if (row['split'] != 'development' or not row['full_window'] or
+                (row['b'], row['e']) not in windows):
+            raise ValueError('Bootstrap row outside complete development split')
+        key = (row['b'], row['e'], row['raw_user_id'])
+        if row['strategy'] in grouped[key]:
+            raise ValueError('Duplicate strategy/user/window row')
+        grouped[key][row['strategy']] = row
+    by_month = defaultdict(dict)
+    for key, records in grouped.items():
+        b, e, user = key
+        reference = windows[b, e]
+        if (set(records) != {'S0', 'S1', 'S2'} or
+                any((r['bundle_sha256'], r['labels_sha256'], r['relevant_count']) !=
+                    (records['S0']['bundle_sha256'], records['S0']['labels_sha256'],
+                     records['S0']['relevant_count']) for r in records.values()) or
+                records['S0']['bundle_sha256'] != reference['bundle_sha256']):
+            raise ValueError('Unpaired or incompatible bootstrap rows')
+        by_month[b, e][user] = records
+    for month, reference in windows.items():
+        if len(by_month[month]) != reference['eligible_users']:
+            raise ValueError('Missing bootstrap user rows')
+    paired = paired_comparisons(per_user_rows)
+    users = sorted({key[2] for key in grouped})
+    rng = random.Random(seed)
+    metrics = ('recall_20', 'ndcg_20')
+    contrasts = (('S1-S0', 'S1', 'S0'), ('S2-S0', 'S2', 'S0'),
+                 ('S1-S2', 'S1', 'S2'))
+    values = {(label, metric): [] for label, _, _ in contrasts for metric in metrics}
+    invalid = 0
+    empty_resamples = 0
+    for _ in range(replicates):
+        multiplicity = defaultdict(int)
+        for user in rng.choices(users, k=len(users)) if users else ():
+            multiplicity[user] += 1
+        if not multiplicity:
+            empty_resamples += 1
+        monthly = defaultdict(list)
+        missing = False
+        for month in months:
+            rows = by_month[month]
+            if not rows:
+                continue  # An originally empty window is represented by null metrics.
+            weights = [(records, multiplicity[user]) for user, records in rows.items()
+                       if multiplicity[user]]
+            total = sum(weight for _, weight in weights)
+            if not total:
+                missing = True
+                break
+            for label, left, right in contrasts:
+                for metric in metrics:
+                    monthly[label, metric].append(sum(
+                        weight * (records[left][metric] - records[right][metric])
+                        for records, weight in weights) / total)
+        if missing or not monthly:
+            invalid += 1
+            continue
+        for key, rows in monthly.items():
+            values[key].append(sum(rows) / len(rows))
+    def percentile(sorted_values, q):
+        if not sorted_values:
+            return None
+        position = (len(sorted_values) - 1) * q
+        low = int(position)
+        return sorted_values[low] + (sorted_values[min(low + 1, len(sorted_values) - 1)] -
+                                     sorted_values[low]) * (position - low)
+    intervals = {label: {metric: {
+        'estimate': paired['macro'][label][metric],
+        'ci_95': [percentile(sorted(values[label, metric]), .025),
+                  percentile(sorted(values[label, metric]), .975)]}
+        for metric in metrics} for label, _, _ in contrasts}
+    return dict(seed=seed, replicates=replicates,
+                valid_replicates=replicates - invalid, invalid_replicates=invalid,
+                empty_resamples=empty_resamples,
+                original_empty_windows=sum(not by_month[m] for m in months),
+                distinct_users=len(users), user_windows=len(grouped), window_count=24,
+                intervals=intervals,
+                limitations=['Fixed C0 checkpoint and training seed',
+                             'No correction for multiple comparisons',
+                             'Low-support months may make intervals unstable'])

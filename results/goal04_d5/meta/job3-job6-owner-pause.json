@@ -1,0 +1,23 @@
+{
+  "schema": "goal04_d5_job3_job6_owner_pause_checkpoint_v1",
+  "observed_utc": "2026-11-28T04:27:32.865825+00:00",
+  "job3": {
+    "kernel": "khoakp/moviegraph-v2-d5-r1-j3",
+    "version": 2,
+    "status": "RUNNING",
+    "remote_source_sha256": "50cf128f9e7a1491680fa912dba8cb96f3588d7f9857ee0647328035bc2d4c7b",
+    "source_difference": "Only leading Jupyter code-cell comment",
+    "embedded_source_bundle_sha256": "af53cd2d9d1b7f2e3e4c68d9b453481e47b3d1b22e54c349c922749b1cb90094"
+  },
+  "job6": {
+    "kernel": "khoakp/moviegraph-v2-d5-r2-j2",
+    "version": 1,
+    "status": "RUNNING"
+  },
+  "historical_verified_forwards": 19,
+  "current_job_forward_attempts": "UNKNOWN_WHILE_RUNNING",
+  "optimizer_updates": "UNVERIFIED_WHILE_RUNNING",
+  "gpu_quota_remaining_s": 105851.003047,
+  "owner_pause_condition": "Both exact versions RUNNING; Owner will report when completed",
+  "no_further_submission": true
+}

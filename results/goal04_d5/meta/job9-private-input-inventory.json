@@ -1,0 +1,142 @@
+{
+  "file_count": 22,
+  "files": [
+    {
+      "bytes": 23107674,
+      "local": "D:\\IUH\\Nam4_K1\\BigData\\Project_CK\\BigDataProject\\results\\goal04_c4\\run_04\\goal04_c4\\candidates\\candidate_1500.pt",
+      "sha256": "2bf073f328551561bf21941ee9fa7f3d239080139922de348f86426862a25e66",
+      "target": "c0/candidate_1500.pt"
+    },
+    {
+      "bytes": 482544363,
+      "local": "D:\\IUH\\Nam4_K1\\BigData\\Project_CK\\BigDataProject\\data\\processed\\goal04_c3_kaggle_dataset\\canonical_32000204.parquet",
+      "sha256": "494a1e70e67a2d750297872020b3919da9e557dd68cb631f53d2c5cb9570f73e",
+      "target": "canonical/canonical_32000204.parquet"
+    },
+    {
+      "bytes": 318,
+      "local": "D:\\IUH\\Nam4_K1\\BigData\\Project_CK\\BigDataProject\\data\\processed\\goal04_c3_kaggle_dataset\\dataset-metadata.json",
+      "sha256": "b0376504e2d822bdbe58b00b976d6ba25475b4aa8451a014f0bb38bd55876316",
+      "target": "canonical/dataset-metadata.json"
+    },
+    {
+      "bytes": 1253,
+      "local": "D:\\IUH\\Nam4_K1\\BigData\\Project_CK\\BigDataProject\\data\\processed\\goal04_c3_kaggle_dataset\\manifest.json",
+      "sha256": "be1d5264abcc7ead16964d86238b6a9944c72ffe1a80493f1d57551c5528c4f9",
+      "target": "canonical/manifest.json"
+    },
+    {
+      "bytes": 33192906,
+      "local": "D:\\IUH\\Nam4_K1\\BigData\\Project_CK\\BigDataProject\\results\\model_cohort_v2_final\\edges_5000000\\edges.parquet",
+      "sha256": "f697aa05eabab03db6b7bc72980229eeb157a42801c42597d92672df50e857f8",
+      "target": "cohort/edges_5000000/edges.parquet"
+    },
+    {
+      "bytes": 1305,
+      "local": "D:\\IUH\\Nam4_K1\\BigData\\Project_CK\\BigDataProject\\results\\model_cohort_v2_final\\edges_5000000\\manifest.json",
+      "sha256": "10411c083ec8076bf831e4cbf5c8180518fcd557feaa43898142547ced77929e",
+      "target": "cohort/edges_5000000/manifest.json"
+    },
+    {
+      "bytes": 725792,
+      "local": "D:\\IUH\\Nam4_K1\\BigData\\Project_CK\\BigDataProject\\results\\model_cohort_v2_final\\edges_5000000\\nodes.parquet",
+      "sha256": "a2723792903893694cc708b65c85468180064a445dd949e321a24030f7dbb3d7",
+      "target": "cohort/edges_5000000/nodes.parquet"
+    },
+    {
+      "bytes": 23106366,
+      "local": "D:\\IUH\\Nam4_K1\\BigData\\Project_CK\\BigDataProject\\data\\processed\\goal04_d4_v5_review\\goal04_d4\\p0\\embeddings.pt",
+      "sha256": "f928023efb425a40f272935063358d9663c60957a65c3f9a1db5b04dda04abea",
+      "target": "d4/goal04_d4/p0/embeddings.pt"
+    },
+    {
+      "bytes": 1407,
+      "local": "D:\\IUH\\Nam4_K1\\BigData\\Project_CK\\BigDataProject\\data\\processed\\goal04_d4_v5_review\\goal04_d4\\p0\\manifest.json",
+      "sha256": "57696036dd11d1b2e9a5f1d8871967e9e787e9002b6e74377519129d870547c9",
+      "target": "d4/goal04_d4/p0/manifest.json"
+    },
+    {
+      "bytes": 10024,
+      "local": "D:\\IUH\\Nam4_K1\\BigData\\Project_CK\\BigDataProject\\data\\processed\\goal04_d4_v5_review\\goal04_d4\\report.json",
+      "sha256": "04a47dc3c8c4fe1c5aec211dec2c37a59bac0acc2c39059cfecaaa774945185d",
+      "target": "d4/goal04_d4/report.json"
+    },
+    {
+      "bytes": 23106366,
+      "local": "D:\\IUH\\Nam4_K1\\BigData\\Project_CK\\BigDataProject\\data\\processed\\goal04_d4_v5_review\\goal04_d4\\s1\\embeddings.pt",
+      "sha256": "8e80835779b28d908cebfcd0d1e30b8795d7ce58462097bce862fc1e075df93c",
+      "target": "d4/goal04_d4/s1/embeddings.pt"
+    },
+    {
+      "bytes": 1404,
+      "local": "D:\\IUH\\Nam4_K1\\BigData\\Project_CK\\BigDataProject\\data\\processed\\goal04_d4_v5_review\\goal04_d4\\s1\\manifest.json",
+      "sha256": "4e5d4dc6890126a5596fa8a9362241a7dfa30aadc887b739f3e984a759d29321",
+      "target": "d4/goal04_d4/s1/manifest.json"
+    },
+    {
+      "bytes": 109669147,
+      "local": "D:\\IUH\\Nam4_K1\\BigData\\Project_CK\\BigDataProject\\data\\processed\\goal04_d4_v5_review\\goal04_d4\\snapshot\\adjacency.parquet",
+      "sha256": "ab655ac752f50fe344b4d2667510bfdca3630ecc4b62b4c532f1fa33372e5956",
+      "target": "d4/goal04_d4/snapshot/adjacency.parquet"
+    },
+    {
+      "bytes": 498988,
+      "local": "D:\\IUH\\Nam4_K1\\BigData\\Project_CK\\BigDataProject\\data\\processed\\goal04_d4_v5_review\\goal04_d4\\snapshot\\degrees.parquet",
+      "sha256": "03b2fbeea2eb5d2e027159f7bb382351eb1ac43a9da28d9750943e2b0da3eefa",
+      "target": "d4/goal04_d4/snapshot/degrees.parquet"
+    },
+    {
+      "bytes": 38601939,
+      "local": "D:\\IUH\\Nam4_K1\\BigData\\Project_CK\\BigDataProject\\data\\processed\\goal04_d4_v5_review\\goal04_d4\\snapshot\\edges.parquet",
+      "sha256": "7f002dcca63f6d03c4a44966fd4610a2b269fe4e1a196204cc4c6fc4edf81e64",
+      "target": "d4/goal04_d4/snapshot/edges.parquet"
+    },
+    {
+      "bytes": 2013,
+      "local": "D:\\IUH\\Nam4_K1\\BigData\\Project_CK\\BigDataProject\\data\\processed\\goal04_d4_v5_review\\goal04_d4\\snapshot\\manifest.json",
+      "sha256": "7014a3ededc73820d434db96a793a75d21b8eb7fc018ff38f19eaf447a76d13d",
+      "target": "d4/goal04_d4/snapshot/manifest.json"
+    },
+    {
+      "bytes": 1184055,
+      "local": "D:\\IUH\\Nam4_K1\\BigData\\Project_CK\\BigDataProject\\data\\processed\\goal04_d4_v5_review\\goal04_d4\\snapshot\\nodes.parquet",
+      "sha256": "51d7cb9783f7df172d2c2b3d6f5ab357522d4f62682209d4f7186b0ae685e832",
+      "target": "d4/goal04_d4/snapshot/nodes.parquet"
+    },
+    {
+      "bytes": 106463580,
+      "local": "D:\\IUH\\Nam4_K1\\BigData\\Project_CK\\BigDataProject\\results\\goal04_c3\\run_03\\goal04_c3\\base_snapshot\\adjacency.parquet",
+      "sha256": "4890b39e63a687318cd2a3b3e384c8ce0c5f7d8336225fe252f1ff7bda1e2df2",
+      "target": "g0/base_snapshot/adjacency.parquet"
+    },
+    {
+      "bytes": 498819,
+      "local": "D:\\IUH\\Nam4_K1\\BigData\\Project_CK\\BigDataProject\\results\\goal04_c3\\run_03\\goal04_c3\\base_snapshot\\degrees.parquet",
+      "sha256": "9f6d673a7bddc14f410c4472b784291c596bc380ced77e0b61d4432d2026bd9e",
+      "target": "g0/base_snapshot/degrees.parquet"
+    },
+    {
+      "bytes": 37548328,
+      "local": "D:\\IUH\\Nam4_K1\\BigData\\Project_CK\\BigDataProject\\results\\goal04_c3\\run_03\\goal04_c3\\base_snapshot\\edges.parquet",
+      "sha256": "ad7edfd1f3c463745c6f9b829ecea4ddd9158b977bfb3e6dba48860759e9f13f",
+      "target": "g0/base_snapshot/edges.parquet"
+    },
+    {
+      "bytes": 1730,
+      "local": "D:\\IUH\\Nam4_K1\\BigData\\Project_CK\\BigDataProject\\results\\goal04_c3\\run_03\\goal04_c3\\base_snapshot\\manifest.json",
+      "sha256": "0feaa2c521b0adb364fa78468a86f8a39fac979d630053fe0cb8aff39910ebdb",
+      "target": "g0/base_snapshot/manifest.json"
+    },
+    {
+      "bytes": 1184055,
+      "local": "D:\\IUH\\Nam4_K1\\BigData\\Project_CK\\BigDataProject\\results\\goal04_c3\\run_03\\goal04_c3\\base_snapshot\\nodes.parquet",
+      "sha256": "51d7cb9783f7df172d2c2b3d6f5ab357522d4f62682209d4f7186b0ae685e832",
+      "target": "g0/base_snapshot/nodes.parquet"
+    }
+  ],
+  "note": "Exact private copies only; no source bytes rewritten; no credentials",
+  "recorded_utc": "2026-11-28T05:29:58.062375+00:00",
+  "schema": "goal04_d5_job9_private_input_inventory_v1",
+  "status": "LOCAL_VERIFIED_NOT_UPLOADED",
+  "total_bytes": 881451832
+}
