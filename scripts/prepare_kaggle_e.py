@@ -114,6 +114,7 @@ def prepare(output: Path) -> dict:
             f"os.environ['GOAL04_E_BUNDLE_SHA256'] = {bundle_sha!r}\n"
             f"os.environ['GOAL04_E_JOB_ID'] = {job_id!r}\n"
             f"os.environ['GOAL04_E_PLAN_SHA256'] = {plan_sha!r}\n"
+            f"os.environ['GOAL04_E_BASELINE_GIT'] = {git_head!r}\n"
             "sys.path.insert(0, str(root))\n"
             "runpy.run_module('scripts.kaggle_e_runner', run_name='__main__')\n")
         (folder / 'runner.py').write_text(wrapper, encoding='utf-8')

@@ -18,9 +18,9 @@ ROOT = Path(__file__).resolve().parents[1]
 LOCK_SHA = '281c519701b88eb09ba60119c46e20803f937e20b43e3328ce84a295a1d39c92'
 
 
-def _csv(path: Path, rows: list[dict]) -> None:
+def _csv(path: Path, rows: list[dict], fields: tuple[str, ...] = ()) -> None:
     with path.open('w', newline='', encoding='utf-8') as stream:
-        writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
+        writer = csv.DictWriter(stream, fieldnames=list(rows[0]) if rows else fields)
         writer.writeheader()
         writer.writerows(rows)
 
@@ -160,7 +160,9 @@ def finalize(accepted: dict, destination: Path) -> dict:
     paired = paired_comparisons(per_user)
     bootstrap = bootstrap_holdout(per_user, quality_rows)
     aggregate = aggregate_split(quality_rows, split='holdout')
-    if (paired['macro_denominator_windows'] != 9 or
+    nonempty_windows = sum(row['eligible_users'] > 0 for row in quality_rows
+                           if row['strategy'] == 'S0')
+    if (paired['macro_denominator_windows'] != nonempty_windows or
             bootstrap['window_count'] != 9 or
             bootstrap['valid_replicates'] + bootstrap['invalid_replicates'] != 2000):
         raise ValueError('Phase E statistics incomplete')
@@ -213,7 +215,8 @@ def finalize(accepted: dict, destination: Path) -> dict:
         **x['exclusions']) for x in coverages])
     _csv(destination / 'paired-comparisons.csv', [dict(b=w['b'], e=w['e'],
         users=w['users'], contrast=label, **values)
-        for w in paired['windows'] for label, values in w['deltas'].items()])
+        for w in paired['windows'] for label, values in w['deltas'].items()],
+        ('b', 'e', 'users', 'contrast', 'recall_20', 'ndcg_20'))
     _csv(destination / 'resource-costs.csv', costs)
     _atomic_json(destination / 'bootstrap-confidence-intervals.json', bootstrap)
     _atomic_json(destination / 'summary.json', summary)

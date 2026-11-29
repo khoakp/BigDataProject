@@ -80,7 +80,8 @@ class HoldoutTest(unittest.TestCase):
                        ROOT / 'results/goal04_d5/meta/development-lock.json'), \
                  patch('scripts.kaggle_e_runner.ACCEPTANCE',
                        ROOT / 'results/goal04_e/meta/development-acceptance.json'), \
-                 patch('scripts.kaggle_e_runner.COUNTS', counts):
+                 patch('scripts.kaggle_e_runner.COUNTS', counts), \
+                 patch.dict('os.environ', GOAL04_E_BASELINE_GIT=manifest['baseline_git']):
                 decision, _ = approval_gate(stage / 'approval',
                     bundle_sha256=bundle_sha, plan_sha256='a' * 64, job_id=job)
                 self.assertTrue(decision['holdout_access'])

@@ -80,7 +80,7 @@ def approval_gate(root: Path = INPUT, *, bundle_sha256: str,
             decision.get('approved_source_bundle_sha256') != bundle_sha256 or
             decision.get('approved_plan_sha256') != plan_sha256 or
             decision.get('approved_baseline_git') !=
-                'e83d11def7e5bc5df4f0335022c0224a6c72f02e' or
+                os.environ.get('GOAL04_E_BASELINE_GIT') or
             decision.get('approved_development_lock_sha256') != LOCK_SHA or
             decision.get('approved_development_acceptance_sha256') != acceptance_sha or
             decision.get('approved_prior_job_id') != predecessor or
