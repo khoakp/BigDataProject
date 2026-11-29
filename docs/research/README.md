@@ -8,6 +8,7 @@
 - **GOAL 04 Phase D:** [D1 architecture contracts](goal04-phase-d1.md), [D2 synthetic CPU implementation/tests](goal04-phase-d2.md), [D3 independent correctness audit](goal04-phase-d3.md) (17/17 covered under Owner decision A), [D4 official P0/S1](goal04-phase-d4.md), [D5 development](goal04-phase-d5.md). Các trạng thái “chưa chạy” trong báo cáo từng phase là lịch sử của phase đó.
 - **RQ1 và snapshot cadence:** [experiment log](experiment-log.md), [evidence matrix](evidence-matrix.md), [D12 EXP-01](d12-exp01-results.md), [S06 audit](s06-exp01-audit.md), [S07 conclusions](s07-exp01-engineering-conclusions.md), [D13 EXP-02](d13-exp02-results.md).
 - **REC-01:** [S01 locked protocol](s01-evaluation-spec.md), [S03 Kaggle workflow](s03-kaggle-workflow.md), [S04 results](s04-rec01-results.md), [S11 integration](s11-integration-scaling.md), [S12 reproducibility](../s12-reproducibility.md).
+- **GOAL 05 ứng dụng:** [MovieGraph v2 implementation và visual QA](goal05-streamlit-v2.md), [hướng dẫn dùng](../current/moviegraph-v2-user-guide.md), [kịch bản giảng viên](../current/moviegraph-v2-instructor-walkthrough.md). App đọc kết quả GOAL 04 đã khóa; demo feedback/refresh chạy trong sandbox phiên local.
 - **Frozen submission evidence:** [final report](../final-report.md), [report assets](../report-assets/README.md), [defense notes](../s13-defense-qa.md) và `docs/s12-freeze-manifest.json`.
 
 Các milestone khác ở [archive](../archive/README.md). Compatibility notes tại root `docs/` chỉ giữ những path mà frozen report hoặc report scripts đang tham chiếu.

@@ -6,7 +6,7 @@
 - **RQ2:** Đánh đổi giữa Stale Model (S0), Propagation-only (S1) và Popularity (S2) về chi phí và chất lượng. Fine-tuning/Retraining không thuộc protocol thực nghiệm đã duyệt.
 - **Engineering study:** Chu kỳ tạo normalized graph snapshot ảnh hưởng thế nào đến chi phí và độ trễ dữ liệu.
 
-Graph là cumulative historical-positive user–movie, ngưỡng `rating >= 4.0`. Project Owner đã chốt **01/01/2020 00:00 UTC** làm cutoff sau temporal profiling: toàn bộ history trước mốc này là base, phần sau là replay. MovieLens 32M là dataset chính; quy mô graph benchmark và LightGCN training được quyết định riêng. GOAL 04 đã hoàn tất nghiên cứu model freshness v2 trên fixed cohort; xem [Phase E và Owner acceptance](docs/research/goal04-phase-e.md). Streamlit v2 chưa bắt đầu.
+Graph là cumulative historical-positive user–movie, ngưỡng `rating >= 4.0`. Project Owner đã chốt **01/01/2020 00:00 UTC** làm cutoff sau temporal profiling: toàn bộ history trước mốc này là base, phần sau là replay. MovieLens 32M là dataset chính; quy mô graph benchmark và LightGCN training được quyết định riêng. GOAL 04 đã hoàn tất nghiên cứu model freshness v2 trên fixed cohort; xem [Phase E và Owner acceptance](docs/research/goal04-phase-e.md). GOAL 05 MovieGraph v2 đã được Owner nghiệm thu UX demo-first; xem [hướng dẫn dùng](docs/current/moviegraph-v2-user-guide.md) và [báo cáo kỹ thuật](docs/research/goal05-streamlit-v2.md).
 
 Luồng chính: MovieLens CSV → canonical events → Full Rebuild/Incremental Graph → normalized snapshot → LightGCN → temporal evaluation/inference → Research Dashboard.
 
@@ -17,6 +17,7 @@ Luồng chính: MovieLens CSV → canonical events → Full Rebuild/Incremental 
 - [Protocol thực nghiệm](docs/current/experiment-protocol.md)
 - [Tiến độ và bằng chứng](docs/current/progress-and-evidence.md)
 - [Khôi phục C0/G0 artifacts](docs/current/artifact-recovery.md)
+- [MovieGraph v2: chạy app và khôi phục private artifacts](docs/current/moviegraph-v2-user-guide.md)
 - [Reporting workspace v2](docs/reporting-v2/claim-evidence-map.md)
 - [Architecture Walkthrough tiếng Việt](docs/current/architecture-walkthrough-vi.md)
 - [Bảo trì tài liệu](docs/current/documentation-maintenance.md)
@@ -37,6 +38,6 @@ Từ root repo, dùng venv có sẵn. Hai toy tests dưới đây tạo dữ li�
 ..\venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
 
-For a fresh canonical prefix from `../ml-32m/ratings.csv`, run `python -m src.ingest.d02_profile --source ... --out <fresh-directory>` only after choosing a fresh output directory; it scans the full CSV. Existing graph benchmark commands are `python -m src.benchmarking.exp01 --help` and `python -m src.benchmarking.exp02 --help`; both require explicit resource planning before large runs. Fixed REC-01 training is `python -m src.models.rec01_train --help`; the local demo is `python -m streamlit run src/app/streamlit_app.py`. These are current runnable entrypoints, while a unified v2 refresh pipeline remains planned.
+For a fresh canonical prefix from `../ml-32m/ratings.csv`, run `python -m src.ingest.d02_profile --source ... --out <fresh-directory>` only after choosing a fresh output directory; it scans the full CSV. Existing graph benchmark commands are `python -m src.benchmarking.exp01 --help` and `python -m src.benchmarking.exp02 --help`; both require explicit resource planning before large runs. Fixed REC-01 training is `python -m src.models.rec01_train --help`; MovieGraph v2 runs with `python -m streamlit run src/app/streamlit_app.py`. The research dashboard works from tracked aggregates; recommendation and refresh need recovered private GOAL 04 artifacts as listed in the user guide.
 
 The sealed REC-01 artifact at `data/processed/rec01_kaggle_runs/version_3/rec01_project/REC01-Kaggle-1M` is verified by checkpoint, graph, mapping and config contracts. Historical source-code hashes remain provenance. The app shows stale model recommendations when feedback advances the graph.

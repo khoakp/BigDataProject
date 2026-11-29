@@ -3,12 +3,12 @@ import tempfile
 import unittest
 import uuid
 import os
-from unittest.mock import patch
 from pathlib import Path
 
 import duckdb
 
 from src.app.feedback import FeedbackStore
+from src.app.goal04_live import available
 from src.app.rec01_view import train_rated_ids
 from src.graph.full_builder import file_sha256
 from src.models.rec01_inference import load_rec01_inference
@@ -25,30 +25,33 @@ SOURCE = ROOT / "data/processed/canonical_events/canonical_1000000.parquet"
 MOVIES = Path(os.environ.get("MOVIELENS_MOVIES_CSV", ROOT.parent / "ml-32m/movies.csv"))
 
 
-@unittest.skipUnless(RUN.is_dir() and SOURCE.is_file() and MOVIES.is_file(),
-                     "Sealed REC-01 artifact unavailable")
 class S10FeedbackTest(unittest.TestCase):
-    @unittest.skipUnless(AppTest is not None, "Streamlit unavailable")
-    def test_streamlit_rating_batch_updates_graph_only(self):
-        with tempfile.TemporaryDirectory() as temporary:
-            with patch.dict("os.environ", {"REC01_FEEDBACK_DIR": str(Path(temporary) / "state")}):
-                app = AppTest.from_file(str(ROOT / "src/app/streamlit_app.py"),
-                                        default_timeout=30).run()
-                self.assertFalse(app.exception)
-                self.assertFalse(app.error)
-                self.assertEqual([widget.value for widget in app.metric[:4]],
-                                 ["81", "81", "300", "0"])
-                app.button[0].click().run()  # Add one rating to the pending batch.
-                self.assertFalse(app.exception)
-                self.assertEqual(len(app.button), 3)
-                app.button[1].click().run()  # Apply the pending batch.
-                self.assertFalse(app.exception)
-                self.assertFalse(app.error)
-                self.assertEqual([widget.value for widget in app.metric[:4]],
-                                 ["82", "81", "300", "1"])
-                self.assertEqual(len(app.success), 1)
-                self.assertIn("LightGCN", app.subheader[0].value)
+    @unittest.skipUnless(AppTest is not None and available()[0],
+                         "GOAL 04 private demo artifacts or Streamlit unavailable")
+    def test_streamlit_sandbox_feedback_and_reset(self):
+        app = AppTest.from_file(str(ROOT / "src/app/streamlit_app.py"),
+                                default_timeout=180).run()
+        next(item for item in app.sidebar.button if item.label == "Graph Explorer").click().run()
+        self.assertFalse(app.exception)
+        self.assertFalse(app.error)
+        self.assertEqual(app.title[0].value, "Graph Explorer")
+        sandbox = app.session_state["mg_sandbox"]
+        self.assertEqual(len(sandbox.positive), 0)
+        next(item for item in app.button if item.label == "Ghi rating").click().run()
+        self.assertFalse(app.exception)
+        self.assertEqual(len(sandbox.events), 1)
+        self.assertEqual(len(sandbox.positive), 1)
+        next(item for item in app.button if item.label == "Ghi rating").click().run()
+        self.assertFalse(app.exception)
+        self.assertEqual(len(sandbox.events), 1)
+        next(item for item in app.checkbox if item.label.startswith("Tôi muốn xóa")).set_value(True).run()
+        next(item for item in app.button if item.label == "Xóa sandbox phiên này").click().run()
+        self.assertFalse(app.exception)
+        self.assertFalse(sandbox.path.exists())
+        self.assertEqual(len(app.session_state["mg_sandbox"].events), 0)
 
+    @unittest.skipUnless(RUN.is_dir() and SOURCE.is_file() and MOVIES.is_file(),
+                         "Sealed REC-01 artifact unavailable")
     def test_batch_replay_recovery_and_stale_checkpoint(self):
         original_graph = RUN / "graph_build/graph.duckdb"
         original_hash = file_sha256(original_graph)

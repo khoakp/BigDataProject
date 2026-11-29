@@ -1,0 +1,9 @@
+# MovieGraph v2 — hướng dẫn sử dụng
+
+Từ root repository, chạy `..\venv\Scripts\python.exe -m streamlit run src/app/streamlit_app.py`. Mở URL local do Streamlit in ra. **Research Mode** bắt đầu ở Overview; **User Mode** bắt đầu ở Recommendations. Năm nút bên trái luôn truy cập được ở cả hai chế độ; user và feedback trong phiên được giữ khi đổi trang.
+
+Để xem demo, tại Overview chọn **Bắt đầu demo**. Ở Recommendations, chọn user fixed cohort và một phim thật trong danh sách. Chọn **Đánh giá phim này**, ghi rating 0,5–5,0 theo bước 0,5. Rating từ 4,0 cho cặp chưa positive sẽ thêm một cạnh; rating thấp hoặc lặp lại không thêm cạnh. Nút **Xem thay đổi / Làm mới gợi ý** đưa bạn tới workspace bốn bước: feedback, graph mới, propagation S1 và so hạng. Có thể ghi rating ngay tại workspace, không cần quay về trang khác. Sau khi có cạnh mới, chọn **Làm mới gợi ý (S1)**. Nút reset ở cuối workspace yêu cầu xác nhận và chỉ xóa sandbox của phiên này.
+
+Graph Explorer hiển thị một phần nhỏ, cố định của graph thật: user và phim mục tiêu, vài cạnh lịch sử, cạnh mới màu orchid. Công tắc trước/sau chỉ đổi phần hiển thị; tổng degree ghi riêng. Research Lab có tab RQ1/RQ2, biểu đồ và nguồn số liệu đã khóa; bảng chính xác nằm trong **Xem số liệu chi tiết**. S0, S1, S2 dùng cùng catalog 40.666 phim và observed-positive mask khi so sánh. Điểm LightGCN là dot product thô, không phải xác suất hay rating dự đoán. User mới chỉ có S2 Popularity, không có embedding cá nhân hóa giả.
+
+Overview và Research Lab đọc summary tracked. Recommendations, Graph Explorer và Model Refresh cần C0/P0/S1/snapshot D4 v5 cùng `ml-32m/movies.csv` private; app sẽ báo hiện vật thiếu. Xem [khôi phục artifact](artifact-recovery.md). Sandbox không ghi vào dữ liệu nghiên cứu hoặc checkpoint; thời gian local không phải serving latency hay benchmark Kaggle. Kết quả và giới hạn khoa học ở [Phase E](../research/goal04-phase-e.md).
