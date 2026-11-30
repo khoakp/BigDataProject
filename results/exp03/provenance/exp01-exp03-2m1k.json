@@ -1,0 +1,32 @@
+{
+  "exp03_core_config_sha256": "3c08c6b8e2f52b03dd166149bc82e8259eda896e9e03c77bfa4c875375d47163",
+  "exp03_core_harness_sha256": "a26b26b25833947f01dda152a5d7ca93d9e97d252d0d83a66cc8b75c5bb37b8b",
+  "exp03_source_sha256": "ecfe3efe2dada6cd3260a0c2ba80c54e2cf93f5ef8c2fc8eada800ee618e46b3",
+  "historical_config_sha256": "cfcd95ce17219dea48a0c95433b8794f624a01c3845d2d7749867b2dcd93dd72",
+  "historical_prefix_sha256": "b7f37b907a4170a5b8bce276a9800b5b0d35c913e3998b41bb92e8b8d14b56c2",
+  "historical_runtime_harness_sha256": "e1a63d1af28f973337c9cf78a349ccb8b068af299cbe7e6d323ed504af44d4c2",
+  "historical_runtime_source_bytes_available": false,
+  "interpretation": "Two documented executions differ; identical logical 2.01M-event prefix does not isolate code/config/cache effects.",
+  "logical_prefix_rows": 2010000,
+  "measured": [
+    {
+      "full_median_s": 0.49078880000161007,
+      "incremental_median_s": 0.43214910000097007,
+      "incremental_wins": 5,
+      "n": 5,
+      "paired_speedup_median": 1.1563320818964025,
+      "run": "EXP-01 D12"
+    },
+    {
+      "full_median_s": 1.2735766999976477,
+      "incremental_median_s": 2.126387300013448,
+      "incremental_wins": 0,
+      "n": 5,
+      "paired_speedup_median": 0.5989391960672419,
+      "run": "EXP-03 core"
+    }
+  ],
+  "new_only": 0,
+  "old_only": 0,
+  "schema": "exp01-exp03-2m1k-provenance-v1"
+}

@@ -2,3 +2,7 @@
 results/temporal_profile_v2/*.csv -text
 # Research evidence manifests record file-byte SHA-256; keep these bytes exact.
 results/goal04*/** -text whitespace=cr-at-eol
+
+# Preserve EXP-03 evidence bytes and treat generated SVG path data as binary.
+results/exp03/** -text whitespace=cr-at-eol
+results/exp03/**/*.svg -diff

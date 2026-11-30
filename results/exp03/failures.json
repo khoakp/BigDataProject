@@ -1,0 +1,10 @@
+[
+  {
+    "run": "sequential",
+    "stage": "rep1_incremental_startup",
+    "exception": "ValueError: Conflicting batch hash for existing batch_id",
+    "accepted_pairs": 0,
+    "preserved": "results/exp03/sequential/attempts and original scratch",
+    "correction": "per-run isolated fresh scratch"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "boundary_sums": {
+    "full": 72.06610080001701,
+    "incremental": 126.22116489996552
+  },
+  "method_sequence_wall_s": {
+    "full": 74.68846269999631,
+    "incremental": 126.51095750000968
+  },
+  "order": [
+    "incremental",
+    "full"
+  ]
+}

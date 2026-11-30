@@ -1,0 +1,17 @@
+{
+  "boundary_wall_s": 2.2912255999981426,
+  "connection_setup_s": 0.043223699991358444,
+  "cpu_s": 2.234375,
+  "db_growth_bytes": 0,
+  "export_bytes_written": 23120128,
+  "export_s": 1.8508402000006754,
+  "input_sha256": "52e2631d5697d63f26843effdfce24fdebd5ed7046613b290997493e6a18df75",
+  "inserted_edges": 5344,
+  "os_read_bytes": 57620915,
+  "os_write_bytes": 44035448,
+  "other_s": 0.1579805000073975,
+  "peak_rss_bytes": 283115520,
+  "positive_events": 5344,
+  "processing_s": 0.2824048999900697,
+  "status": "PASS"
+}

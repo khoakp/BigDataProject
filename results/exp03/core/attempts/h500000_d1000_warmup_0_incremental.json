@@ -1,0 +1,22 @@
+{
+  "app_bytes_read": 15981,
+  "boundary_wall_s": 1.5155809999996563,
+  "connection_setup_s": 1.1692495000024792,
+  "connection_teardown_s": 0.05219240000587888,
+  "copy_s": 0.024553700000979006,
+  "cpu_s": 1.171875,
+  "db_growth_bytes": 6553600,
+  "events_processed": 1000,
+  "export_bytes_written": 2035817,
+  "export_s": 0.21192909999808762,
+  "input_hash_s": 0.0,
+  "input_sha256": "b1b7868a25da582d3c79be78bd5a67a1b25b2eaa5a4febd372df296751edcbfc",
+  "inserted_edges": 460,
+  "os_read_bytes": 18131407,
+  "os_write_bytes": 8877008,
+  "other_s": 1.2214557999977842,
+  "peak_rss_bytes": 141340672,
+  "positive_events": 460,
+  "processing_s": 0.08219610000378452,
+  "status": "PASS"
+}

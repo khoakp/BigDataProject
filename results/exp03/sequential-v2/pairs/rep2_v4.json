@@ -1,0 +1,23 @@
+{
+  "boundary": 4,
+  "correctness": {
+    "degrees": {
+      "equal": true,
+      "mode": "byte-identical"
+    },
+    "edges": {
+      "equal": true,
+      "mode": "byte-identical"
+    },
+    "pass": true,
+    "registry": {
+      "equal": true,
+      "mode": "byte-identical"
+    }
+  },
+  "order": [
+    "incremental",
+    "full"
+  ],
+  "repetition": 2
+}

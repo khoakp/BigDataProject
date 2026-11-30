@@ -1,0 +1,33 @@
+{
+  "core": {
+    "all_equivalent": true,
+    "max_abs_phase_residual_s": 0.0,
+    "measured_pairs": 60,
+    "pairs": 72,
+    "raw_rows": 144
+  },
+  "figures": {
+    "results/exp03/core/figure-1-latency.svg": 87163,
+    "results/exp03/core/figure-2-cost-breakdown.svg": 64348,
+    "results/exp03/core/figure-3-paired-speedup.svg": 65177,
+    "results/exp03/sequential-v2/figure-4-sequential-cumulative.svg": 78406
+  },
+  "scale10m": {
+    "all_equivalent": true,
+    "max_abs_phase_residual_s": 0.0,
+    "measured_pairs": 10,
+    "pairs": 12,
+    "raw_rows": 24
+  },
+  "schema": "exp03-final-audit-v1",
+  "sequential": {
+    "all_equivalent": true,
+    "excluded_accepted_pairs": 0,
+    "excluded_attempt_reason": "scratch batch_id collision before Incremental startup",
+    "max_abs_phase_residual_s": 0.0,
+    "paired_states": 105,
+    "raw_rows": 210,
+    "repetitions": 5
+  },
+  "status": "PASS"
+}

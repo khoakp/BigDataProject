@@ -1,0 +1,9 @@
+{
+  "combined_sha256": "e52bb9b1e08f4282ce41a38b07f08ac49945d400be70557a0c0a1cb89ce9997d",
+  "delta_events": 1000,
+  "delta_sha256": "6a6eb1a6ab0a1530d58ca05659cc02ed90b397314540b4d53ef3e4ef67851e13",
+  "history_events": 5000000,
+  "history_sha256": "35fab5fee76c485d8d565d85275e144ec8c9beb5ab644312d7c68ba3efb44e6a",
+  "prebuild_db_bytes": 98054144,
+  "prebuild_wall_s": 75.26943450000545
+}

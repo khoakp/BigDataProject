@@ -1,0 +1,46 @@
+{
+  "accepted_scope": {
+    "core_measured_pairs": 60,
+    "paired_states_verified": 105,
+    "scale10m_measured_pairs": 10,
+    "sequential_batches_each": 20,
+    "sequential_repetitions": 5
+  },
+  "accepted_utc": "2026-11-30T08:26:37.547660+00:00",
+  "base_commit": "f17ef04fd01c37adf3683a35315440ef49ec0224",
+  "branch": "experiment/rq1-supplementary",
+  "decision_source": "Project Owner acceptance in current conversation",
+  "figures_sha256": {
+    "results/exp03/core/figure-1-latency.svg": "8f12e9cf020d5e07f342aa882e3974cc4f839896f1766bd5b16152599d9ede1e",
+    "results/exp03/core/figure-2-cost-breakdown.svg": "0d2876733131f667f1f04f29a888a1aa05111a6c8527564bcb9eb2e0fb2982fb",
+    "results/exp03/core/figure-3-paired-speedup.svg": "b9efb00424bf0119746346694b6af2b029f3862023e450eb9fc546c1da2383c2",
+    "results/exp03/sequential-v2/figure-4-sequential-cumulative.svg": "fa4db2bafbc0e5a16fb78cbd095a856eddb67e3f9a585d6e797079f09458da63"
+  },
+  "final_audit": {
+    "path": "results/exp03/final-audit.json",
+    "sha256": "bda2e294ebb94a9bb0773125115d87c3c7b1a115f899879d03a9347153a2640b",
+    "status": "PASS"
+  },
+  "goal": "GOAL 06-S",
+  "limitations": [
+    "single machine and uncontrolled OS cache",
+    "five paired measurements per workload; no significance claim",
+    "historical EXP-01 2M/1k and EXP-03 2M/1k conflict and remain separate",
+    "historical EXP-01 runtime source bytes unavailable",
+    "scratch-collision attempt retained with zero accepted pairs",
+    "no 20M/32M measurements"
+  ],
+  "merge_authorized": false,
+  "package": {
+    "bytes": 558084,
+    "files": 665,
+    "independent_verification": "data/processed/exp03_evidence_v1.zip.verify.json",
+    "path": "data/processed/exp03_evidence_v1.zip",
+    "sha256": "4a5b91919573ec9c28685f4faad371ee8e0f35dac9e65fc69d6a874f4bf43cd3",
+    "sidecar": "data/processed/exp03_evidence_v1.zip.sha256"
+  },
+  "preservation": "EXP-01/02/03 raw evidence, failure logs and GOAL 04/05 frozen artifacts remain unchanged",
+  "reporting_handoff": "docs/research/exp03-rq1-reporting-handoff.md",
+  "schema": "exp03-owner-acceptance-v1",
+  "status": "EXP03_COMPLETE"
+}

@@ -1,0 +1,27 @@
+{
+  "core_measured_pairs": 60,
+  "exp02_member_sha256_verified": 158,
+  "exp02_package_bytes": 13720463,
+  "exp02_package_members": 159,
+  "exp02_package_sha256": "5da8490f8acf99d62f18ef585672ca75bcd7222f5f42fa76914238593ae6712b",
+  "figures": {
+    "results\\exp03\\core\\figure-1-latency.svg": 87163,
+    "results\\exp03\\core\\figure-2-cost-breakdown.svg": 64348,
+    "results\\exp03\\core\\figure-3-paired-speedup.svg": 65177,
+    "results\\exp03\\sequential-v2\\figure-4-sequential-cumulative.svg": 78406
+  },
+  "frozen_canonical_sha256_verified": true,
+  "git_diff_check": "PASS",
+  "historical_raw_sha256_verified": [
+    "exp01_full_vs_incremental.csv",
+    "exp01_scale2m_d12.csv",
+    "exp02_normalization.csv",
+    "exp02_summary.json"
+  ],
+  "missing_exp02_evidence": [],
+  "p1_measured_pairs": 10,
+  "report_relative_links": 34,
+  "sequential_equivalence_receipts": 105,
+  "sequential_sequences": 5,
+  "status": "PASS"
+}

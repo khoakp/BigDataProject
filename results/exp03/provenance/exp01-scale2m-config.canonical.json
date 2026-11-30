@@ -1,0 +1,1 @@
+{"cache_policy": "warm-cache-uncontrolled", "grid": [[2000000, 1000], [2000000, 10000]], "measured_repetitions": 5, "measurement_boundary": "update or full rebuild plus 3-table Parquet export", "rss_interval_ms": 5, "seed": 7, "threads": 1, "warmups": 1}

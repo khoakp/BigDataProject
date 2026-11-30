@@ -1,0 +1,27 @@
+{
+  "schema": "exp03-historical-recovery-v1",
+  "status": "COMPLETE",
+  "verified_utc": "2026-11-30",
+  "exp01": {
+    "package": "../BigDataProject/data/processed/exp01_evidence_recovery_v1.zip",
+    "package_sha256": "f441bb9e2d6cc546aeb10bd88f17513eb22de24ea80509f48719c96f034faa77",
+    "members": 205,
+    "core_rows": 72,
+    "core_pairs": 36,
+    "scale_rows": 24,
+    "scale_pairs": 12,
+    "audit": "PASS"
+  },
+  "exp02": {
+    "package": "../BigDataProject/data/processed/exp02_evidence_recovery_v1.zip",
+    "package_sha256": "5da8490f8acf99d62f18ef585672ca75bcd7222f5f42fa76914238593ae6712b",
+    "members": 159,
+    "bytes": 13720463,
+    "snapshots": 48,
+    "parquet_payloads": 96,
+    "raw_rows": 80,
+    "common_boundaries_pass": 8,
+    "independent_package_verification": "PASS"
+  },
+  "note": "Historical inputs were read and packaged byte-for-byte; EXP-01/02 were not rerun. Packages remain private and ignored by Git."
+}

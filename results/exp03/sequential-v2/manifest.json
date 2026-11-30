@@ -1,0 +1,23 @@
+{
+  "code_sha256": "14378a283d3c65c5a58648d75680035af7d2be14ba9ccbb2eb8fd6be65c72b75",
+  "completed_utc": "2026-11-30T06:24:11.466994+00:00",
+  "config": {
+    "batch_events": 10000,
+    "cache_policy": "warm-cache-uncontrolled",
+    "cycles": 20,
+    "history_events": 5000000,
+    "initial_cost": "Each repetition builds and exports H for both methods; no reused prebuilt DB",
+    "measured_pairs": 5,
+    "memory_limit": "1GB",
+    "seed": 7,
+    "source_sha256": "ecfe3efe2dada6cd3260a0c2ba80c54e2cf93f5ef8c2fc8eada800ee618e46b3",
+    "threads": 1
+  },
+  "config_sha256": "18cd8a8e309b82382de3a31a41c691f6535d6b79154478ac290cfda6cfa2f0c4",
+  "disk_free_bytes": 42880020480,
+  "git_head": "f17ef04fd01c37adf3683a35315440ef49ec0224",
+  "ram_bytes": 16780570624,
+  "schema": "exp03-sequential-v1",
+  "scratch": "D:\\IUH\\Nam4_K1\\BigData\\Project_CK\\BigDataProject-exp03\\data\\processed\\exp03\\sequential_scratch\\sequential-v2-4b2ffe5bb2d2",
+  "status": "COMPLETE"
+}

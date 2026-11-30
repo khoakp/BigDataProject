@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import time
 from pathlib import Path
 
 import duckdb
@@ -14,18 +15,27 @@ POSITIVE_THRESHOLD = 4.0
 
 
 def rebuild(events: Path, output: Path | None = None, threshold: float = POSITIVE_THRESHOLD,
-            *, validate: bool = True) -> dict:
+            *, validate: bool = True, timings: dict | None = None,
+            duckdb_config: dict | None = None) -> dict:
     """Build state from all supplied canonical events; no incremental state is read."""
     if validate:
         validate_events(events)
     if output is not None and any((output / name).exists() for name in
                                   ("registry.parquet", "edges.parquet", "degrees.parquet", "manifest.json")):
         raise FileExistsError("Full rebuild output already contains graph artifacts")
-    with duckdb.connect() as con:
-        return _rebuild(con, events, output, threshold)
+    opened = time.perf_counter()
+    with duckdb.connect(config=duckdb_config or {}) as con:
+        if timings is not None:
+            timings["connection_setup_s"] = time.perf_counter() - opened
+        result = _rebuild(con, events, output, threshold, timings)
+    if timings is not None:
+        timings["connection_teardown_s"] = time.perf_counter() - opened - sum(
+            timings.get(key, 0) for key in ("connection_setup_s", "processing_s", "input_hash_s", "export_s"))
+    return result
 
 
-def _rebuild(con, events, output, threshold):
+def _rebuild(con, events, output, threshold, timings=None):
+    processing_start = time.perf_counter()
     if threshold != POSITIVE_THRESHOLD:
         raise ValueError("D03 policy is fixed at rating >= 4.0")
     con.execute("SET threads=1")
@@ -80,17 +90,26 @@ def _rebuild(con, events, output, threshold):
         raise AssertionError("Bipartite degree invariant failed")
     users, movies = con.execute("SELECT count(*) FILTER (WHERE node_type='user'), count(*) FILTER (WHERE node_type='movie') FROM registry").fetchone()
     positive_events = con.execute("SELECT count(*) FROM events WHERE rating >= 4.0").fetchone()[0]
+    if timings is not None:
+        timings["processing_s"] = time.perf_counter() - processing_start
+    hash_start = time.perf_counter()
+    input_hash = file_sha256(events)
+    if timings is not None:
+        timings["input_hash_s"] = time.perf_counter() - hash_start
     result = {"events": count, "positive_events": positive_events, "edges": edge_count,
               "users": users, "movies": movies, "nodes": users + movies,
               "sum_user_degree": degree_user, "sum_movie_degree": degree_movie,
-              "threshold": threshold, "input_sha256": file_sha256(events)}
+              "threshold": threshold, "input_sha256": input_hash}
     if output is not None:
+        export_start = time.perf_counter()
         output.mkdir(parents=True, exist_ok=True)
         for table, order in (("registry", "node_id"), ("edges", "user_raw_id, movie_raw_id"), ("degrees", "node_id")):
             target = str((output / f"{table}.parquet").resolve()).replace("\\", "/").replace("'", "''")
             con.execute(f"COPY (SELECT * FROM {table} ORDER BY {order}) TO '{target}' (FORMAT PARQUET)")
             result[f"{table}_sha256"] = file_sha256(output / f"{table}.parquet")
         (output / "manifest.json").write_text(json.dumps(result, indent=2), encoding="utf-8")
+        if timings is not None:
+            timings["export_s"] = time.perf_counter() - export_start
     return result
 
 

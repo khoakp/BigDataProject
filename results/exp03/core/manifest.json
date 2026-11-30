@@ -1,0 +1,80 @@
+{
+  "code_sha256": "a26b26b25833947f01dda152a5d7ca93d9e97d252d0d83a66cc8b75c5bb37b8b",
+  "completed_utc": "2026-11-30T06:00:50.872438+00:00",
+  "config": {
+    "cache_policy": "warm-cache-uncontrolled",
+    "grid": [
+      [
+        100000,
+        1000
+      ],
+      [
+        100000,
+        10000
+      ],
+      [
+        500000,
+        1000
+      ],
+      [
+        500000,
+        10000
+      ],
+      [
+        1000000,
+        1000
+      ],
+      [
+        1000000,
+        10000
+      ],
+      [
+        2000000,
+        1000
+      ],
+      [
+        2000000,
+        10000
+      ],
+      [
+        3000000,
+        1000
+      ],
+      [
+        3000000,
+        10000
+      ],
+      [
+        5000000,
+        1000
+      ],
+      [
+        5000000,
+        10000
+      ]
+    ],
+    "measured_pairs_per_case": 5,
+    "memory_limit": "1GB",
+    "rss_interval_ms": 5,
+    "seed": 7,
+    "source": "D:\\IUH\\Nam4_K1\\BigData\\Project_CK\\BigDataProject-exp03\\data\\processed\\exp03\\source\\canonical_5200000.parquet",
+    "source_sha256": "ecfe3efe2dada6cd3260a0c2ba80c54e2cf93f5ef8c2fc8eada800ee618e46b3",
+    "temp_directory": "isolated output/spill per method",
+    "threads": 1,
+    "warmups": 1
+  },
+  "config_sha256": "3c08c6b8e2f52b03dd166149bc82e8259eda896e9e03c77bfa4c875375d47163",
+  "environment": {
+    "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "disk_free_bytes": 45464088576,
+    "duckdb": "1.5.6",
+    "os": "Windows-10-10.0.26300-SP0",
+    "python": "3.10.11",
+    "ram_bytes": 16780570624
+  },
+  "exp01_export_sha256": "21f6f8de863c0d08c4c2fac5c5615c51dc1dbbd82ea9e05e8c8e36381e1dad38",
+  "full_builder_sha256": "dcba56e625969102044c3ca3475fc7f52550e933c3a1b122727ff48ec5385587",
+  "git_head": "f17ef04fd01c37adf3683a35315440ef49ec0224",
+  "schema": "exp03-core-v1",
+  "status": "COMPLETE"
+}

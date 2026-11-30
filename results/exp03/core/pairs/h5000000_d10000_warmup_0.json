@@ -1,0 +1,30 @@
+{
+  "case": {
+    "combined_sha256": "f80e52a8fff297fb2983cfc98da803170a189677c1355c95dba16023ad789f38",
+    "delta_events": 10000,
+    "delta_sha256": "16c0e8e092ae190870e2a882117e0b0a5cfbae65a85245b7fc73395aca88d2d5",
+    "history_events": 5000000,
+    "history_sha256": "35fab5fee76c485d8d565d85275e144ec8c9beb5ab644312d7c68ba3efb44e6a",
+    "prebuild_db_bytes": 98054144,
+    "prebuild_wall_s": 75.26943450000545
+  },
+  "correctness": {
+    "degrees": {
+      "equal": true,
+      "mode": "byte-identical"
+    },
+    "edges": {
+      "equal": true,
+      "mode": "byte-identical"
+    },
+    "pass": true,
+    "registry": {
+      "equal": true,
+      "mode": "byte-identical"
+    }
+  },
+  "order": [
+    "full",
+    "incremental"
+  ]
+}
